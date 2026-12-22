@@ -1,0 +1,11 @@
+method,estimate_pp,ci_low,ci_high,n_categories,n_seeds,interval,equivalence
+random_bernoulli,0.0,0.0,0.0,5,3,two-way paired bootstrap,within ±1 pp margin
+random_exact,0.0,0.0,0.0,5,3,two-way paired bootstrap,within ±1 pp margin
+prior_free_native,0.0,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+sparsity_0p5x,-0.08699575934516339,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+sparsity_2x,0.36585623638352727,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+sparsity_4x,0.2648461353734263,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+duration_100,0.0,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+duration_200,2.2672880995186118,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+fft_baseline,3.2221569020922702,,,5,1,not reported: fewer than 2 paired seeds,not estimable
+base,-1.2213828339995918,-3.0437970713128313,0.3872387115901936,5,3,two-way paired bootstrap,inconclusive

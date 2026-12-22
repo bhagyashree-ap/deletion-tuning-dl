@@ -1,0 +1,13 @@
+figure,size_kb
+01_experiment_design.png,241.2
+02_method_accuracy.png,211.8
+03_paired_delta_vs_wanda.png,165.1
+04_category_accuracy_heatmap.png,216.3
+05_category_delta_heatmap.png,206.9
+06_initial_sparsity_vs_accuracy.png,119.9
+07_training_duration_vs_accuracy.png,145.6
+09_layer_deletion_heatmap.png,332.6
+10_layer_sparsity_distribution.png,172.7
+11_mask_jaccard_heatmap.png,616.4
+12_mask_overlap_vs_chance.png,610.7
+13_runtime_vs_artifact_size.png,110.3
