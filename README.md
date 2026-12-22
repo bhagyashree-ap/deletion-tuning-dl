@@ -105,5 +105,7 @@ The trained masks (about 4 MB per category) are not in the repo. They can be reb
 
 ## Credits
 
-The method, the training code and the released masks are by [Lu et al.](https://github.com/agentic-learning-ai-lab/deleting-weights) (MIT licence). Our first version is `Deletion_Tuning_Final.ipynb`, with its results in `outputs/`. It has shorter runs (50 to 100 steps, 5 categories). Its random starts are really Wanda starts, because the patch that should have made them random never reached the training code. The numbers in this README and in the report come from the scripts and from `results/`.
+The method, the training code and the released masks are by [Lu et al.](https://github.com/agentic-learning-ai-lab/deleting-weights) (MIT licence).
+
+This project started from `Deletion_Tuning_Final.ipynb` by Bhagyashree Patil (results in `outputs/`). It set the plan and has the first runs: 5 categories, 50 to 100 steps. The scripts here build on it with longer runs. One thing to know when you compare the two: in the notebook, the random-start runs use the Wanda start, because the authors' decorator kept the patch from reaching the training code. For random starts, use the numbers in `results/`.
 
