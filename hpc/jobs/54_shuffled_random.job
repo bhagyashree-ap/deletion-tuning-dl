@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+run shuffled_randomp_s0 --method released --shuffle_masks --masks_dir $B/runs/randomp_s0/masks

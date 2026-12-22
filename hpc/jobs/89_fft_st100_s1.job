@@ -1,0 +1,6 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+for _ in $(seq 90); do [ -e $B/smoke/OK3 ] && break; [ -e $B/queue/STOP ] && break; sleep 10; done
+[ -e $B/smoke/OK3 ] || { echo "smoke test 3 has not passed"; exit 1; }
+run fft_st100_s1 --method fft --steps 100 --train_seed 1

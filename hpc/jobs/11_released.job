@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke
+run released --method released --masks_dir $B/released_masks/sft/llama-3.2-1b-instruct-mmlu-pro
