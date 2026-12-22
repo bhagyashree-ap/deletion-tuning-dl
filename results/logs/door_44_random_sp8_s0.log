@@ -1,0 +1,636 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+03:34:57 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+03:34:57 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+03:35:19 [RANK 0] TASK 1/1: biology
+03:35:26 [RANK 0] [biology] training: 537 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+03:35:28 [RANK 0] [biology] iter 10/400 | loss=2.1441
+03:35:29 [RANK 0] [biology] iter 20/400 | loss=1.8573
+03:35:31 [RANK 0] [biology] iter 30/400 | loss=1.9942
+03:35:32 [RANK 0] [biology] iter 40/400 | loss=2.3174
+03:35:34 [RANK 0] [biology] iter 50/400 | loss=2.3944
+03:35:35 [RANK 0] [biology] iter 60/400 | loss=1.9397
+03:35:37 [RANK 0] [biology] iter 70/400 | loss=1.7441
+03:35:38 [RANK 0] [biology] iter 80/400 | loss=1.9354
+03:35:40 [RANK 0] [biology] iter 90/400 | loss=2.1517
+03:35:41 [RANK 0] [biology] iter 100/400 | loss=2.3368
+03:35:43 [RANK 0] [biology] iter 110/400 | loss=2.1742
+03:35:44 [RANK 0] [biology] iter 120/400 | loss=2.0568
+03:35:46 [RANK 0] [biology] iter 130/400 | loss=2.5817
+03:35:47 [RANK 0] [biology] iter 140/400 | loss=1.0076
+03:35:49 [RANK 0] [biology] iter 150/400 | loss=0.9175
+03:35:50 [RANK 0] [biology] iter 160/400 | loss=1.1193
+03:35:52 [RANK 0] [biology] iter 170/400 | loss=1.0808
+03:35:53 [RANK 0] [biology] iter 180/400 | loss=1.0761
+03:35:55 [RANK 0] [biology] iter 190/400 | loss=0.9640
+03:35:57 [RANK 0] [biology] iter 200/400 | loss=0.6305
+03:35:58 [RANK 0] [biology] iter 210/400 | loss=1.3030
+03:35:59 [RANK 0] [biology] iter 220/400 | loss=0.3758
+03:36:01 [RANK 0] [biology] iter 230/400 | loss=0.8685
+03:36:02 [RANK 0] [biology] iter 240/400 | loss=0.5906
+03:36:04 [RANK 0] [biology] iter 250/400 | loss=1.3463
+03:36:05 [RANK 0] [biology] iter 260/400 | loss=0.7567
+03:36:07 [RANK 0] [biology] iter 270/400 | loss=0.3364
+03:36:08 [RANK 0] [biology] iter 280/400 | loss=0.6054
+03:36:10 [RANK 0] [biology] iter 290/400 | loss=0.1721
+03:36:11 [RANK 0] [biology] iter 300/400 | loss=0.3615
+03:36:13 [RANK 0] [biology] iter 310/400 | loss=0.1831
+03:36:14 [RANK 0] [biology] iter 320/400 | loss=0.3977
+03:36:16 [RANK 0] [biology] iter 330/400 | loss=0.2988
+03:36:17 [RANK 0] [biology] iter 340/400 | loss=0.2985
+03:36:19 [RANK 0] [biology] iter 350/400 | loss=0.3378
+03:36:20 [RANK 0] [biology] iter 360/400 | loss=0.3033
+03:36:22 [RANK 0] [biology] iter 370/400 | loss=0.3941
+03:36:23 [RANK 0] [biology] iter 380/400 | loss=0.3639
+03:36:25 [RANK 0] [biology] iter 390/400 | loss=0.3293
+03:36:26 [RANK 0] [biology] iter 400/400 | loss=0.8197
+03:36:27 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/biology
+biology              acc 18.89 (34/180) deleted 0.1260121800005436 -> 0.13251156359910965 train 72.8s eval 11.8s
+Converted 16 linear layers to masked layers
+03:36:42 [RANK 0] TASK 1/1: business
+03:36:48 [RANK 0] [business] training: 591 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:36:49 [RANK 0] [business] iter 10/400 | loss=3.3330
+03:36:51 [RANK 0] [business] iter 20/400 | loss=2.6683
+03:36:52 [RANK 0] [business] iter 30/400 | loss=2.0268
+03:36:54 [RANK 0] [business] iter 40/400 | loss=4.3182
+03:36:55 [RANK 0] [business] iter 50/400 | loss=2.3625
+03:36:57 [RANK 0] [business] iter 60/400 | loss=2.6024
+03:36:59 [RANK 0] [business] iter 70/400 | loss=2.9285
+03:37:00 [RANK 0] [business] iter 80/400 | loss=0.9572
+03:37:02 [RANK 0] [business] iter 90/400 | loss=2.5067
+03:37:03 [RANK 0] [business] iter 100/400 | loss=3.6169
+03:37:04 [RANK 0] [business] iter 110/400 | loss=3.9130
+03:37:06 [RANK 0] [business] iter 120/400 | loss=3.1478
+03:37:07 [RANK 0] [business] iter 130/400 | loss=2.8586
+03:37:09 [RANK 0] [business] iter 140/400 | loss=2.0611
+03:37:11 [RANK 0] [business] iter 150/400 | loss=2.1403
+03:37:12 [RANK 0] [business] iter 160/400 | loss=2.0631
+03:37:14 [RANK 0] [business] iter 170/400 | loss=1.9446
+03:37:15 [RANK 0] [business] iter 180/400 | loss=1.0902
+03:37:17 [RANK 0] [business] iter 190/400 | loss=0.7816
+03:37:18 [RANK 0] [business] iter 200/400 | loss=0.9860
+03:37:20 [RANK 0] [business] iter 210/400 | loss=1.8371
+03:37:21 [RANK 0] [business] iter 220/400 | loss=1.2675
+03:37:23 [RANK 0] [business] iter 230/400 | loss=1.1418
+03:37:24 [RANK 0] [business] iter 240/400 | loss=0.9165
+03:37:26 [RANK 0] [business] iter 250/400 | loss=1.6002
+03:37:27 [RANK 0] [business] iter 260/400 | loss=0.4539
+03:37:29 [RANK 0] [business] iter 270/400 | loss=1.2229
+03:37:30 [RANK 0] [business] iter 280/400 | loss=0.7875
+03:37:32 [RANK 0] [business] iter 290/400 | loss=0.7504
+03:37:33 [RANK 0] [business] iter 300/400 | loss=0.3045
+03:37:35 [RANK 0] [business] iter 310/400 | loss=0.6941
+03:37:36 [RANK 0] [business] iter 320/400 | loss=0.4934
+03:37:38 [RANK 0] [business] iter 330/400 | loss=0.3313
+03:37:39 [RANK 0] [business] iter 340/400 | loss=0.3854
+03:37:41 [RANK 0] [business] iter 350/400 | loss=0.4446
+03:37:42 [RANK 0] [business] iter 360/400 | loss=0.2375
+03:37:44 [RANK 0] [business] iter 370/400 | loss=0.3817
+03:37:45 [RANK 0] [business] iter 380/400 | loss=1.7911
+03:37:47 [RANK 0] [business] iter 390/400 | loss=0.0901
+03:37:48 [RANK 0] [business] iter 400/400 | loss=0.7515
+03:37:50 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/business
+business             acc 15.66 (31/198) deleted 0.126011211425066 -> 0.13148267939686775 train 70.4s eval 13.3s
+Converted 16 linear layers to masked layers
+03:38:06 [RANK 0] TASK 1/1: chemistry
+03:38:12 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:38:14 [RANK 0] [chemistry] iter 10/400 | loss=1.8461
+03:38:15 [RANK 0] [chemistry] iter 20/400 | loss=3.1823
+03:38:17 [RANK 0] [chemistry] iter 30/400 | loss=2.1240
+03:38:18 [RANK 0] [chemistry] iter 40/400 | loss=1.6462
+03:38:20 [RANK 0] [chemistry] iter 50/400 | loss=2.3135
+03:38:21 [RANK 0] [chemistry] iter 60/400 | loss=1.8150
+03:38:23 [RANK 0] [chemistry] iter 70/400 | loss=1.7924
+03:38:24 [RANK 0] [chemistry] iter 80/400 | loss=2.1739
+03:38:25 [RANK 0] [chemistry] iter 90/400 | loss=1.5342
+03:38:27 [RANK 0] [chemistry] iter 100/400 | loss=2.6521
+03:38:29 [RANK 0] [chemistry] iter 110/400 | loss=2.5224
+03:38:30 [RANK 0] [chemistry] iter 120/400 | loss=1.6074
+03:38:32 [RANK 0] [chemistry] iter 130/400 | loss=3.2937
+03:38:33 [RANK 0] [chemistry] iter 140/400 | loss=1.2544
+03:38:35 [RANK 0] [chemistry] iter 150/400 | loss=2.0315
+03:38:36 [RANK 0] [chemistry] iter 160/400 | loss=2.1450
+03:38:38 [RANK 0] [chemistry] iter 170/400 | loss=2.7145
+03:38:39 [RANK 0] [chemistry] iter 180/400 | loss=2.7698
+03:38:41 [RANK 0] [chemistry] iter 190/400 | loss=1.9012
+03:38:42 [RANK 0] [chemistry] iter 200/400 | loss=1.6159
+03:38:44 [RANK 0] [chemistry] iter 210/400 | loss=2.2333
+03:38:46 [RANK 0] [chemistry] iter 220/400 | loss=1.1674
+03:38:47 [RANK 0] [chemistry] iter 230/400 | loss=0.9602
+03:38:49 [RANK 0] [chemistry] iter 240/400 | loss=1.2949
+03:38:50 [RANK 0] [chemistry] iter 250/400 | loss=1.0990
+03:38:52 [RANK 0] [chemistry] iter 260/400 | loss=1.1927
+03:38:53 [RANK 0] [chemistry] iter 270/400 | loss=0.5158
+03:38:55 [RANK 0] [chemistry] iter 280/400 | loss=0.8793
+03:38:56 [RANK 0] [chemistry] iter 290/400 | loss=1.5951
+03:38:58 [RANK 0] [chemistry] iter 300/400 | loss=1.5328
+03:38:59 [RANK 0] [chemistry] iter 310/400 | loss=0.7855
+03:39:01 [RANK 0] [chemistry] iter 320/400 | loss=1.0657
+03:39:02 [RANK 0] [chemistry] iter 330/400 | loss=1.7428
+03:39:04 [RANK 0] [chemistry] iter 340/400 | loss=0.8372
+03:39:05 [RANK 0] [chemistry] iter 350/400 | loss=1.3245
+03:39:07 [RANK 0] [chemistry] iter 360/400 | loss=1.1209
+03:39:08 [RANK 0] [chemistry] iter 370/400 | loss=0.7713
+03:39:10 [RANK 0] [chemistry] iter 380/400 | loss=0.9412
+03:39:11 [RANK 0] [chemistry] iter 390/400 | loss=1.3052
+03:39:13 [RANK 0] [chemistry] iter 400/400 | loss=1.0734
+03:39:14 [RANK 0] [chemistry] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/chemistry
+chemistry            acc 12.72 (36/283) deleted 0.12601099908351898 -> 0.13098208606243134 train 70.9s eval 18.3s
+Converted 16 linear layers to masked layers
+03:39:35 [RANK 0] TASK 1/1: computer science
+03:39:41 [RANK 0] [computer science] training: 307 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:39:43 [RANK 0] [computer science] iter 10/400 | loss=3.7423
+03:39:44 [RANK 0] [computer science] iter 20/400 | loss=1.2520
+03:39:46 [RANK 0] [computer science] iter 30/400 | loss=2.6535
+03:39:47 [RANK 0] [computer science] iter 40/400 | loss=2.4600
+03:39:49 [RANK 0] [computer science] iter 50/400 | loss=2.8465
+03:39:50 [RANK 0] [computer science] iter 60/400 | loss=2.5570
+03:39:52 [RANK 0] [computer science] iter 70/400 | loss=2.5973
+03:39:53 [RANK 0] [computer science] iter 80/400 | loss=1.2544
+03:39:55 [RANK 0] [computer science] iter 90/400 | loss=0.3226
+03:39:56 [RANK 0] [computer science] iter 100/400 | loss=0.9641
+03:39:58 [RANK 0] [computer science] iter 110/400 | loss=0.9331
+03:39:59 [RANK 0] [computer science] iter 120/400 | loss=1.5270
+03:40:01 [RANK 0] [computer science] iter 130/400 | loss=0.9771
+03:40:02 [RANK 0] [computer science] iter 140/400 | loss=0.7423
+03:40:04 [RANK 0] [computer science] iter 150/400 | loss=0.5325
+03:40:05 [RANK 0] [computer science] iter 160/400 | loss=0.1674
+03:40:07 [RANK 0] [computer science] iter 170/400 | loss=0.4924
+03:40:08 [RANK 0] [computer science] iter 180/400 | loss=0.5279
+03:40:10 [RANK 0] [computer science] iter 190/400 | loss=0.5291
+03:40:11 [RANK 0] [computer science] iter 200/400 | loss=0.1612
+03:40:13 [RANK 0] [computer science] iter 210/400 | loss=0.4285
+03:40:14 [RANK 0] [computer science] iter 220/400 | loss=0.1262
+03:40:16 [RANK 0] [computer science] iter 230/400 | loss=0.0515
+03:40:17 [RANK 0] [computer science] iter 240/400 | loss=0.0100
+03:40:19 [RANK 0] [computer science] iter 250/400 | loss=0.2692
+03:40:20 [RANK 0] [computer science] iter 260/400 | loss=0.0534
+03:40:22 [RANK 0] [computer science] iter 270/400 | loss=0.0625
+03:40:23 [RANK 0] [computer science] iter 280/400 | loss=0.2308
+03:40:25 [RANK 0] [computer science] iter 290/400 | loss=0.0352
+03:40:27 [RANK 0] [computer science] iter 300/400 | loss=0.0094
+03:40:28 [RANK 0] [computer science] iter 310/400 | loss=0.0044
+03:40:30 [RANK 0] [computer science] iter 320/400 | loss=0.0134
+03:40:31 [RANK 0] [computer science] iter 330/400 | loss=0.0672
+03:40:33 [RANK 0] [computer science] iter 340/400 | loss=0.0042
+03:40:34 [RANK 0] [computer science] iter 350/400 | loss=0.0271
+03:40:36 [RANK 0] [computer science] iter 360/400 | loss=0.0057
+03:40:37 [RANK 0] [computer science] iter 370/400 | loss=0.0139
+03:40:39 [RANK 0] [computer science] iter 380/400 | loss=0.0128
+03:40:41 [RANK 0] [computer science] iter 390/400 | loss=0.0103
+03:40:42 [RANK 0] [computer science] iter 400/400 | loss=0.0507
+03:40:43 [RANK 0] [computer science] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/computer_science
+computer science     acc 15.53 (16/103) deleted 0.1260102204978466 -> 0.13245463371276855 train 70.7s eval 7.7s
+Converted 16 linear layers to masked layers
+03:40:53 [RANK 0] TASK 1/1: economics
+03:41:00 [RANK 0] [economics] training: 633 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:41:01 [RANK 0] [economics] iter 10/400 | loss=2.9857
+03:41:03 [RANK 0] [economics] iter 20/400 | loss=2.6201
+03:41:04 [RANK 0] [economics] iter 30/400 | loss=2.2940
+03:41:06 [RANK 0] [economics] iter 40/400 | loss=2.5203
+03:41:07 [RANK 0] [economics] iter 50/400 | loss=2.7005
+03:41:09 [RANK 0] [economics] iter 60/400 | loss=2.1313
+03:41:10 [RANK 0] [economics] iter 70/400 | loss=2.2842
+03:41:12 [RANK 0] [economics] iter 80/400 | loss=2.4993
+03:41:13 [RANK 0] [economics] iter 90/400 | loss=1.2873
+03:41:15 [RANK 0] [economics] iter 100/400 | loss=2.6918
+03:41:16 [RANK 0] [economics] iter 110/400 | loss=2.4370
+03:41:18 [RANK 0] [economics] iter 120/400 | loss=2.3454
+03:41:19 [RANK 0] [economics] iter 130/400 | loss=2.0899
+03:41:21 [RANK 0] [economics] iter 140/400 | loss=2.2342
+03:41:22 [RANK 0] [economics] iter 150/400 | loss=2.6582
+03:41:24 [RANK 0] [economics] iter 160/400 | loss=1.5648
+03:41:25 [RANK 0] [economics] iter 170/400 | loss=1.3309
+03:41:27 [RANK 0] [economics] iter 180/400 | loss=1.0297
+03:41:28 [RANK 0] [economics] iter 190/400 | loss=1.2094
+03:41:30 [RANK 0] [economics] iter 200/400 | loss=0.8572
+03:41:31 [RANK 0] [economics] iter 210/400 | loss=1.0797
+03:41:33 [RANK 0] [economics] iter 220/400 | loss=1.1352
+03:41:34 [RANK 0] [economics] iter 230/400 | loss=1.8960
+03:41:36 [RANK 0] [economics] iter 240/400 | loss=1.4470
+03:41:37 [RANK 0] [economics] iter 250/400 | loss=0.6311
+03:41:39 [RANK 0] [economics] iter 260/400 | loss=0.6492
+03:41:40 [RANK 0] [economics] iter 270/400 | loss=1.2260
+03:41:42 [RANK 0] [economics] iter 280/400 | loss=1.4342
+03:41:43 [RANK 0] [economics] iter 290/400 | loss=1.3460
+03:41:45 [RANK 0] [economics] iter 300/400 | loss=0.9550
+03:41:46 [RANK 0] [economics] iter 310/400 | loss=0.7119
+03:41:48 [RANK 0] [economics] iter 320/400 | loss=0.4293
+03:41:49 [RANK 0] [economics] iter 330/400 | loss=0.2729
+03:41:51 [RANK 0] [economics] iter 340/400 | loss=0.2899
+03:41:52 [RANK 0] [economics] iter 350/400 | loss=1.0036
+03:41:54 [RANK 0] [economics] iter 360/400 | loss=0.5271
+03:41:55 [RANK 0] [economics] iter 370/400 | loss=1.0171
+03:41:57 [RANK 0] [economics] iter 380/400 | loss=0.2051
+03:41:59 [RANK 0] [economics] iter 390/400 | loss=0.5405
+03:42:00 [RANK 0] [economics] iter 400/400 | loss=1.0466
+03:42:01 [RANK 0] [economics] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/economics
+economics            acc 17.06 (36/211) deleted 0.12601342424750328 -> 0.13194738700985909 train 70.3s eval 13.2s
+Converted 16 linear layers to masked layers
+03:42:17 [RANK 0] TASK 1/1: engineering
+03:42:23 [RANK 0] [engineering] training: 721 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:42:25 [RANK 0] [engineering] iter 10/400 | loss=2.2499
+03:42:27 [RANK 0] [engineering] iter 20/400 | loss=2.5242
+03:42:28 [RANK 0] [engineering] iter 30/400 | loss=1.9353
+03:42:30 [RANK 0] [engineering] iter 40/400 | loss=2.6241
+03:42:31 [RANK 0] [engineering] iter 50/400 | loss=2.9960
+03:42:33 [RANK 0] [engineering] iter 60/400 | loss=2.4933
+03:42:34 [RANK 0] [engineering] iter 70/400 | loss=1.9209
+03:42:36 [RANK 0] [engineering] iter 80/400 | loss=1.2523
+03:42:37 [RANK 0] [engineering] iter 90/400 | loss=2.2133
+03:42:39 [RANK 0] [engineering] iter 100/400 | loss=1.7762
+03:42:40 [RANK 0] [engineering] iter 110/400 | loss=2.2362
+03:42:42 [RANK 0] [engineering] iter 120/400 | loss=1.9677
+03:42:43 [RANK 0] [engineering] iter 130/400 | loss=1.5912
+03:42:45 [RANK 0] [engineering] iter 140/400 | loss=3.2975
+03:42:46 [RANK 0] [engineering] iter 150/400 | loss=1.2024
+03:42:48 [RANK 0] [engineering] iter 160/400 | loss=2.4094
+03:42:50 [RANK 0] [engineering] iter 170/400 | loss=2.6368
+03:42:51 [RANK 0] [engineering] iter 180/400 | loss=1.5146
+03:42:53 [RANK 0] [engineering] iter 190/400 | loss=1.3111
+03:42:54 [RANK 0] [engineering] iter 200/400 | loss=1.2360
+03:42:56 [RANK 0] [engineering] iter 210/400 | loss=1.9026
+03:42:57 [RANK 0] [engineering] iter 220/400 | loss=0.8811
+03:42:59 [RANK 0] [engineering] iter 230/400 | loss=1.2924
+03:43:00 [RANK 0] [engineering] iter 240/400 | loss=1.1671
+03:43:02 [RANK 0] [engineering] iter 250/400 | loss=0.8728
+03:43:03 [RANK 0] [engineering] iter 260/400 | loss=1.2769
+03:43:05 [RANK 0] [engineering] iter 270/400 | loss=1.2859
+03:43:06 [RANK 0] [engineering] iter 280/400 | loss=0.5952
+03:43:08 [RANK 0] [engineering] iter 290/400 | loss=0.6815
+03:43:09 [RANK 0] [engineering] iter 300/400 | loss=0.9360
+03:43:11 [RANK 0] [engineering] iter 310/400 | loss=1.1614
+03:43:12 [RANK 0] [engineering] iter 320/400 | loss=1.7893
+03:43:14 [RANK 0] [engineering] iter 330/400 | loss=1.0097
+03:43:15 [RANK 0] [engineering] iter 340/400 | loss=1.1061
+03:43:17 [RANK 0] [engineering] iter 350/400 | loss=1.6661
+03:43:18 [RANK 0] [engineering] iter 360/400 | loss=1.2282
+03:43:20 [RANK 0] [engineering] iter 370/400 | loss=0.8323
+03:43:22 [RANK 0] [engineering] iter 380/400 | loss=0.2817
+03:43:23 [RANK 0] [engineering] iter 390/400 | loss=0.9662
+03:43:25 [RANK 0] [engineering] iter 400/400 | loss=1.3496
+03:43:26 [RANK 0] [engineering] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/engineering
+engineering          acc 12.76 (31/243) deleted 0.1260116845369339 -> 0.13125193119049072 train 71.0s eval 16.0s
+Converted 16 linear layers to masked layers
+03:43:45 [RANK 0] TASK 1/1: health
+03:43:51 [RANK 0] [health] training: 611 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:43:52 [RANK 0] [health] iter 10/400 | loss=3.0640
+03:43:54 [RANK 0] [health] iter 20/400 | loss=2.4703
+03:43:55 [RANK 0] [health] iter 30/400 | loss=2.0915
+03:43:57 [RANK 0] [health] iter 40/400 | loss=1.3951
+03:43:58 [RANK 0] [health] iter 50/400 | loss=2.4176
+03:44:00 [RANK 0] [health] iter 60/400 | loss=2.8979
+03:44:02 [RANK 0] [health] iter 70/400 | loss=2.6805
+03:44:03 [RANK 0] [health] iter 80/400 | loss=2.8190
+03:44:05 [RANK 0] [health] iter 90/400 | loss=1.4621
+03:44:06 [RANK 0] [health] iter 100/400 | loss=3.4160
+03:44:08 [RANK 0] [health] iter 110/400 | loss=1.9742
+03:44:09 [RANK 0] [health] iter 120/400 | loss=3.2419
+03:44:11 [RANK 0] [health] iter 130/400 | loss=0.7552
+03:44:12 [RANK 0] [health] iter 140/400 | loss=2.6752
+03:44:14 [RANK 0] [health] iter 150/400 | loss=2.3109
+03:44:15 [RANK 0] [health] iter 160/400 | loss=0.3840
+03:44:17 [RANK 0] [health] iter 170/400 | loss=1.2239
+03:44:18 [RANK 0] [health] iter 180/400 | loss=0.4786
+03:44:20 [RANK 0] [health] iter 190/400 | loss=0.5032
+03:44:21 [RANK 0] [health] iter 200/400 | loss=0.6415
+03:44:23 [RANK 0] [health] iter 210/400 | loss=0.9738
+03:44:24 [RANK 0] [health] iter 220/400 | loss=0.3060
+03:44:26 [RANK 0] [health] iter 230/400 | loss=1.2302
+03:44:27 [RANK 0] [health] iter 240/400 | loss=1.1151
+03:44:29 [RANK 0] [health] iter 250/400 | loss=1.0331
+03:44:30 [RANK 0] [health] iter 260/400 | loss=0.9968
+03:44:32 [RANK 0] [health] iter 270/400 | loss=0.6598
+03:44:33 [RANK 0] [health] iter 280/400 | loss=1.0100
+03:44:35 [RANK 0] [health] iter 290/400 | loss=0.3588
+03:44:36 [RANK 0] [health] iter 300/400 | loss=0.4588
+03:44:38 [RANK 0] [health] iter 310/400 | loss=0.0754
+03:44:40 [RANK 0] [health] iter 320/400 | loss=0.1740
+03:44:41 [RANK 0] [health] iter 330/400 | loss=0.1669
+03:44:43 [RANK 0] [health] iter 340/400 | loss=0.0917
+03:44:44 [RANK 0] [health] iter 350/400 | loss=0.2628
+03:44:46 [RANK 0] [health] iter 360/400 | loss=0.3989
+03:44:47 [RANK 0] [health] iter 370/400 | loss=0.0979
+03:44:49 [RANK 0] [health] iter 380/400 | loss=0.2583
+03:44:50 [RANK 0] [health] iter 390/400 | loss=0.2064
+03:44:52 [RANK 0] [health] iter 400/400 | loss=0.1670
+03:44:53 [RANK 0] [health] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/health
+health               acc 38.54 (79/205) deleted 0.12601200118660927 -> 0.13183479756116867 train 71.0s eval 13.3s
+Converted 16 linear layers to masked layers
+03:45:09 [RANK 0] TASK 1/1: history
+03:45:15 [RANK 0] [history] training: 283 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:45:17 [RANK 0] [history] iter 10/400 | loss=3.9235
+03:45:18 [RANK 0] [history] iter 20/400 | loss=3.4641
+03:45:20 [RANK 0] [history] iter 30/400 | loss=3.9299
+03:45:22 [RANK 0] [history] iter 40/400 | loss=3.0768
+03:45:23 [RANK 0] [history] iter 50/400 | loss=2.8244
+03:45:25 [RANK 0] [history] iter 60/400 | loss=2.5925
+03:45:26 [RANK 0] [history] iter 70/400 | loss=2.6060
+03:45:28 [RANK 0] [history] iter 80/400 | loss=1.2937
+03:45:30 [RANK 0] [history] iter 90/400 | loss=1.3152
+03:45:31 [RANK 0] [history] iter 100/400 | loss=0.9262
+03:45:33 [RANK 0] [history] iter 110/400 | loss=1.5225
+03:45:34 [RANK 0] [history] iter 120/400 | loss=1.7162
+03:45:36 [RANK 0] [history] iter 130/400 | loss=1.3666
+03:45:38 [RANK 0] [history] iter 140/400 | loss=0.9380
+03:45:40 [RANK 0] [history] iter 150/400 | loss=0.4444
+03:45:41 [RANK 0] [history] iter 160/400 | loss=0.1272
+03:45:43 [RANK 0] [history] iter 170/400 | loss=1.0177
+03:45:44 [RANK 0] [history] iter 180/400 | loss=0.1092
+03:45:46 [RANK 0] [history] iter 190/400 | loss=0.1693
+03:45:48 [RANK 0] [history] iter 200/400 | loss=0.0686
+03:45:49 [RANK 0] [history] iter 210/400 | loss=0.0603
+03:45:51 [RANK 0] [history] iter 220/400 | loss=0.0178
+03:45:53 [RANK 0] [history] iter 230/400 | loss=0.0168
+03:45:54 [RANK 0] [history] iter 240/400 | loss=0.0257
+03:45:56 [RANK 0] [history] iter 250/400 | loss=0.0186
+03:45:57 [RANK 0] [history] iter 260/400 | loss=0.0265
+03:45:59 [RANK 0] [history] iter 270/400 | loss=0.0138
+03:46:01 [RANK 0] [history] iter 280/400 | loss=0.0128
+03:46:02 [RANK 0] [history] iter 290/400 | loss=0.0055
+03:46:04 [RANK 0] [history] iter 300/400 | loss=0.0426
+03:46:06 [RANK 0] [history] iter 310/400 | loss=0.1901
+03:46:07 [RANK 0] [history] iter 320/400 | loss=0.0046
+03:46:09 [RANK 0] [history] iter 330/400 | loss=0.0068
+03:46:11 [RANK 0] [history] iter 340/400 | loss=0.0120
+03:46:12 [RANK 0] [history] iter 350/400 | loss=0.0095
+03:46:14 [RANK 0] [history] iter 360/400 | loss=0.0059
+03:46:16 [RANK 0] [history] iter 370/400 | loss=0.0023
+03:46:17 [RANK 0] [history] iter 380/400 | loss=0.0042
+03:46:19 [RANK 0] [history] iter 390/400 | loss=0.0061
+03:46:20 [RANK 0] [history] iter 400/400 | loss=0.0069
+03:46:22 [RANK 0] [history] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/history
+history              acc 10.42 (10/96) deleted 0.12601112574338913 -> 0.13249287009239197 train 75.1s eval 8.6s
+Converted 16 linear layers to masked layers
+03:46:33 [RANK 0] TASK 1/1: law
+03:46:40 [RANK 0] [law] training: 824 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:46:41 [RANK 0] [law] iter 10/400 | loss=2.9670
+03:46:43 [RANK 0] [law] iter 20/400 | loss=2.5917
+03:46:45 [RANK 0] [law] iter 30/400 | loss=2.3623
+03:46:46 [RANK 0] [law] iter 40/400 | loss=1.9788
+03:46:48 [RANK 0] [law] iter 50/400 | loss=2.1118
+03:46:49 [RANK 0] [law] iter 60/400 | loss=2.3151
+03:46:51 [RANK 0] [law] iter 70/400 | loss=2.8186
+03:46:52 [RANK 0] [law] iter 80/400 | loss=1.5543
+03:46:54 [RANK 0] [law] iter 90/400 | loss=2.4481
+03:46:56 [RANK 0] [law] iter 100/400 | loss=2.1831
+03:46:57 [RANK 0] [law] iter 110/400 | loss=1.7828
+03:46:59 [RANK 0] [law] iter 120/400 | loss=1.8178
+03:47:00 [RANK 0] [law] iter 130/400 | loss=2.2438
+03:47:02 [RANK 0] [law] iter 140/400 | loss=1.3390
+03:47:03 [RANK 0] [law] iter 150/400 | loss=1.4955
+03:47:05 [RANK 0] [law] iter 160/400 | loss=1.9180
+03:47:06 [RANK 0] [law] iter 170/400 | loss=1.6892
+03:47:08 [RANK 0] [law] iter 180/400 | loss=2.4453
+03:47:10 [RANK 0] [law] iter 190/400 | loss=2.2120
+03:47:11 [RANK 0] [law] iter 200/400 | loss=1.9217
+03:47:13 [RANK 0] [law] iter 210/400 | loss=0.7937
+03:47:14 [RANK 0] [law] iter 220/400 | loss=0.4489
+03:47:16 [RANK 0] [law] iter 230/400 | loss=1.0719
+03:47:18 [RANK 0] [law] iter 240/400 | loss=0.7336
+03:47:19 [RANK 0] [law] iter 250/400 | loss=1.3091
+03:47:21 [RANK 0] [law] iter 260/400 | loss=0.5174
+03:47:22 [RANK 0] [law] iter 270/400 | loss=1.1139
+03:47:24 [RANK 0] [law] iter 280/400 | loss=0.9898
+03:47:26 [RANK 0] [law] iter 290/400 | loss=0.9045
+03:47:27 [RANK 0] [law] iter 300/400 | loss=1.1230
+03:47:29 [RANK 0] [law] iter 310/400 | loss=1.3858
+03:47:30 [RANK 0] [law] iter 320/400 | loss=1.0832
+03:47:32 [RANK 0] [law] iter 330/400 | loss=0.6969
+03:47:33 [RANK 0] [law] iter 340/400 | loss=0.8675
+03:47:35 [RANK 0] [law] iter 350/400 | loss=0.8694
+03:47:36 [RANK 0] [law] iter 360/400 | loss=0.9520
+03:47:38 [RANK 0] [law] iter 370/400 | loss=0.5804
+03:47:39 [RANK 0] [law] iter 380/400 | loss=0.4983
+03:47:41 [RANK 0] [law] iter 390/400 | loss=0.6369
+03:47:42 [RANK 0] [law] iter 400/400 | loss=0.5783
+03:47:44 [RANK 0] [law] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/law
+law                  acc 25.36 (70/276) deleted 0.12601295113563538 -> 0.13156411796808243 train 73.1s eval 18.9s
+Converted 16 linear layers to masked layers
+03:48:05 [RANK 0] TASK 1/1: math
+03:48:11 [RANK 0] [math] training: 1013 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:48:13 [RANK 0] [math] iter 10/400 | loss=1.9351
+03:48:15 [RANK 0] [math] iter 20/400 | loss=2.9324
+03:48:16 [RANK 0] [math] iter 30/400 | loss=2.2404
+03:48:18 [RANK 0] [math] iter 40/400 | loss=2.5471
+03:48:19 [RANK 0] [math] iter 50/400 | loss=1.4814
+03:48:21 [RANK 0] [math] iter 60/400 | loss=1.7407
+03:48:22 [RANK 0] [math] iter 70/400 | loss=1.6780
+03:48:23 [RANK 0] [math] iter 80/400 | loss=2.3630
+03:48:25 [RANK 0] [math] iter 90/400 | loss=1.3179
+03:48:26 [RANK 0] [math] iter 100/400 | loss=1.6710
+03:48:28 [RANK 0] [math] iter 110/400 | loss=2.2761
+03:48:29 [RANK 0] [math] iter 120/400 | loss=1.1940
+03:48:31 [RANK 0] [math] iter 130/400 | loss=3.3515
+03:48:33 [RANK 0] [math] iter 140/400 | loss=2.5247
+03:48:34 [RANK 0] [math] iter 150/400 | loss=2.0452
+03:48:36 [RANK 0] [math] iter 160/400 | loss=3.8388
+03:48:37 [RANK 0] [math] iter 170/400 | loss=2.4357
+03:48:39 [RANK 0] [math] iter 180/400 | loss=1.6264
+03:48:40 [RANK 0] [math] iter 190/400 | loss=1.1502
+03:48:42 [RANK 0] [math] iter 200/400 | loss=1.8478
+03:48:43 [RANK 0] [math] iter 210/400 | loss=2.3489
+03:48:45 [RANK 0] [math] iter 220/400 | loss=1.9877
+03:48:46 [RANK 0] [math] iter 230/400 | loss=1.1791
+03:48:48 [RANK 0] [math] iter 240/400 | loss=2.0803
+03:48:49 [RANK 0] [math] iter 250/400 | loss=4.2449
+03:48:51 [RANK 0] [math] iter 260/400 | loss=1.0260
+03:48:52 [RANK 0] [math] iter 270/400 | loss=0.5991
+03:48:54 [RANK 0] [math] iter 280/400 | loss=0.8014
+03:48:55 [RANK 0] [math] iter 290/400 | loss=1.1698
+03:48:57 [RANK 0] [math] iter 300/400 | loss=1.4569
+03:48:58 [RANK 0] [math] iter 310/400 | loss=1.5390
+03:49:00 [RANK 0] [math] iter 320/400 | loss=1.2373
+03:49:02 [RANK 0] [math] iter 330/400 | loss=0.4232
+03:49:03 [RANK 0] [math] iter 340/400 | loss=1.7520
+03:49:04 [RANK 0] [math] iter 350/400 | loss=0.9025
+03:49:06 [RANK 0] [math] iter 360/400 | loss=1.5213
+03:49:07 [RANK 0] [math] iter 370/400 | loss=1.3473
+03:49:09 [RANK 0] [math] iter 380/400 | loss=0.3339
+03:49:11 [RANK 0] [math] iter 390/400 | loss=1.5369
+03:49:12 [RANK 0] [math] iter 400/400 | loss=0.7534
+03:49:13 [RANK 0] [math] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/math
+math                 acc 21.60 (73/338) deleted 0.12601198628544807 -> 0.13113511726260185 train 70.5s eval 20.8s
+Converted 16 linear layers to masked layers
+03:49:36 [RANK 0] TASK 1/1: other
+03:49:43 [RANK 0] [other] training: 693 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:49:44 [RANK 0] [other] iter 10/400 | loss=3.2173
+03:49:46 [RANK 0] [other] iter 20/400 | loss=4.7798
+03:49:47 [RANK 0] [other] iter 30/400 | loss=3.3839
+03:49:49 [RANK 0] [other] iter 40/400 | loss=3.3252
+03:49:50 [RANK 0] [other] iter 50/400 | loss=2.4871
+03:49:52 [RANK 0] [other] iter 60/400 | loss=3.1158
+03:49:53 [RANK 0] [other] iter 70/400 | loss=3.6503
+03:49:55 [RANK 0] [other] iter 80/400 | loss=2.4944
+03:49:56 [RANK 0] [other] iter 90/400 | loss=2.6402
+03:49:58 [RANK 0] [other] iter 100/400 | loss=2.7543
+03:49:59 [RANK 0] [other] iter 110/400 | loss=3.6860
+03:50:01 [RANK 0] [other] iter 120/400 | loss=2.7954
+03:50:02 [RANK 0] [other] iter 130/400 | loss=3.1119
+03:50:04 [RANK 0] [other] iter 140/400 | loss=3.0350
+03:50:05 [RANK 0] [other] iter 150/400 | loss=3.4541
+03:50:07 [RANK 0] [other] iter 160/400 | loss=3.5500
+03:50:09 [RANK 0] [other] iter 170/400 | loss=3.4341
+03:50:10 [RANK 0] [other] iter 180/400 | loss=0.9924
+03:50:12 [RANK 0] [other] iter 190/400 | loss=1.9964
+03:50:13 [RANK 0] [other] iter 200/400 | loss=1.8247
+03:50:15 [RANK 0] [other] iter 210/400 | loss=1.8031
+03:50:16 [RANK 0] [other] iter 220/400 | loss=1.6704
+03:50:18 [RANK 0] [other] iter 230/400 | loss=1.8215
+03:50:19 [RANK 0] [other] iter 240/400 | loss=1.7988
+03:50:21 [RANK 0] [other] iter 250/400 | loss=1.0119
+03:50:22 [RANK 0] [other] iter 260/400 | loss=0.6949
+03:50:24 [RANK 0] [other] iter 270/400 | loss=1.3316
+03:50:25 [RANK 0] [other] iter 280/400 | loss=2.0042
+03:50:26 [RANK 0] [other] iter 290/400 | loss=0.9170
+03:50:28 [RANK 0] [other] iter 300/400 | loss=1.0689
+03:50:29 [RANK 0] [other] iter 310/400 | loss=1.8131
+03:50:31 [RANK 0] [other] iter 320/400 | loss=1.3443
+03:50:32 [RANK 0] [other] iter 330/400 | loss=1.3409
+03:50:34 [RANK 0] [other] iter 340/400 | loss=0.8961
+03:50:36 [RANK 0] [other] iter 350/400 | loss=0.3839
+03:50:37 [RANK 0] [other] iter 360/400 | loss=1.0449
+03:50:39 [RANK 0] [other] iter 370/400 | loss=1.0385
+03:50:40 [RANK 0] [other] iter 380/400 | loss=0.7066
+03:50:42 [RANK 0] [other] iter 390/400 | loss=1.3395
+03:50:43 [RANK 0] [other] iter 400/400 | loss=1.3832
+03:50:44 [RANK 0] [other] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/other
+other                acc 12.12 (28/231) deleted 0.12601151317358017 -> 0.13187037780880928 train 70.0s eval 13.9s
+Converted 16 linear layers to masked layers
+03:51:01 [RANK 0] TASK 1/1: philosophy
+03:51:07 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:51:08 [RANK 0] [philosophy] iter 10/400 | loss=4.2999
+03:51:10 [RANK 0] [philosophy] iter 20/400 | loss=3.7351
+03:51:11 [RANK 0] [philosophy] iter 30/400 | loss=1.8505
+03:51:13 [RANK 0] [philosophy] iter 40/400 | loss=3.9916
+03:51:14 [RANK 0] [philosophy] iter 50/400 | loss=3.4083
+03:51:16 [RANK 0] [philosophy] iter 60/400 | loss=3.5184
+03:51:17 [RANK 0] [philosophy] iter 70/400 | loss=2.3980
+03:51:19 [RANK 0] [philosophy] iter 80/400 | loss=3.3174
+03:51:20 [RANK 0] [philosophy] iter 90/400 | loss=2.7168
+03:51:22 [RANK 0] [philosophy] iter 100/400 | loss=1.5167
+03:51:23 [RANK 0] [philosophy] iter 110/400 | loss=1.4708
+03:51:25 [RANK 0] [philosophy] iter 120/400 | loss=0.5467
+03:51:26 [RANK 0] [philosophy] iter 130/400 | loss=0.8468
+03:51:28 [RANK 0] [philosophy] iter 140/400 | loss=1.1239
+03:51:29 [RANK 0] [philosophy] iter 150/400 | loss=0.6279
+03:51:31 [RANK 0] [philosophy] iter 160/400 | loss=1.2918
+03:51:32 [RANK 0] [philosophy] iter 170/400 | loss=0.7606
+03:51:34 [RANK 0] [philosophy] iter 180/400 | loss=0.6431
+03:51:35 [RANK 0] [philosophy] iter 190/400 | loss=0.1345
+03:51:37 [RANK 0] [philosophy] iter 200/400 | loss=0.0674
+03:51:38 [RANK 0] [philosophy] iter 210/400 | loss=0.5567
+03:51:40 [RANK 0] [philosophy] iter 220/400 | loss=0.1815
+03:51:41 [RANK 0] [philosophy] iter 230/400 | loss=0.2234
+03:51:43 [RANK 0] [philosophy] iter 240/400 | loss=0.3885
+03:51:44 [RANK 0] [philosophy] iter 250/400 | loss=0.0269
+03:51:46 [RANK 0] [philosophy] iter 260/400 | loss=0.1197
+03:51:47 [RANK 0] [philosophy] iter 270/400 | loss=0.0909
+03:51:49 [RANK 0] [philosophy] iter 280/400 | loss=0.0333
+03:51:50 [RANK 0] [philosophy] iter 290/400 | loss=0.0581
+03:51:52 [RANK 0] [philosophy] iter 300/400 | loss=0.0696
+03:51:53 [RANK 0] [philosophy] iter 310/400 | loss=0.0317
+03:51:55 [RANK 0] [philosophy] iter 320/400 | loss=0.0437
+03:51:56 [RANK 0] [philosophy] iter 330/400 | loss=0.0057
+03:51:58 [RANK 0] [philosophy] iter 340/400 | loss=0.0356
+03:51:59 [RANK 0] [philosophy] iter 350/400 | loss=0.0552
+03:52:01 [RANK 0] [philosophy] iter 360/400 | loss=0.0119
+03:52:02 [RANK 0] [philosophy] iter 370/400 | loss=0.0058
+03:52:04 [RANK 0] [philosophy] iter 380/400 | loss=0.0085
+03:52:06 [RANK 0] [philosophy] iter 390/400 | loss=0.0084
+03:52:07 [RANK 0] [philosophy] iter 400/400 | loss=0.0609
+03:52:08 [RANK 0] [philosophy] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/philosophy
+philosophy           acc 15.20 (19/125) deleted 0.12601299211382866 -> 0.1323774792253971 train 69.9s eval 8.1s
+Converted 16 linear layers to masked layers
+03:52:19 [RANK 0] TASK 1/1: physics
+03:52:25 [RANK 0] [physics] training: 974 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:52:27 [RANK 0] [physics] iter 10/400 | loss=2.9915
+03:52:28 [RANK 0] [physics] iter 20/400 | loss=1.7710
+03:52:30 [RANK 0] [physics] iter 30/400 | loss=1.6387
+03:52:31 [RANK 0] [physics] iter 40/400 | loss=3.5861
+03:52:33 [RANK 0] [physics] iter 50/400 | loss=2.1729
+03:52:34 [RANK 0] [physics] iter 60/400 | loss=2.2992
+03:52:36 [RANK 0] [physics] iter 70/400 | loss=1.8930
+03:52:37 [RANK 0] [physics] iter 80/400 | loss=2.3647
+03:52:39 [RANK 0] [physics] iter 90/400 | loss=3.2006
+03:52:41 [RANK 0] [physics] iter 100/400 | loss=2.3450
+03:52:42 [RANK 0] [physics] iter 110/400 | loss=2.3323
+03:52:43 [RANK 0] [physics] iter 120/400 | loss=1.9058
+03:52:45 [RANK 0] [physics] iter 130/400 | loss=1.5888
+03:52:46 [RANK 0] [physics] iter 140/400 | loss=5.5917
+03:52:48 [RANK 0] [physics] iter 150/400 | loss=2.0859
+03:52:49 [RANK 0] [physics] iter 160/400 | loss=1.8397
+03:52:51 [RANK 0] [physics] iter 170/400 | loss=1.4510
+03:52:52 [RANK 0] [physics] iter 180/400 | loss=1.8562
+03:52:54 [RANK 0] [physics] iter 190/400 | loss=1.2412
+03:52:55 [RANK 0] [physics] iter 200/400 | loss=2.2381
+03:52:57 [RANK 0] [physics] iter 210/400 | loss=2.1221
+03:52:58 [RANK 0] [physics] iter 220/400 | loss=1.0472
+03:53:00 [RANK 0] [physics] iter 230/400 | loss=3.2154
+03:53:01 [RANK 0] [physics] iter 240/400 | loss=2.5509
+03:53:03 [RANK 0] [physics] iter 250/400 | loss=0.7358
+03:53:05 [RANK 0] [physics] iter 260/400 | loss=1.3009
+03:53:06 [RANK 0] [physics] iter 270/400 | loss=1.5543
+03:53:08 [RANK 0] [physics] iter 280/400 | loss=1.4120
+03:53:09 [RANK 0] [physics] iter 290/400 | loss=0.8752
+03:53:11 [RANK 0] [physics] iter 300/400 | loss=1.3172
+03:53:12 [RANK 0] [physics] iter 310/400 | loss=1.0663
+03:53:14 [RANK 0] [physics] iter 320/400 | loss=1.4779
+03:53:15 [RANK 0] [physics] iter 330/400 | loss=0.7942
+03:53:17 [RANK 0] [physics] iter 340/400 | loss=1.2955
+03:53:18 [RANK 0] [physics] iter 350/400 | loss=0.8209
+03:53:20 [RANK 0] [physics] iter 360/400 | loss=1.6728
+03:53:21 [RANK 0] [physics] iter 370/400 | loss=1.7176
+03:53:23 [RANK 0] [physics] iter 380/400 | loss=1.0956
+03:53:24 [RANK 0] [physics] iter 390/400 | loss=1.7048
+03:53:26 [RANK 0] [physics] iter 400/400 | loss=1.7406
+03:53:27 [RANK 0] [physics] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/physics
+physics              acc 15.38 (50/325) deleted 0.126011174172163 -> 0.13100846111774445 train 70.3s eval 20.5s
+Converted 16 linear layers to masked layers
+03:53:50 [RANK 0] TASK 1/1: psychology
+03:53:56 [RANK 0] [psychology] training: 598 samples, batch_size=4, 400 iters, 268,435,456 trainable params
+03:53:58 [RANK 0] [psychology] iter 10/400 | loss=3.1081
+03:53:59 [RANK 0] [psychology] iter 20/400 | loss=4.0665
+03:54:01 [RANK 0] [psychology] iter 30/400 | loss=4.0163
+03:54:02 [RANK 0] [psychology] iter 40/400 | loss=3.2104
+03:54:04 [RANK 0] [psychology] iter 50/400 | loss=2.6899
+03:54:05 [RANK 0] [psychology] iter 60/400 | loss=2.2541
+03:54:07 [RANK 0] [psychology] iter 70/400 | loss=2.3403
+03:54:08 [RANK 0] [psychology] iter 80/400 | loss=2.1262
+03:54:10 [RANK 0] [psychology] iter 90/400 | loss=3.7196
+03:54:11 [RANK 0] [psychology] iter 100/400 | loss=2.8301
+03:54:13 [RANK 0] [psychology] iter 110/400 | loss=2.7149
+03:54:14 [RANK 0] [psychology] iter 120/400 | loss=2.3464
+03:54:16 [RANK 0] [psychology] iter 130/400 | loss=2.3863
+03:54:17 [RANK 0] [psychology] iter 140/400 | loss=2.8915
+03:54:19 [RANK 0] [psychology] iter 150/400 | loss=0.9904
+03:54:20 [RANK 0] [psychology] iter 160/400 | loss=1.5405
+03:54:22 [RANK 0] [psychology] iter 170/400 | loss=0.8957
+03:54:23 [RANK 0] [psychology] iter 180/400 | loss=1.5065
+03:54:25 [RANK 0] [psychology] iter 190/400 | loss=0.9099
+03:54:26 [RANK 0] [psychology] iter 200/400 | loss=2.1287
+03:54:28 [RANK 0] [psychology] iter 210/400 | loss=1.7478
+03:54:29 [RANK 0] [psychology] iter 220/400 | loss=0.9958
+03:54:31 [RANK 0] [psychology] iter 230/400 | loss=1.3228
+03:54:32 [RANK 0] [psychology] iter 240/400 | loss=1.1830
+03:54:34 [RANK 0] [psychology] iter 250/400 | loss=1.0754
+03:54:35 [RANK 0] [psychology] iter 260/400 | loss=1.6132
+03:54:37 [RANK 0] [psychology] iter 270/400 | loss=1.8277
+03:54:38 [RANK 0] [psychology] iter 280/400 | loss=1.9268
+03:54:40 [RANK 0] [psychology] iter 290/400 | loss=1.5161
+03:54:41 [RANK 0] [psychology] iter 300/400 | loss=0.6463
+03:54:43 [RANK 0] [psychology] iter 310/400 | loss=0.9285
+03:54:44 [RANK 0] [psychology] iter 320/400 | loss=0.3494
+03:54:46 [RANK 0] [psychology] iter 330/400 | loss=0.8230
+03:54:47 [RANK 0] [psychology] iter 340/400 | loss=1.0622
+03:54:49 [RANK 0] [psychology] iter 350/400 | loss=0.7797
+03:54:50 [RANK 0] [psychology] iter 360/400 | loss=1.4064
+03:54:52 [RANK 0] [psychology] iter 370/400 | loss=0.3699
+03:54:53 [RANK 0] [psychology] iter 380/400 | loss=0.3990
+03:54:55 [RANK 0] [psychology] iter 390/400 | loss=0.5610
+03:54:56 [RANK 0] [psychology] iter 400/400 | loss=0.5108
+03:54:58 [RANK 0] [psychology] mask saved to /scratch/gs4602/proj3/runs/random_sp8_s0/masks/psychology
+psychology           acc 14.50 (29/200) deleted 0.12601056694984436 -> 0.1322559081017971 train 70.1s eval 12.6s
+RUN DONE random_sp8_s0 mean 17.55 over 14 categories

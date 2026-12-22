@@ -1,0 +1,15 @@
+run,method,init,init_sparsity,steps,split_seed,train_seed,category,n_test,correct,accuracy,start_deleted,end_deleted,train_seconds,eval_seconds,gpu
+fft_st200_s1,fft,,,200,0,1,biology,180,41,22.77777777777778,,,67.9,24.1,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,business,198,28,14.141414141414142,,,63.9,25.1,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,chemistry,283,40,14.134275618374557,,,64.6,35.3,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,computer science,103,15,14.563106796116505,,,64.4,19.6,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,economics,211,44,20.85308056872038,,,62.4,25.4,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,engineering,243,28,11.522633744855968,,,68.7,28.2,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,health,205,74,36.09756097560975,,,63.5,25.3,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,history,96,17,17.708333333333332,,,66.1,20.0,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,law,276,54,19.565217391304348,,,65.2,30.1,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,math,338,78,23.076923076923077,,,62.6,32.7,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,other,231,31,13.41991341991342,,,65.3,25.8,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,philosophy,125,22,17.6,,,65.3,20.0,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,physics,325,43,13.23076923076923,,,64.0,33.1,NVIDIA A100-SXM4-40GB
+fft_st200_s1,fft,,,200,0,1,psychology,200,32,16.0,,,62.5,24.2,NVIDIA A100-SXM4-40GB

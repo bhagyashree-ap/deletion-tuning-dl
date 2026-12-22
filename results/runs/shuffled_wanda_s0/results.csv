@@ -1,0 +1,15 @@
+run,method,init,init_sparsity,steps,split_seed,train_seed,category,n_test,correct,accuracy,start_deleted,end_deleted,train_seconds,eval_seconds,gpu
+shuffled_wanda_s0,released,,,,0,0,biology,180,28,15.555555555555555,,0.01069055125117302,0.0,29.5,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,business,198,19,9.595959595959595,,0.0091455839574337,0.0,27.7,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,chemistry,283,28,9.89399293286219,,0.008468903601169586,0.0,32.8,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,computer science,103,10,9.70873786407767,,0.010630618780851364,0.0,21.7,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,economics,211,31,14.691943127962086,,0.00990348681807518,0.0,27.2,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,engineering,243,25,10.2880658436214,,0.008863277733325958,0.0,30.1,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,health,205,22,10.731707317073171,,0.009766586124897003,0.0,27.2,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,history,96,10,10.416666666666666,,0.010663419961929321,0.0,22.3,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,law,276,19,6.884057971014493,,0.009249832481145859,0.0,33.4,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,math,338,34,10.059171597633137,,0.008680898696184158,0.0,35.3,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,other,231,22,9.523809523809524,,0.00965404137969017,0.0,28.0,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,philosophy,125,8,6.4,,0.010542627424001694,0.0,22.4,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,physics,325,26,8.0,,0.008564949035644531,0.0,35.2,NVIDIA A100-SXM4-40GB
+shuffled_wanda_s0,released,,,,0,0,psychology,200,24,12.0,,0.010120715945959091,0.0,27.0,NVIDIA A100-SXM4-40GB

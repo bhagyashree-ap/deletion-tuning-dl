@@ -1,0 +1,15 @@
+{
+  "run": "fft_st200_s0",
+  "out": "/scratch/gs4602/proj3/runs",
+  "method": "fft",
+  "init": "wanda",
+  "init_sparsity": 0.00048828125,
+  "steps": 200,
+  "split_seed": 0,
+  "train_seed": 0,
+  "model_name": "llama1b",
+  "masks_dir": null,
+  "shuffle_masks": false,
+  "max_categories": null,
+  "max_questions": null
+}

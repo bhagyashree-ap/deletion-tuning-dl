@@ -1,0 +1,13 @@
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /scratch/gs4602/proj3/bin
+  uv
+  uvx
+everything's installed!
+torch 2.7.1+cu126 cuda True transformers 4.51.3
+Generating test split:   0%|          | 0/12032 [00:00<?, ? examples/s]Generating test split:   8%|▊         | 1000/12032 [00:00<00:02, 4655.22 examples/s]Generating test split: 100%|██████████| 12032/12032 [00:00<00:00, 45741.50 examples/s]
+Generating validation split:   0%|          | 0/70 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 70/70 [00:00<00:00, 5216.05 examples/s]
+MMLU-Pro test rows 12032
+Fetching 28 files:   0%|          | 0/28 [00:00<?, ?it/s]Fetching 28 files:  29%|██▊       | 8/28 [00:00<00:01, 10.99it/s]Fetching 28 files:  57%|█████▋    | 16/28 [00:00<00:00, 16.39it/s]Fetching 28 files:  86%|████████▌ | 24/28 [00:01<00:00, 18.33it/s]Fetching 28 files: 100%|██████████| 28/28 [00:01<00:00, 17.41it/s]
+masks /scratch/gs4602/proj3/released_masks
+GrpTRESMins=cpu=360000(77172),mem=N(479207100),energy=N(0),node=N(5417),billing=N(77172),fs/disk=N(0),vmem=N(0),pages=N(0),gres/gpu=18000(5516),gres/gpumem=N(0),gres/gpuutil=N(0)
+SETUP OK

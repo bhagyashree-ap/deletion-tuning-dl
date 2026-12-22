@@ -1,0 +1,120 @@
+23:35:07 [RANK 0] TASK 1/1: biology
+23:35:08 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+23:35:08 [RANK 0] [biology] iter 10/20 | loss=5.3794
+23:35:09 [RANK 0] [biology] iter 20/20 | loss=5.2932
+23:35:09 [RANK 0] [biology] mask saved to /tmp/tmpfel9rjwe/wanda/masks/biology
+23:35:09 [RANK 0] TASK 1/1: computer science
+23:35:09 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:09 [RANK 0] [computer science] iter 10/20 | loss=5.2070
+23:35:10 [RANK 0] [computer science] iter 20/20 | loss=5.2730
+23:35:10 [RANK 0] [computer science] mask saved to /tmp/tmpfel9rjwe/wanda/masks/computer_science
+23:35:10 [RANK 0] TASK 1/1: biology
+23:35:10 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:10 [RANK 0] [biology] iter 10/20 | loss=5.3527
+23:35:10 [RANK 0] [biology] iter 20/20 | loss=5.2975
+23:35:11 [RANK 0] [biology] mask saved to /tmp/tmpfel9rjwe/rand0/masks/biology
+23:35:11 [RANK 0] TASK 1/1: computer science
+23:35:11 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:11 [RANK 0] [computer science] iter 10/20 | loss=5.2847
+23:35:11 [RANK 0] [computer science] iter 20/20 | loss=5.2783
+23:35:12 [RANK 0] [computer science] mask saved to /tmp/tmpfel9rjwe/rand0/masks/computer_science
+23:35:12 [RANK 0] TASK 1/1: biology
+23:35:12 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:12 [RANK 0] [biology] iter 10/20 | loss=5.3253
+23:35:12 [RANK 0] [biology] iter 20/20 | loss=5.4062
+23:35:12 [RANK 0] [biology] mask saved to /tmp/tmpfel9rjwe/rand1/masks/biology
+23:35:13 [RANK 0] TASK 1/1: computer science
+23:35:13 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:13 [RANK 0] [computer science] iter 10/20 | loss=5.2428
+23:35:13 [RANK 0] [computer science] iter 20/20 | loss=5.2512
+23:35:13 [RANK 0] [computer science] mask saved to /tmp/tmpfel9rjwe/rand1/masks/computer_science
+23:35:14 [RANK 0] TASK 1/1: biology
+23:35:14 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:14 [RANK 0] [biology] iter 10/20 | loss=5.3794
+23:35:14 [RANK 0] [biology] iter 20/20 | loss=5.2932
+23:35:14 [RANK 0] [biology] mask saved to /tmp/tmpfel9rjwe/wanda_again/masks/biology
+23:35:15 [RANK 0] TASK 1/1: computer science
+23:35:15 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:35:15 [RANK 0] [computer science] iter 10/20 | loss=5.2070
+23:35:15 [RANK 0] [computer science] iter 20/20 | loss=5.2730
+23:35:15 [RANK 0] [computer science] mask saved to /tmp/tmpfel9rjwe/wanda_again/masks/computer_science
+23:35:16 [RANK 0] TASK 1/1: biology
+23:35:16 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 149,184 trainable params
+23:35:16 [RANK 0] [biology] iter 10/20 | loss=5.3504
+23:35:16 [RANK 0] [biology] iter 20/20 | loss=5.2957
+23:35:16 [RANK 0] [biology] model saved to /tmp/tmpfel9rjwe/fft/models/biology
+23:35:17 [RANK 0] TASK 1/1: computer science
+23:35:17 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 149,184 trainable params
+23:35:17 [RANK 0] [computer science] iter 10/20 | loss=5.2828
+23:35:17 [RANK 0] [computer science] iter 20/20 | loss=5.2800
+23:35:17 [RANK 0] [computer science] model saved to /tmp/tmpfel9rjwe/fft/models/computer_science
+ALL CHECKS PASSED
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:35:29 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:35:29 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+biology              acc 10.00 (2/20) deleted None -> None train 0.0s eval 19.5s
+business             acc 20.00 (4/20) deleted None -> None train 0.0s eval 2.2s
+RUN DONE base mean 15.00 over 2 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:36:16 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:36:16 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+biology              acc 10.00 (2/20) deleted None -> 0.008680429309606552 train 0.0s eval 6.3s
+business             acc 15.00 (3/20) deleted None -> 0.007633645087480545 train 0.0s eval 2.8s
+RUN DONE released mean 12.50 over 2 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:36:51 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:36:51 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+23:37:15 [RANK 0] TASK 1/1: biology
+23:37:22 [RANK 0] [biology] training: 537 samples, batch_size=4, 20 iters, 268,435,456 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+23:37:24 [RANK 0] [biology] iter 10/20 | loss=2.0134
+23:37:26 [RANK 0] [biology] iter 20/20 | loss=1.8324
+23:37:26 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/smoke/1797896121/wanda/masks/biology
+biology              acc 15.00 (3/20) deleted 0.001836586743593216 -> 0.002344425767660141 train 17.3s eval 2.8s
+Converted 16 linear layers to masked layers
+23:37:32 [RANK 0] TASK 1/1: business
+23:37:39 [RANK 0] [business] training: 591 samples, batch_size=4, 20 iters, 268,435,456 trainable params
+23:37:41 [RANK 0] [business] iter 10/20 | loss=4.0744
+23:37:42 [RANK 0] [business] iter 20/20 | loss=2.9458
+23:37:43 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/smoke/1797896121/wanda/masks/business
+business             acc 10.00 (2/20) deleted 0.001836620271205902 -> 0.0024001970887184143 train 13.6s eval 2.8s
+RUN DONE wanda mean 12.50 over 2 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:37:54 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:37:54 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+23:38:18 [RANK 0] TASK 1/1: biology
+23:38:24 [RANK 0] [biology] training: 537 samples, batch_size=4, 20 iters, 268,435,456 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+23:38:26 [RANK 0] [biology] iter 10/20 | loss=1.7789
+23:38:27 [RANK 0] [biology] iter 20/20 | loss=2.4582
+23:38:28 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/smoke/1797896121/random/masks/biology
+biology              acc 10.00 (2/20) deleted 0.0018365494906902313 -> 0.002324197441339493 train 16.2s eval 2.8s
+Converted 16 linear layers to masked layers
+23:38:33 [RANK 0] TASK 1/1: business
+23:38:39 [RANK 0] [business] training: 591 samples, batch_size=4, 20 iters, 268,435,456 trainable params
+23:38:41 [RANK 0] [business] iter 10/20 | loss=4.1327
+23:38:43 [RANK 0] [business] iter 20/20 | loss=3.1473
+23:38:43 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/smoke/1797896121/random/masks/business
+business             acc 10.00 (2/20) deleted 0.0018367543816566467 -> 0.002457577735185623 train 12.1s eval 2.9s
+RUN DONE random mean 10.00 over 2 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:38:55 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:38:55 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:39:19 [RANK 0] TASK 1/1: biology
+23:39:21 [RANK 0] [biology] training: 537 samples, batch_size=4, 20 iters, 1,235,814,400 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+23:39:24 [RANK 0] [biology] iter 10/20 | loss=1.7297
+23:39:26 [RANK 0] [biology] iter 20/20 | loss=2.3672
+23:39:40 [RANK 0] [biology] model saved to /scratch/gs4602/proj3/smoke/1797896121/fft/models/biology
+biology              acc 10.00 (2/20) deleted None -> None train 27.3s eval 15.6s
+RUN DONE fft mean 10.00 over 1 categories
+start deleted wanda 0.001837 random 0.001837 | mask Jaccard 0.3349
+SMOKE OK

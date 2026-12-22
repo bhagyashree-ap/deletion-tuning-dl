@@ -1,0 +1,19 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+04:48:22 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+04:48:22 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+biology              acc 16.67 (30/180) deleted None -> 0.010687120258808136 train 0.0s eval 27.1s
+business             acc 9.60 (19/198) deleted None -> 0.009147141128778458 train 0.0s eval 25.0s
+chemistry            acc 9.54 (27/283) deleted None -> 0.008474461734294891 train 0.0s eval 30.1s
+computer science     acc 9.71 (10/103) deleted None -> 0.01063133031129837 train 0.0s eval 19.4s
+economics            acc 12.80 (27/211) deleted None -> 0.009902667254209518 train 0.0s eval 25.0s
+engineering          acc 11.11 (27/243) deleted None -> 0.008856303989887238 train 0.0s eval 28.0s
+health               acc 11.22 (23/205) deleted None -> 0.009767718613147736 train 0.0s eval 25.0s
+history              acc 9.38 (9/96) deleted None -> 0.010675579309463501 train 0.0s eval 20.2s
+law                  acc 7.25 (20/276) deleted None -> 0.009242657572031021 train 0.0s eval 31.2s
+math                 acc 9.76 (33/338) deleted None -> 0.008681636303663254 train 0.0s eval 31.9s
+other                acc 9.96 (23/231) deleted None -> 0.009645950049161911 train 0.0s eval 24.8s
+philosophy           acc 6.40 (8/125) deleted None -> 0.010525133460760117 train 0.0s eval 19.9s
+physics              acc 7.69 (25/325) deleted None -> 0.008556198328733444 train 0.0s eval 31.0s
+psychology           acc 12.00 (24/200) deleted None -> 0.010131768882274628 train 0.0s eval 24.4s
+RUN DONE shuffled_randomp_s0 mean 10.22 over 14 categories

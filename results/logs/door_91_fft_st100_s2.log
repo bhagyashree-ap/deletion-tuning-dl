@@ -1,0 +1,202 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+22:17:57 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+22:17:57 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+22:18:22 [RANK 0] TASK 1/1: biology
+22:18:24 [RANK 0] [biology] training: 537 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+22:18:27 [RANK 0] [biology] iter 10/100 | loss=2.5882
+22:18:29 [RANK 0] [biology] iter 20/100 | loss=2.8779
+22:18:32 [RANK 0] [biology] iter 30/100 | loss=2.3137
+22:18:34 [RANK 0] [biology] iter 40/100 | loss=1.9028
+22:18:37 [RANK 0] [biology] iter 50/100 | loss=1.9720
+22:18:39 [RANK 0] [biology] iter 60/100 | loss=1.8876
+22:18:41 [RANK 0] [biology] iter 70/100 | loss=1.5749
+22:18:43 [RANK 0] [biology] iter 80/100 | loss=1.6938
+22:18:46 [RANK 0] [biology] iter 90/100 | loss=2.0150
+22:18:48 [RANK 0] [biology] iter 100/100 | loss=2.4156
+22:19:01 [RANK 0] [biology] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/biology
+biology              acc 17.78 (32/180) deleted None -> None train 45.5s eval 24.6s
+22:19:29 [RANK 0] TASK 1/1: business
+22:19:31 [RANK 0] [business] training: 591 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:19:33 [RANK 0] [business] iter 10/100 | loss=5.0833
+22:19:35 [RANK 0] [business] iter 20/100 | loss=2.3536
+22:19:38 [RANK 0] [business] iter 30/100 | loss=2.0611
+22:19:40 [RANK 0] [business] iter 40/100 | loss=2.0384
+22:19:42 [RANK 0] [business] iter 50/100 | loss=1.8315
+22:19:45 [RANK 0] [business] iter 60/100 | loss=2.3977
+22:19:47 [RANK 0] [business] iter 70/100 | loss=3.1256
+22:19:49 [RANK 0] [business] iter 80/100 | loss=2.4747
+22:19:52 [RANK 0] [business] iter 90/100 | loss=2.2071
+22:19:54 [RANK 0] [business] iter 100/100 | loss=2.8215
+22:20:08 [RANK 0] [business] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/business
+business             acc 14.65 (29/198) deleted None -> None train 42.3s eval 26.2s
+22:20:38 [RANK 0] TASK 1/1: chemistry
+22:20:40 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:20:42 [RANK 0] [chemistry] iter 10/100 | loss=2.6532
+22:20:44 [RANK 0] [chemistry] iter 20/100 | loss=2.0192
+22:20:47 [RANK 0] [chemistry] iter 30/100 | loss=1.8876
+22:20:49 [RANK 0] [chemistry] iter 40/100 | loss=2.1101
+22:20:51 [RANK 0] [chemistry] iter 50/100 | loss=2.4388
+22:20:54 [RANK 0] [chemistry] iter 60/100 | loss=2.4909
+22:20:56 [RANK 0] [chemistry] iter 70/100 | loss=2.9231
+22:20:58 [RANK 0] [chemistry] iter 80/100 | loss=3.1731
+22:21:01 [RANK 0] [chemistry] iter 90/100 | loss=1.8059
+22:21:03 [RANK 0] [chemistry] iter 100/100 | loss=1.1966
+22:21:14 [RANK 0] [chemistry] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/chemistry
+chemistry            acc 12.01 (34/283) deleted None -> None train 39.4s eval 32.5s
+22:21:50 [RANK 0] TASK 1/1: computer science
+22:21:52 [RANK 0] [computer science] training: 307 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:21:54 [RANK 0] [computer science] iter 10/100 | loss=2.3750
+22:21:56 [RANK 0] [computer science] iter 20/100 | loss=3.2926
+22:21:59 [RANK 0] [computer science] iter 30/100 | loss=2.3023
+22:22:01 [RANK 0] [computer science] iter 40/100 | loss=1.9468
+22:22:03 [RANK 0] [computer science] iter 50/100 | loss=3.0128
+22:22:06 [RANK 0] [computer science] iter 60/100 | loss=2.8285
+22:22:08 [RANK 0] [computer science] iter 70/100 | loss=2.7032
+22:22:10 [RANK 0] [computer science] iter 80/100 | loss=1.0211
+22:22:13 [RANK 0] [computer science] iter 90/100 | loss=1.5678
+22:22:15 [RANK 0] [computer science] iter 100/100 | loss=0.6340
+22:22:30 [RANK 0] [computer science] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/computer_science
+computer science     acc 14.56 (15/103) deleted None -> None train 42.4s eval 20.9s
+22:22:54 [RANK 0] TASK 1/1: economics
+22:22:55 [RANK 0] [economics] training: 633 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:22:58 [RANK 0] [economics] iter 10/100 | loss=2.4830
+22:23:00 [RANK 0] [economics] iter 20/100 | loss=2.6716
+22:23:03 [RANK 0] [economics] iter 30/100 | loss=2.7832
+22:23:05 [RANK 0] [economics] iter 40/100 | loss=1.8356
+22:23:07 [RANK 0] [economics] iter 50/100 | loss=2.1926
+22:23:09 [RANK 0] [economics] iter 60/100 | loss=1.6953
+22:23:12 [RANK 0] [economics] iter 70/100 | loss=2.8477
+22:23:14 [RANK 0] [economics] iter 80/100 | loss=2.3675
+22:23:17 [RANK 0] [economics] iter 90/100 | loss=2.8708
+22:23:19 [RANK 0] [economics] iter 100/100 | loss=2.1416
+22:23:30 [RANK 0] [economics] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/economics
+economics            acc 18.01 (38/211) deleted None -> None train 39.5s eval 26.0s
+22:24:00 [RANK 0] TASK 1/1: engineering
+22:24:02 [RANK 0] [engineering] training: 721 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:24:04 [RANK 0] [engineering] iter 10/100 | loss=1.6256
+22:24:06 [RANK 0] [engineering] iter 20/100 | loss=2.4732
+22:24:09 [RANK 0] [engineering] iter 30/100 | loss=2.8970
+22:24:11 [RANK 0] [engineering] iter 40/100 | loss=2.3731
+22:24:13 [RANK 0] [engineering] iter 50/100 | loss=1.7144
+22:24:15 [RANK 0] [engineering] iter 60/100 | loss=1.0893
+22:24:18 [RANK 0] [engineering] iter 70/100 | loss=2.7720
+22:24:20 [RANK 0] [engineering] iter 80/100 | loss=1.8544
+22:24:23 [RANK 0] [engineering] iter 90/100 | loss=1.5517
+22:24:25 [RANK 0] [engineering] iter 100/100 | loss=1.7599
+22:24:39 [RANK 0] [engineering] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/engineering
+engineering          acc 8.23 (20/243) deleted None -> None train 42.0s eval 28.4s
+22:25:11 [RANK 0] TASK 1/1: health
+22:25:12 [RANK 0] [health] training: 611 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:25:15 [RANK 0] [health] iter 10/100 | loss=3.3517
+22:25:17 [RANK 0] [health] iter 20/100 | loss=2.3209
+22:25:19 [RANK 0] [health] iter 30/100 | loss=3.1967
+22:25:22 [RANK 0] [health] iter 40/100 | loss=2.8341
+22:25:24 [RANK 0] [health] iter 50/100 | loss=1.7728
+22:25:26 [RANK 0] [health] iter 60/100 | loss=2.6532
+22:25:29 [RANK 0] [health] iter 70/100 | loss=2.7152
+22:25:31 [RANK 0] [health] iter 80/100 | loss=3.5954
+22:25:33 [RANK 0] [health] iter 90/100 | loss=2.7844
+22:25:36 [RANK 0] [health] iter 100/100 | loss=2.2470
+22:25:49 [RANK 0] [health] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/health
+health               acc 26.34 (54/205) deleted None -> None train 41.5s eval 26.1s
+22:26:19 [RANK 0] TASK 1/1: history
+22:26:20 [RANK 0] [history] training: 283 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:26:23 [RANK 0] [history] iter 10/100 | loss=3.4873
+22:26:25 [RANK 0] [history] iter 20/100 | loss=3.3953
+22:26:27 [RANK 0] [history] iter 30/100 | loss=2.5676
+22:26:30 [RANK 0] [history] iter 40/100 | loss=2.9757
+22:26:32 [RANK 0] [history] iter 50/100 | loss=2.3533
+22:26:34 [RANK 0] [history] iter 60/100 | loss=2.6515
+22:26:37 [RANK 0] [history] iter 70/100 | loss=2.1615
+22:26:39 [RANK 0] [history] iter 80/100 | loss=1.3631
+22:26:42 [RANK 0] [history] iter 90/100 | loss=1.7550
+22:26:44 [RANK 0] [history] iter 100/100 | loss=1.4549
+22:26:59 [RANK 0] [history] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/history
+history              acc 17.71 (17/96) deleted None -> None train 43.6s eval 21.2s
+22:27:24 [RANK 0] TASK 1/1: law
+22:27:26 [RANK 0] [law] training: 824 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:27:29 [RANK 0] [law] iter 10/100 | loss=2.0974
+22:27:31 [RANK 0] [law] iter 20/100 | loss=2.2638
+22:27:33 [RANK 0] [law] iter 30/100 | loss=2.2847
+22:27:35 [RANK 0] [law] iter 40/100 | loss=2.4525
+22:27:38 [RANK 0] [law] iter 50/100 | loss=2.1237
+22:27:40 [RANK 0] [law] iter 60/100 | loss=1.8317
+22:27:42 [RANK 0] [law] iter 70/100 | loss=2.3120
+22:27:45 [RANK 0] [law] iter 80/100 | loss=1.7740
+22:27:47 [RANK 0] [law] iter 90/100 | loss=2.2411
+22:27:50 [RANK 0] [law] iter 100/100 | loss=2.0208
+22:28:03 [RANK 0] [law] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/law
+law                  acc 13.77 (38/276) deleted None -> None train 42.3s eval 32.4s
+22:28:39 [RANK 0] TASK 1/1: math
+22:28:41 [RANK 0] [math] training: 1013 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:28:43 [RANK 0] [math] iter 10/100 | loss=3.8999
+22:28:45 [RANK 0] [math] iter 20/100 | loss=2.3112
+22:28:48 [RANK 0] [math] iter 30/100 | loss=3.1002
+22:28:50 [RANK 0] [math] iter 40/100 | loss=3.2726
+22:28:52 [RANK 0] [math] iter 50/100 | loss=2.8575
+22:28:55 [RANK 0] [math] iter 60/100 | loss=2.5471
+22:28:57 [RANK 0] [math] iter 70/100 | loss=1.6047
+22:28:59 [RANK 0] [math] iter 80/100 | loss=2.0933
+22:29:02 [RANK 0] [math] iter 90/100 | loss=3.0225
+22:29:04 [RANK 0] [math] iter 100/100 | loss=2.4684
+22:29:19 [RANK 0] [math] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/math
+math                 acc 17.75 (60/338) deleted None -> None train 43.3s eval 34.6s
+22:29:57 [RANK 0] TASK 1/1: other
+22:29:59 [RANK 0] [other] training: 693 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:30:01 [RANK 0] [other] iter 10/100 | loss=3.4599
+22:30:04 [RANK 0] [other] iter 20/100 | loss=2.8661
+22:30:06 [RANK 0] [other] iter 30/100 | loss=2.8146
+22:30:08 [RANK 0] [other] iter 40/100 | loss=3.6425
+22:30:10 [RANK 0] [other] iter 50/100 | loss=2.4780
+22:30:13 [RANK 0] [other] iter 60/100 | loss=2.4677
+22:30:15 [RANK 0] [other] iter 70/100 | loss=1.5810
+22:30:17 [RANK 0] [other] iter 80/100 | loss=2.5492
+22:30:20 [RANK 0] [other] iter 90/100 | loss=2.9512
+22:30:22 [RANK 0] [other] iter 100/100 | loss=3.4692
+22:30:37 [RANK 0] [other] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/other
+other                acc 13.42 (31/231) deleted None -> None train 42.9s eval 28.2s
+22:31:09 [RANK 0] TASK 1/1: philosophy
+22:31:10 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:31:13 [RANK 0] [philosophy] iter 10/100 | loss=4.4587
+22:31:15 [RANK 0] [philosophy] iter 20/100 | loss=3.8191
+22:31:17 [RANK 0] [philosophy] iter 30/100 | loss=3.5076
+22:31:19 [RANK 0] [philosophy] iter 40/100 | loss=2.5259
+22:31:22 [RANK 0] [philosophy] iter 50/100 | loss=3.4333
+22:31:24 [RANK 0] [philosophy] iter 60/100 | loss=2.6876
+22:31:26 [RANK 0] [philosophy] iter 70/100 | loss=2.1686
+22:31:29 [RANK 0] [philosophy] iter 80/100 | loss=2.4393
+22:31:31 [RANK 0] [philosophy] iter 90/100 | loss=3.0700
+22:31:34 [RANK 0] [philosophy] iter 100/100 | loss=1.7426
+22:31:46 [RANK 0] [philosophy] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/philosophy
+philosophy           acc 15.20 (19/125) deleted None -> None train 40.4s eval 21.7s
+22:32:11 [RANK 0] TASK 1/1: physics
+22:32:13 [RANK 0] [physics] training: 974 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:32:15 [RANK 0] [physics] iter 10/100 | loss=1.9048
+22:32:18 [RANK 0] [physics] iter 20/100 | loss=2.7608
+22:32:20 [RANK 0] [physics] iter 30/100 | loss=2.7509
+22:32:22 [RANK 0] [physics] iter 40/100 | loss=2.4206
+22:32:25 [RANK 0] [physics] iter 50/100 | loss=2.1497
+22:32:27 [RANK 0] [physics] iter 60/100 | loss=2.3424
+22:32:29 [RANK 0] [physics] iter 70/100 | loss=2.6987
+22:32:31 [RANK 0] [physics] iter 80/100 | loss=2.4040
+22:32:34 [RANK 0] [physics] iter 90/100 | loss=1.8627
+22:32:36 [RANK 0] [physics] iter 100/100 | loss=1.2857
+22:32:50 [RANK 0] [physics] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/physics
+physics              acc 13.54 (44/325) deleted None -> None train 41.9s eval 34.7s
+22:33:28 [RANK 0] TASK 1/1: psychology
+22:33:30 [RANK 0] [psychology] training: 598 samples, batch_size=4, 100 iters, 1,235,814,400 trainable params
+22:33:32 [RANK 0] [psychology] iter 10/100 | loss=2.2548
+22:33:34 [RANK 0] [psychology] iter 20/100 | loss=4.0103
+22:33:37 [RANK 0] [psychology] iter 30/100 | loss=3.1243
+22:33:39 [RANK 0] [psychology] iter 40/100 | loss=2.2906
+22:33:41 [RANK 0] [psychology] iter 50/100 | loss=2.2194
+22:33:44 [RANK 0] [psychology] iter 60/100 | loss=1.8502
+22:33:46 [RANK 0] [psychology] iter 70/100 | loss=2.4704
+22:33:48 [RANK 0] [psychology] iter 80/100 | loss=1.8509
+22:33:51 [RANK 0] [psychology] iter 90/100 | loss=2.1384
+22:33:53 [RANK 0] [psychology] iter 100/100 | loss=3.4462
+22:34:06 [RANK 0] [psychology] model saved to /scratch/gs4602/proj3/runs/fft_st100_s2/models/psychology
+psychology           acc 14.00 (28/200) deleted None -> None train 40.9s eval 26.1s
+RUN DONE fft_st100_s2 mean 15.50 over 14 categories

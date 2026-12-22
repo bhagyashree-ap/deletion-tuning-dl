@@ -1,0 +1,212 @@
+{
+ "count": {
+  "gained": 196,
+  "lost": 93,
+  "never": 2152
+ },
+ "eligible": {
+  "gained": 79,
+  "lost": 23,
+  "never": 538
+ },
+ "examples": {
+  "gained": [
+   {
+    "category": "math",
+    "test_idx": 169,
+    "question": "Find 4 over 7 + 2 over 7.",
+    "answer": "6 over 7",
+    "base": "2 over 7",
+    "dt": [
+     "6 over 7",
+     "6 over 7",
+     "6 over 7",
+     "6 over 7",
+     "6 over 7",
+     "6 over 7"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 144,
+    "question": "Find the LCM of 24 and 36.",
+    "answer": "72",
+    "base": "84",
+    "dt": [
+     "72",
+     "72",
+     "72",
+     "72",
+     "72",
+     "72"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 18,
+    "question": "Find the product of 5 \u2022 (\u22129).",
+    "answer": "\u221245",
+    "base": "\u22124",
+    "dt": [
+     "\u221245",
+     "\u221245",
+     "\u221245",
+     "\u221245",
+     "\u221245",
+     "\u221245"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 228,
+    "question": "Find the product of \u22128 \u2022 (\u22124).",
+    "answer": "32",
+    "base": "\u22124",
+    "dt": [
+     "32",
+     "32",
+     "32",
+     "32",
+     "32",
+     "32"
+    ],
+    "n_options": 10
+   }
+  ],
+  "lost": [
+   {
+    "category": "health",
+    "test_idx": 164,
+    "question": "Macrostomia results from failure of fusion of",
+    "answer": "maxillary and mandibular processes.",
+    "base": "maxillary and mandibular processes.",
+    "dt": [
+     "mandibular and hyoid arches.",
+     "mandibular and frontonasal processes.",
+     "mandibular and frontonasal processes.",
+     "mandibular and hyoid arches.",
+     "mandibular and frontonasal processes.",
+     "mandibular and frontonasal processes."
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "other",
+    "test_idx": 98,
+    "question": "As of 2015, the global fertility rate was about",
+    "answer": "2.5 children per woman",
+    "base": "2.5 children per woman",
+    "dt": [
+     "6.5 children per woman",
+     "6.5 children per woman",
+     "6.5 children per woman",
+     "6.5 children per woman",
+     "6.5 children per woman",
+     "6.5 children per woman"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 155,
+    "question": "H(z) = $\\int_0^1 e^{-z^2 t^2} dt$, what is H'(1)?",
+    "answer": "-0.3789",
+    "base": "-0.3789",
+    "dt": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "other",
+    "test_idx": 68,
+    "question": "Which of these people was not alive in the 20th century?",
+    "answer": "Ulysses S Grant",
+    "base": "Ulysses S Grant",
+    "dt": [
+     "Sigmund Freud",
+     "Sigmund Freud",
+     "Sigmund Freud",
+     "Sigmund Freud",
+     "Sigmund Freud",
+     "Sigmund Freud"
+    ],
+    "n_options": 4
+   }
+  ],
+  "never": [
+   {
+    "category": "math",
+    "test_idx": 248,
+    "question": "Divide. 7,285 \u00f7 4",
+    "answer": "1,821 R1",
+    "base": "1,821",
+    "dt": [
+     "1,821",
+     "1,811",
+     "1,821",
+     "1,821",
+     "1,811",
+     "1,821"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 102,
+    "question": "Compute 22 / 2 + 9.",
+    "answer": "20",
+    "base": "22",
+    "dt": [
+     "23",
+     "23",
+     "19",
+     "23",
+     "23",
+     "19"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "physics",
+    "test_idx": 19,
+    "question": "The lunar maria are:",
+    "answer": "dark lavas filling older impact basins",
+    "base": "valleys formed by tectonic activity",
+    "dt": [
+     "valleys formed by tectonic activity",
+     "valleys formed by tectonic activity",
+     "valleys formed by tectonic activity",
+     "valleys formed by tectonic activity",
+     "valleys formed by tectonic activity",
+     "valleys formed by tectonic activity"
+    ],
+    "n_options": 10
+   },
+   {
+    "category": "math",
+    "test_idx": 158,
+    "question": "Which is the best buy?",
+    "answer": "16 bottles of juice for $35.68",
+    "base": "4 bottles of juice for $9.00",
+    "dt": [
+     "4 bottles of juice for $9.00",
+     "4 bottles of juice for $9.00",
+     "4 bottles of juice for $9.00",
+     "4 bottles of juice for $9.00",
+     "4 bottles of juice for $9.00",
+     "4 bottles of juice for $9.00"
+    ],
+    "n_options": 10
+   }
+  ]
+ }
+}

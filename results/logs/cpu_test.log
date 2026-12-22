@@ -1,0 +1,83 @@
+biology              acc 40.00 (6/15) deleted None -> None train 0.0s eval 2.5s
+computer science     acc 33.33 (5/15) deleted None -> None train 0.0s eval 0.2s
+RUN DONE base mean 36.67 over 2 categories
+Converted 2 linear layers to masked layers
+23:29:16 [RANK 0] TASK 1/1: biology
+23:29:16 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+23:29:17 [RANK 0] [biology] iter 10/20 | loss=5.3011
+23:29:17 [RANK 0] [biology] iter 20/20 | loss=5.2750
+23:29:17 [RANK 0] [biology] mask saved to /tmp/tmp3aj8ly54/wanda/masks/biology
+biology              acc 40.00 (6/15) deleted 0.01123046875 -> 0.011871337890625 train 0.7s eval 0.2s
+Converted 2 linear layers to masked layers
+23:29:17 [RANK 0] TASK 1/1: computer science
+23:29:17 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:17 [RANK 0] [computer science] iter 10/20 | loss=5.2056
+23:29:18 [RANK 0] [computer science] iter 20/20 | loss=5.3179
+23:29:18 [RANK 0] [computer science] mask saved to /tmp/tmp3aj8ly54/wanda/masks/computer_science
+computer science     acc 33.33 (5/15) deleted 0.01123046875 -> 0.011810302734375 train 0.4s eval 0.2s
+RUN DONE wanda mean 36.67 over 2 categories
+Converted 2 linear layers to masked layers
+23:29:18 [RANK 0] TASK 1/1: biology
+23:29:18 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:18 [RANK 0] [biology] iter 10/20 | loss=5.1799
+23:29:18 [RANK 0] [biology] iter 20/20 | loss=5.3679
+23:29:18 [RANK 0] [biology] mask saved to /tmp/tmp3aj8ly54/rand0/masks/biology
+biology              acc 40.00 (6/15) deleted 0.01123046875 -> 0.0118408203125 train 0.4s eval 0.2s
+Converted 2 linear layers to masked layers
+23:29:19 [RANK 0] TASK 1/1: computer science
+23:29:19 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:19 [RANK 0] [computer science] iter 10/20 | loss=5.3594
+23:29:19 [RANK 0] [computer science] iter 20/20 | loss=5.2721
+23:29:19 [RANK 0] [computer science] mask saved to /tmp/tmp3aj8ly54/rand0/masks/computer_science
+computer science     acc 33.33 (5/15) deleted 0.011199951171875 -> 0.01171875 train 0.4s eval 0.2s
+RUN DONE rand0 mean 36.67 over 2 categories
+Converted 2 linear layers to masked layers
+23:29:19 [RANK 0] TASK 1/1: biology
+23:29:19 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:19 [RANK 0] [biology] iter 10/20 | loss=5.3137
+23:29:20 [RANK 0] [biology] iter 20/20 | loss=5.1296
+23:29:20 [RANK 0] [biology] mask saved to /tmp/tmp3aj8ly54/rand1/masks/biology
+biology              acc 40.00 (6/15) deleted 0.011474609375 -> 0.01220703125 train 0.4s eval 0.2s
+Converted 2 linear layers to masked layers
+23:29:20 [RANK 0] TASK 1/1: computer science
+23:29:20 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:20 [RANK 0] [computer science] iter 10/20 | loss=5.2687
+23:29:20 [RANK 0] [computer science] iter 20/20 | loss=5.3153
+23:29:20 [RANK 0] [computer science] mask saved to /tmp/tmp3aj8ly54/rand1/masks/computer_science
+computer science     acc 33.33 (5/15) deleted 0.011505126953125 -> 0.012176513671875 train 0.4s eval 0.2s
+RUN DONE rand1 mean 36.67 over 2 categories
+Converted 2 linear layers to masked layers
+23:29:21 [RANK 0] TASK 1/1: biology
+23:29:21 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:21 [RANK 0] [biology] iter 10/20 | loss=5.3011
+23:29:21 [RANK 0] [biology] iter 20/20 | loss=5.2750
+23:29:21 [RANK 0] [biology] mask saved to /tmp/tmp3aj8ly54/wanda_again/masks/biology
+biology              acc 40.00 (6/15) deleted 0.01123046875 -> 0.011871337890625 train 0.4s eval 0.2s
+Converted 2 linear layers to masked layers
+23:29:21 [RANK 0] TASK 1/1: computer science
+23:29:21 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 32,768 trainable params
+23:29:22 [RANK 0] [computer science] iter 10/20 | loss=5.2056
+23:29:22 [RANK 0] [computer science] iter 20/20 | loss=5.3179
+23:29:22 [RANK 0] [computer science] mask saved to /tmp/tmp3aj8ly54/wanda_again/masks/computer_science
+computer science     acc 33.33 (5/15) deleted 0.01123046875 -> 0.011810302734375 train 0.4s eval 0.2s
+RUN DONE wanda_again mean 36.67 over 2 categories
+23:29:22 [RANK 0] TASK 1/1: biology
+23:29:22 [RANK 0] [biology] training: 45 samples, batch_size=4, 20 iters, 149,184 trainable params
+23:29:22 [RANK 0] [biology] iter 10/20 | loss=5.3504
+23:29:22 [RANK 0] [biology] iter 20/20 | loss=5.2957
+23:29:23 [RANK 0] [biology] model saved to /tmp/tmp3aj8ly54/fft/models/biology
+biology              acc 40.00 (6/15) deleted None -> None train 0.5s eval 0.2s
+23:29:23 [RANK 0] TASK 1/1: computer science
+23:29:23 [RANK 0] [computer science] training: 45 samples, batch_size=4, 20 iters, 149,184 trainable params
+23:29:23 [RANK 0] [computer science] iter 10/20 | loss=5.2826
+23:29:23 [RANK 0] [computer science] iter 20/20 | loss=5.2801
+23:29:23 [RANK 0] [computer science] model saved to /tmp/tmp3aj8ly54/fft/models/computer_science
+computer science     acc 33.33 (5/15) deleted None -> None train 0.5s eval 0.2s
+RUN DONE fft mean 36.67 over 2 categories
+biology              acc 40.00 (6/15) deleted None -> 0.011871337890625 train 0.0s eval 0.2s
+computer science     acc 33.33 (5/15) deleted None -> 0.011810302734375 train 0.0s eval 0.2s
+RUN DONE released mean 36.67 over 2 categories
+RUN DONE wanda mean 36.67 over 2 categories
+ALL CHECKS PASSED
+rc 0

@@ -1,0 +1,15 @@
+run,method,init,init_sparsity,steps,split_seed,train_seed,category,n_test,correct,accuracy,start_deleted,end_deleted,train_seconds,eval_seconds,gpu
+base,base,,,,0,0,biology,180,28,15.555555555555555,,,0.0,15.1,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,business,198,19,9.595959595959595,,,0.0,12.2,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,chemistry,283,30,10.60070671378092,,,0.0,17.4,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,computer science,103,9,8.737864077669903,,,0.0,6.5,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,economics,211,31,14.691943127962086,,,0.0,11.9,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,engineering,243,24,9.876543209876543,,,0.0,14.7,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,health,205,25,12.195121951219512,,,0.0,12.0,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,history,96,10,10.416666666666666,,,0.0,7.5,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,law,276,18,6.521739130434782,,,0.0,17.5,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,math,338,32,9.467455621301776,,,0.0,19.4,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,other,231,23,9.956709956709958,,,0.0,12.6,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,philosophy,125,9,7.2,,,0.0,7.0,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,physics,325,28,8.615384615384615,,,0.0,19.4,NVIDIA A100-SXM4-40GB
+base,base,,,,0,0,psychology,200,22,11.0,,,0.0,11.5,NVIDIA A100-SXM4-40GB

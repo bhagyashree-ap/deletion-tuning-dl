@@ -1,0 +1,19 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+23:43:41 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+23:43:41 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+biology              acc 23.89 (43/180) deleted None -> 0.008680429309606552 train 0.0s eval 15.1s
+business             acc 15.15 (30/198) deleted None -> 0.007633645087480545 train 0.0s eval 12.7s
+chemistry            acc 14.49 (41/283) deleted None -> 0.00791676715016365 train 0.0s eval 17.8s
+computer science     acc 21.36 (22/103) deleted None -> 0.008214447647333145 train 0.0s eval 7.1s
+economics            acc 21.33 (45/211) deleted None -> 0.009266618639230728 train 0.0s eval 12.5s
+engineering          acc 11.52 (28/243) deleted None -> 0.007901053875684738 train 0.0s eval 15.3s
+health               acc 37.07 (76/205) deleted None -> 0.009821906685829163 train 0.0s eval 12.7s
+history              acc 18.75 (18/96) deleted None -> 0.00750800222158432 train 0.0s eval 8.2s
+law                  acc 21.01 (58/276) deleted None -> 0.008837904781103134 train 0.0s eval 18.1s
+math                 acc 22.49 (76/338) deleted None -> 0.00862571969628334 train 0.0s eval 20.3s
+other                acc 15.15 (35/231) deleted None -> 0.008217383176088333 train 0.0s eval 13.5s
+philosophy           acc 16.80 (21/125) deleted None -> 0.008648738265037537 train 0.0s eval 7.8s
+physics              acc 16.92 (55/325) deleted None -> 0.00829600915312767 train 0.0s eval 19.7s
+psychology           acc 16.50 (33/200) deleted None -> 0.009436644613742828 train 0.0s eval 12.2s
+RUN DONE released mean 19.46 over 14 categories
