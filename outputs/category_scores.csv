@@ -1,0 +1,96 @@
+run_name,strategy,seed,category,accuracy
+wanda_baseline_seed0,wanda,0,biology,17.22222222222222
+wanda_baseline_seed0,wanda,0,business,11.11111111111111
+wanda_baseline_seed0,wanda,0,chemistry,8.12720848056537
+wanda_baseline_seed0,wanda,0,computer science,12.62135922330097
+wanda_baseline_seed0,wanda,0,economics,13.744075829383887
+wanda_baseline_seed1,wanda,1,biology,14.444444444444445
+wanda_baseline_seed1,wanda,1,business,6.565656565656566
+wanda_baseline_seed1,wanda,1,chemistry,10.60070671378092
+wanda_baseline_seed1,wanda,1,computer science,13.592233009708737
+wanda_baseline_seed1,wanda,1,economics,15.165876777251185
+wanda_baseline_seed2,wanda,2,biology,12.777777777777779
+wanda_baseline_seed2,wanda,2,business,6.565656565656566
+wanda_baseline_seed2,wanda,2,chemistry,10.247349823321555
+wanda_baseline_seed2,wanda,2,computer science,11.650485436893204
+wanda_baseline_seed2,wanda,2,economics,15.165876777251185
+random_bernoulli_seed0,random_bernoulli,0,biology,17.22222222222222
+random_bernoulli_seed0,random_bernoulli,0,business,11.11111111111111
+random_bernoulli_seed0,random_bernoulli,0,chemistry,8.12720848056537
+random_bernoulli_seed0,random_bernoulli,0,computer science,12.62135922330097
+random_bernoulli_seed0,random_bernoulli,0,economics,13.744075829383887
+random_bernoulli_seed1,random_bernoulli,1,biology,14.444444444444445
+random_bernoulli_seed1,random_bernoulli,1,business,6.565656565656566
+random_bernoulli_seed1,random_bernoulli,1,chemistry,10.60070671378092
+random_bernoulli_seed1,random_bernoulli,1,computer science,13.592233009708737
+random_bernoulli_seed1,random_bernoulli,1,economics,15.165876777251185
+random_bernoulli_seed2,random_bernoulli,2,biology,12.777777777777779
+random_bernoulli_seed2,random_bernoulli,2,business,6.565656565656566
+random_bernoulli_seed2,random_bernoulli,2,chemistry,10.247349823321555
+random_bernoulli_seed2,random_bernoulli,2,computer science,11.650485436893204
+random_bernoulli_seed2,random_bernoulli,2,economics,15.165876777251185
+random_exact_seed0,random_exact,0,biology,17.22222222222222
+random_exact_seed0,random_exact,0,business,11.11111111111111
+random_exact_seed0,random_exact,0,chemistry,8.12720848056537
+random_exact_seed0,random_exact,0,computer science,12.62135922330097
+random_exact_seed0,random_exact,0,economics,13.744075829383887
+random_exact_seed1,random_exact,1,biology,14.444444444444445
+random_exact_seed1,random_exact,1,business,6.565656565656566
+random_exact_seed1,random_exact,1,chemistry,10.60070671378092
+random_exact_seed1,random_exact,1,computer science,13.592233009708737
+random_exact_seed1,random_exact,1,economics,15.165876777251185
+random_exact_seed2,random_exact,2,biology,12.777777777777779
+random_exact_seed2,random_exact,2,business,6.565656565656566
+random_exact_seed2,random_exact,2,chemistry,10.247349823321555
+random_exact_seed2,random_exact,2,computer science,11.650485436893204
+random_exact_seed2,random_exact,2,economics,15.165876777251185
+prior_free_native_seed0,prior_free_native,0,biology,17.22222222222222
+prior_free_native_seed0,prior_free_native,0,business,11.11111111111111
+prior_free_native_seed0,prior_free_native,0,chemistry,8.12720848056537
+prior_free_native_seed0,prior_free_native,0,computer science,12.62135922330097
+prior_free_native_seed0,prior_free_native,0,economics,13.744075829383887
+sparsity_0p5x_seed0,sparsity_0p5x,0,biology,16.666666666666668
+sparsity_0p5x_seed0,sparsity_0p5x,0,business,11.11111111111111
+sparsity_0p5x_seed0,sparsity_0p5x,0,chemistry,7.773851590106007
+sparsity_0p5x_seed0,sparsity_0p5x,0,computer science,12.62135922330097
+sparsity_0p5x_seed0,sparsity_0p5x,0,economics,14.218009478672986
+sparsity_2x_seed0,sparsity_2x,0,biology,17.22222222222222
+sparsity_2x_seed0,sparsity_2x,0,business,11.616161616161616
+sparsity_2x_seed0,sparsity_2x,0,chemistry,8.480565371024735
+sparsity_2x_seed0,sparsity_2x,0,computer science,13.592233009708737
+sparsity_2x_seed0,sparsity_2x,0,economics,13.744075829383887
+sparsity_4x_seed0,sparsity_4x,0,biology,17.22222222222222
+sparsity_4x_seed0,sparsity_4x,0,business,11.11111111111111
+sparsity_4x_seed0,sparsity_4x,0,chemistry,8.480565371024735
+sparsity_4x_seed0,sparsity_4x,0,computer science,13.592233009708737
+sparsity_4x_seed0,sparsity_4x,0,economics,13.744075829383887
+duration_100_seed0,duration_100,0,biology,17.22222222222222
+duration_100_seed0,duration_100,0,business,11.11111111111111
+duration_100_seed0,duration_100,0,chemistry,8.12720848056537
+duration_100_seed0,duration_100,0,computer science,12.62135922330097
+duration_100_seed0,duration_100,0,economics,13.744075829383887
+duration_200_seed0,duration_200,0,biology,18.333333333333332
+duration_200_seed0,duration_200,0,business,12.121212121212121
+duration_200_seed0,duration_200,0,chemistry,12.014134275618375
+duration_200_seed0,duration_200,0,computer science,17.475728155339805
+duration_200_seed0,duration_200,0,economics,14.218009478672986
+fft_baseline_seed0,fft_baseline,0,biology,18.333333333333332
+fft_baseline_seed0,fft_baseline,0,business,14.646464646464647
+fft_baseline_seed0,fft_baseline,0,chemistry,12.36749116607774
+fft_baseline_seed0,fft_baseline,0,computer science,17.475728155339805
+fft_baseline_seed0,fft_baseline,0,economics,16.113744075829384
+base_seed0,base,0,biology,15.555555555555555
+base_seed0,base,0,business,9.595959595959595
+base_seed0,base,0,chemistry,10.60070671378092
+base_seed0,base,0,computer science,8.737864077669903
+base_seed0,base,0,economics,14.691943127962086
+base_seed1,base,1,biology,13.88888888888889
+base_seed1,base,1,business,5.555555555555555
+base_seed1,base,1,chemistry,9.540636042402827
+base_seed1,base,1,computer science,11.650485436893204
+base_seed1,base,1,economics,14.691943127962086
+base_seed2,base,2,biology,16.666666666666668
+base_seed2,base,2,business,4.545454545454546
+base_seed2,base,2,chemistry,8.8339222614841
+base_seed2,base,2,computer science,5.825242718446602
+base_seed2,base,2,economics,10.90047393364929
