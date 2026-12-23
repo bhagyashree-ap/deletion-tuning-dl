@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+run random_sp32_s0 --method dt --init random --init_sparsity 0.03125 --train_seed 0

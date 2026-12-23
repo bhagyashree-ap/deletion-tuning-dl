@@ -1,0 +1,10 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+trap '[ $? = 0 ] || touch $B/queue/STOP' EXIT  # a failed smoke test stops the queue
+export HF_HUB_OFFLINE=1
+export OUT=$B/smoke/$(date +%s)
+T="--steps 20 --max_categories 1 --max_questions 20"
+run dt --method dt $T
+run fft --method fft $T
+touch $B/smoke/OK3
+echo SMOKE3 OK

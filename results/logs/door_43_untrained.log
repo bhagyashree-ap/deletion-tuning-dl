@@ -1,0 +1,319 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+03:35:24 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+03:35:24 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+03:36:06 [RANK 0] TASK 1/1: biology
+03:36:14 [RANK 0] [biology] training: 537 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:36:15 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/biology
+biology              acc 16.67 (30/180) deleted 0.001836586743593216 -> 0.001836586743593216 train 33.1s eval 11.5s
+Converted 16 linear layers to masked layers
+03:36:29 [RANK 0] TASK 1/1: business
+03:36:37 [RANK 0] [business] training: 591 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:36:37 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/business
+business             acc 9.60 (19/198) deleted 0.001836620271205902 -> 0.001836620271205902 train 10.4s eval 12.6s
+Converted 16 linear layers to masked layers
+03:36:52 [RANK 0] TASK 1/1: chemistry
+03:37:01 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:37:02 [RANK 0] [chemistry] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/chemistry
+chemistry            acc 9.89 (28/283) deleted 0.001836620271205902 -> 0.001836620271205902 train 11.8s eval 17.4s
+Converted 16 linear layers to masked layers
+03:37:22 [RANK 0] TASK 1/1: computer science
+03:37:27 [RANK 0] [computer science] training: 307 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:37:28 [RANK 0] [computer science] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/computer_science
+computer science     acc 8.74 (9/103) deleted 0.001836586743593216 -> 0.001836586743593216 train 8.3s eval 7.0s
+Converted 16 linear layers to masked layers
+03:37:37 [RANK 0] TASK 1/1: economics
+03:37:44 [RANK 0] [economics] training: 633 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:37:45 [RANK 0] [economics] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/economics
+economics            acc 15.17 (32/211) deleted 0.0018366388976573944 -> 0.0018366388976573944 train 10.0s eval 12.1s
+Converted 16 linear layers to masked layers
+03:38:00 [RANK 0] TASK 1/1: engineering
+03:38:08 [RANK 0] [engineering] training: 721 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:38:08 [RANK 0] [engineering] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/engineering
+engineering          acc 9.88 (24/243) deleted 0.0018365159630775452 -> 0.0018365159630775452 train 11.1s eval 15.0s
+Converted 16 linear layers to masked layers
+03:38:26 [RANK 0] TASK 1/1: health
+03:38:34 [RANK 0] [health] training: 611 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:38:34 [RANK 0] [health] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/health
+health               acc 12.68 (26/205) deleted 0.0018365569412708282 -> 0.0018365569412708282 train 10.5s eval 12.3s
+Converted 16 linear layers to masked layers
+03:38:49 [RANK 0] TASK 1/1: history
+03:38:55 [RANK 0] [history] training: 283 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:38:55 [RANK 0] [history] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/history
+history              acc 10.42 (10/96) deleted 0.0018366053700447083 -> 0.0018366053700447083 train 8.6s eval 8.0s
+Converted 16 linear layers to masked layers
+03:39:06 [RANK 0] TASK 1/1: law
+03:39:16 [RANK 0] [law] training: 824 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:39:16 [RANK 0] [law] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/law
+law                  acc 6.88 (19/276) deleted 0.0018365606665611267 -> 0.0018365606665611267 train 12.9s eval 18.0s
+Converted 16 linear layers to masked layers
+03:39:37 [RANK 0] TASK 1/1: math
+03:39:47 [RANK 0] [math] training: 1013 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:39:47 [RANK 0] [math] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/math
+math                 acc 8.58 (29/338) deleted 0.0018365569412708282 -> 0.0018365569412708282 train 12.9s eval 19.9s
+Converted 16 linear layers to masked layers
+03:40:10 [RANK 0] TASK 1/1: other
+03:40:17 [RANK 0] [other] training: 693 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:40:18 [RANK 0] [other] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/other
+other                acc 9.52 (22/231) deleted 0.0018365830183029175 -> 0.0018365830183029175 train 10.4s eval 13.0s
+Converted 16 linear layers to masked layers
+03:40:34 [RANK 0] TASK 1/1: philosophy
+03:40:39 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:40:40 [RANK 0] [philosophy] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/philosophy
+philosophy           acc 7.20 (9/125) deleted 0.001836523413658142 -> 0.001836523413658142 train 8.7s eval 7.7s
+Converted 16 linear layers to masked layers
+03:40:50 [RANK 0] TASK 1/1: physics
+03:41:00 [RANK 0] [physics] training: 974 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:41:00 [RANK 0] [physics] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/physics
+physics              acc 8.31 (27/325) deleted 0.0018364787101745605 -> 0.0018364787101745605 train 12.5s eval 19.5s
+Converted 16 linear layers to masked layers
+03:41:22 [RANK 0] TASK 1/1: psychology
+03:41:29 [RANK 0] [psychology] training: 598 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:41:30 [RANK 0] [psychology] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda/masks/psychology
+psychology           acc 11.00 (22/200) deleted 0.0018365159630775452 -> 0.0018365159630775452 train 10.0s eval 11.9s
+RUN DONE untrained_wanda mean 10.32 over 14 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+03:41:52 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+03:41:52 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+03:42:16 [RANK 0] TASK 1/1: biology
+03:42:22 [RANK 0] [biology] training: 537 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:42:23 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/biology
+biology              acc 16.11 (29/180) deleted 0.0018365494906902313 -> 0.0018365494906902313 train 12.3s eval 11.8s
+Converted 16 linear layers to masked layers
+03:42:37 [RANK 0] TASK 1/1: business
+03:42:43 [RANK 0] [business] training: 591 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:42:43 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/business
+business             acc 9.09 (18/198) deleted 0.0018367543816566467 -> 0.0018367543816566467 train 8.9s eval 12.7s
+Converted 16 linear layers to masked layers
+03:42:59 [RANK 0] TASK 1/1: chemistry
+03:43:05 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:43:05 [RANK 0] [chemistry] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/chemistry
+chemistry            acc 10.60 (30/283) deleted 0.001836489886045456 -> 0.001836489886045456 train 9.0s eval 17.7s
+Converted 16 linear layers to masked layers
+03:43:26 [RANK 0] TASK 1/1: computer science
+03:43:31 [RANK 0] [computer science] training: 307 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:43:32 [RANK 0] [computer science] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/computer_science
+computer science     acc 8.74 (9/103) deleted 0.0018366239964962006 -> 0.0018366239964962006 train 8.8s eval 7.0s
+Converted 16 linear layers to masked layers
+03:43:41 [RANK 0] TASK 1/1: economics
+03:43:47 [RANK 0] [economics] training: 633 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:43:48 [RANK 0] [economics] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/economics
+economics            acc 15.64 (33/211) deleted 0.0018366053700447083 -> 0.0018366053700447083 train 8.7s eval 12.5s
+Converted 16 linear layers to masked layers
+03:44:03 [RANK 0] TASK 1/1: engineering
+03:44:09 [RANK 0] [engineering] training: 721 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:44:09 [RANK 0] [engineering] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/engineering
+engineering          acc 9.47 (23/243) deleted 0.0018366575241088867 -> 0.0018366575241088867 train 8.8s eval 15.3s
+Converted 16 linear layers to masked layers
+03:44:27 [RANK 0] TASK 1/1: health
+03:44:33 [RANK 0] [health] training: 611 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:44:34 [RANK 0] [health] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/health
+health               acc 12.68 (26/205) deleted 0.0018365532159805298 -> 0.0018365532159805298 train 8.8s eval 12.5s
+Converted 16 linear layers to masked layers
+03:44:49 [RANK 0] TASK 1/1: history
+03:44:55 [RANK 0] [history] training: 283 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:44:56 [RANK 0] [history] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/history
+history              acc 11.46 (11/96) deleted 0.0018365681171417236 -> 0.0018365681171417236 train 9.0s eval 7.9s
+Converted 16 linear layers to masked layers
+03:45:06 [RANK 0] TASK 1/1: law
+03:45:13 [RANK 0] [law] training: 824 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:45:13 [RANK 0] [law] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/law
+law                  acc 7.25 (20/276) deleted 0.0018366724252700806 -> 0.0018366724252700806 train 9.7s eval 18.2s
+Converted 16 linear layers to masked layers
+03:45:34 [RANK 0] TASK 1/1: math
+03:45:40 [RANK 0] [math] training: 1013 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:45:41 [RANK 0] [math] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/math
+math                 acc 8.28 (28/338) deleted 0.0018367022275924683 -> 0.0018367022275924683 train 9.1s eval 20.2s
+Converted 16 linear layers to masked layers
+03:46:03 [RANK 0] TASK 1/1: other
+03:46:09 [RANK 0] [other] training: 693 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:46:10 [RANK 0] [other] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/other
+other                acc 9.52 (22/231) deleted 0.001836668699979782 -> 0.001836668699979782 train 8.7s eval 13.4s
+Converted 16 linear layers to masked layers
+03:46:26 [RANK 0] TASK 1/1: philosophy
+03:46:32 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:46:32 [RANK 0] [philosophy] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/philosophy
+philosophy           acc 7.20 (9/125) deleted 0.0018364489078521729 -> 0.0018364489078521729 train 8.6s eval 7.7s
+Converted 16 linear layers to masked layers
+03:46:42 [RANK 0] TASK 1/1: physics
+03:46:48 [RANK 0] [physics] training: 974 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:46:49 [RANK 0] [physics] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/physics
+physics              acc 8.31 (27/325) deleted 0.0018365606665611267 -> 0.0018365606665611267 train 8.9s eval 20.0s
+Converted 16 linear layers to masked layers
+03:47:11 [RANK 0] TASK 1/1: psychology
+03:47:17 [RANK 0] [psychology] training: 598 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:47:18 [RANK 0] [psychology] mask saved to /scratch/gs4602/proj3/runs/untrained_random/masks/psychology
+psychology           acc 11.00 (22/200) deleted 0.0018365532159805298 -> 0.0018365532159805298 train 8.7s eval 12.2s
+RUN DONE untrained_random mean 10.38 over 14 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+03:47:39 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+03:47:39 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+03:48:02 [RANK 0] TASK 1/1: biology
+03:48:10 [RANK 0] [biology] training: 537 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:48:11 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/biology
+biology              acc 16.11 (29/180) deleted 0.1260128915309906 -> 0.1260128915309906 train 14.3s eval 12.0s
+Converted 16 linear layers to masked layers
+03:48:25 [RANK 0] TASK 1/1: business
+03:48:33 [RANK 0] [business] training: 591 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:48:34 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/business
+business             acc 8.08 (16/198) deleted 0.1260126829147339 -> 0.1260126829147339 train 11.3s eval 13.1s
+Converted 16 linear layers to masked layers
+03:48:50 [RANK 0] TASK 1/1: chemistry
+03:49:00 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:49:01 [RANK 0] [chemistry] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/chemistry
+chemistry            acc 10.25 (29/283) deleted 0.12601305171847343 -> 0.12601305171847343 train 13.1s eval 18.1s
+Converted 16 linear layers to masked layers
+03:49:21 [RANK 0] TASK 1/1: computer science
+03:49:27 [RANK 0] [computer science] training: 307 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:49:29 [RANK 0] [computer science] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/computer_science
+computer science     acc 7.77 (8/103) deleted 0.1260129064321518 -> 0.1260129064321518 train 9.4s eval 7.4s
+Converted 16 linear layers to masked layers
+03:49:38 [RANK 0] TASK 1/1: economics
+03:49:47 [RANK 0] [economics] training: 633 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:49:48 [RANK 0] [economics] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/economics
+economics            acc 15.17 (32/211) deleted 0.12601277604699135 -> 0.12601277604699135 train 11.4s eval 12.9s
+Converted 16 linear layers to masked layers
+03:50:03 [RANK 0] TASK 1/1: engineering
+03:50:12 [RANK 0] [engineering] training: 721 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:50:13 [RANK 0] [engineering] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/engineering
+engineering          acc 9.47 (23/243) deleted 0.12601299583911896 -> 0.12601299583911896 train 12.3s eval 15.7s
+Converted 16 linear layers to masked layers
+03:50:31 [RANK 0] TASK 1/1: health
+03:50:39 [RANK 0] [health] training: 611 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:50:40 [RANK 0] [health] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/health
+health               acc 12.20 (25/205) deleted 0.12601254507899284 -> 0.12601254507899284 train 11.6s eval 13.0s
+Converted 16 linear layers to masked layers
+03:50:56 [RANK 0] TASK 1/1: history
+03:51:02 [RANK 0] [history] training: 283 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:51:03 [RANK 0] [history] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/history
+history              acc 10.42 (10/96) deleted 0.12601255998015404 -> 0.12601255998015404 train 9.6s eval 8.3s
+Converted 16 linear layers to masked layers
+03:51:14 [RANK 0] TASK 1/1: law
+03:51:25 [RANK 0] [law] training: 824 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:51:26 [RANK 0] [law] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/law
+law                  acc 6.88 (19/276) deleted 0.12601252272725105 -> 0.12601252272725105 train 13.8s eval 18.6s
+Converted 16 linear layers to masked layers
+03:51:47 [RANK 0] TASK 1/1: math
+03:51:58 [RANK 0] [math] training: 1013 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:51:59 [RANK 0] [math] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/math
+math                 acc 7.99 (27/338) deleted 0.12601273879408836 -> 0.12601273879408836 train 14.1s eval 20.9s
+Converted 16 linear layers to masked layers
+03:52:22 [RANK 0] TASK 1/1: other
+03:52:31 [RANK 0] [other] training: 693 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:52:32 [RANK 0] [other] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/other
+other                acc 9.52 (22/231) deleted 0.1260126233100891 -> 0.1260126233100891 train 12.0s eval 14.1s
+Converted 16 linear layers to masked layers
+03:52:48 [RANK 0] TASK 1/1: philosophy
+03:52:55 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:52:56 [RANK 0] [philosophy] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/philosophy
+philosophy           acc 7.20 (9/125) deleted 0.12601254135370255 -> 0.12601254135370255 train 9.6s eval 8.3s
+Converted 16 linear layers to masked layers
+03:53:06 [RANK 0] TASK 1/1: physics
+03:53:17 [RANK 0] [physics] training: 974 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:53:18 [RANK 0] [physics] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/physics
+physics              acc 8.00 (26/325) deleted 0.12601305171847343 -> 0.12601305171847343 train 13.5s eval 20.9s
+Converted 16 linear layers to masked layers
+03:53:41 [RANK 0] TASK 1/1: psychology
+03:53:49 [RANK 0] [psychology] training: 598 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:53:50 [RANK 0] [psychology] mask saved to /scratch/gs4602/proj3/runs/untrained_wanda_sp8/masks/psychology
+psychology           acc 11.00 (22/200) deleted 0.1260126419365406 -> 0.1260126419365406 train 11.1s eval 12.6s
+RUN DONE untrained_wanda_sp8 mean 10.00 over 14 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+03:54:11 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+03:54:11 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+03:54:36 [RANK 0] TASK 1/1: biology
+03:54:42 [RANK 0] [biology] training: 537 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:54:43 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/biology
+biology              acc 14.44 (26/180) deleted 0.1260121800005436 -> 0.1260121800005436 train 12.8s eval 12.4s
+Converted 16 linear layers to masked layers
+03:54:58 [RANK 0] TASK 1/1: business
+03:55:04 [RANK 0] [business] training: 591 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:55:05 [RANK 0] [business] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/business
+business             acc 9.60 (19/198) deleted 0.126011211425066 -> 0.126011211425066 train 9.8s eval 13.4s
+Converted 16 linear layers to masked layers
+03:55:22 [RANK 0] TASK 1/1: chemistry
+03:55:28 [RANK 0] [chemistry] training: 849 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:55:29 [RANK 0] [chemistry] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/chemistry
+chemistry            acc 9.54 (27/283) deleted 0.12601099908351898 -> 0.12601099908351898 train 9.8s eval 18.4s
+Converted 16 linear layers to masked layers
+03:55:50 [RANK 0] TASK 1/1: computer science
+03:55:56 [RANK 0] [computer science] training: 307 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:55:57 [RANK 0] [computer science] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/computer_science
+computer science     acc 9.71 (10/103) deleted 0.1260102204978466 -> 0.1260102204978466 train 9.5s eval 7.5s
+Converted 16 linear layers to masked layers
+03:56:07 [RANK 0] TASK 1/1: economics
+03:56:13 [RANK 0] [economics] training: 633 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:56:14 [RANK 0] [economics] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/economics
+economics            acc 11.37 (24/211) deleted 0.12601342424750328 -> 0.12601342424750328 train 9.4s eval 12.8s
+Converted 16 linear layers to masked layers
+03:56:29 [RANK 0] TASK 1/1: engineering
+03:56:36 [RANK 0] [engineering] training: 721 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:56:37 [RANK 0] [engineering] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/engineering
+engineering          acc 8.23 (20/243) deleted 0.1260116845369339 -> 0.1260116845369339 train 9.7s eval 16.0s
+Converted 16 linear layers to masked layers
+03:56:56 [RANK 0] TASK 1/1: health
+03:57:02 [RANK 0] [health] training: 611 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:57:03 [RANK 0] [health] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/health
+health               acc 10.73 (22/205) deleted 0.12601200118660927 -> 0.12601200118660927 train 9.6s eval 13.2s
+Converted 16 linear layers to masked layers
+03:57:19 [RANK 0] TASK 1/1: history
+03:57:25 [RANK 0] [history] training: 283 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:57:26 [RANK 0] [history] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/history
+history              acc 8.33 (8/96) deleted 0.12601112574338913 -> 0.12601112574338913 train 9.6s eval 8.6s
+Converted 16 linear layers to masked layers
+03:57:37 [RANK 0] TASK 1/1: law
+03:57:44 [RANK 0] [law] training: 824 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:57:45 [RANK 0] [law] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/law
+law                  acc 6.52 (18/276) deleted 0.12601295113563538 -> 0.12601295113563538 train 10.4s eval 18.6s
+Converted 16 linear layers to masked layers
+03:58:06 [RANK 0] TASK 1/1: math
+03:58:13 [RANK 0] [math] training: 1013 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:58:14 [RANK 0] [math] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/math
+math                 acc 6.21 (21/338) deleted 0.12601198628544807 -> 0.12601198628544807 train 9.8s eval 21.0s
+Converted 16 linear layers to masked layers
+03:58:37 [RANK 0] TASK 1/1: other
+03:58:43 [RANK 0] [other] training: 693 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:58:44 [RANK 0] [other] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/other
+other                acc 9.09 (21/231) deleted 0.12601151317358017 -> 0.12601151317358017 train 9.5s eval 13.9s
+Converted 16 linear layers to masked layers
+03:59:01 [RANK 0] TASK 1/1: philosophy
+03:59:07 [RANK 0] [philosophy] training: 374 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:59:08 [RANK 0] [philosophy] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/philosophy
+philosophy           acc 8.80 (11/125) deleted 0.12601299211382866 -> 0.12601299211382866 train 9.4s eval 8.6s
+Converted 16 linear layers to masked layers
+03:59:19 [RANK 0] TASK 1/1: physics
+03:59:25 [RANK 0] [physics] training: 974 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:59:26 [RANK 0] [physics] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/physics
+physics              acc 6.46 (21/325) deleted 0.126011174172163 -> 0.126011174172163 train 9.8s eval 20.7s
+Converted 16 linear layers to masked layers
+03:59:50 [RANK 0] TASK 1/1: psychology
+03:59:56 [RANK 0] [psychology] training: 598 samples, batch_size=4, 0 iters, 268,435,456 trainable params
+03:59:57 [RANK 0] [psychology] mask saved to /scratch/gs4602/proj3/runs/untrained_random_sp8/masks/psychology
+psychology           acc 13.50 (27/200) deleted 0.12601056694984436 -> 0.12601056694984436 train 9.6s eval 13.3s
+RUN DONE untrained_random_sp8 mean 9.47 over 14 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+04:00:19 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+04:00:19 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+biology              acc 15.56 (28/180) deleted None -> 0.01069055125117302 train 0.0s eval 29.5s
+business             acc 9.60 (19/198) deleted None -> 0.0091455839574337 train 0.0s eval 27.7s
+chemistry            acc 9.89 (28/283) deleted None -> 0.008468903601169586 train 0.0s eval 32.8s
+computer science     acc 9.71 (10/103) deleted None -> 0.010630618780851364 train 0.0s eval 21.7s
+economics            acc 14.69 (31/211) deleted None -> 0.00990348681807518 train 0.0s eval 27.2s
+engineering          acc 10.29 (25/243) deleted None -> 0.008863277733325958 train 0.0s eval 30.1s
+health               acc 10.73 (22/205) deleted None -> 0.009766586124897003 train 0.0s eval 27.2s
+history              acc 10.42 (10/96) deleted None -> 0.010663419961929321 train 0.0s eval 22.3s
+law                  acc 6.88 (19/276) deleted None -> 0.009249832481145859 train 0.0s eval 33.4s
+math                 acc 10.06 (34/338) deleted None -> 0.008680898696184158 train 0.0s eval 35.3s
+other                acc 9.52 (22/231) deleted None -> 0.00965404137969017 train 0.0s eval 28.0s
+philosophy           acc 6.40 (8/125) deleted None -> 0.010542627424001694 train 0.0s eval 22.4s
+physics              acc 8.00 (26/325) deleted None -> 0.008564949035644531 train 0.0s eval 35.2s
+psychology           acc 12.00 (24/200) deleted None -> 0.010120715945959091 train 0.0s eval 27.0s
+RUN DONE shuffled_wanda_s0 mean 10.27 over 14 categories

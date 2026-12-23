@@ -1,0 +1,26 @@
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+21:31:08 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+21:31:08 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+Converted 16 linear layers to masked layers
+21:32:01 [RANK 0] TASK 1/1: biology
+21:32:09 [RANK 0] [biology] training: 537 samples, batch_size=4, 20 iters, 268,435,456 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+21:32:12 [RANK 0] [biology] iter 10/20 | loss=2.0134
+21:32:13 [RANK 0] [biology] iter 20/20 | loss=1.8324
+21:32:14 [RANK 0] [biology] mask saved to /scratch/gs4602/proj3/smoke/1797975034/dt/masks/biology
+biology              acc 15.00 (3/20) deleted 0.001836586743593216 -> 0.002344425767660141 train 48.3s eval 2.9s
+RUN DONE dt mean 15.00 over 1 categories
+Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+21:32:27 Using the latest cached version of the dataset since TIGER-Lab/MMLU-Pro couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+21:32:27 Found the latest cached dataset configuration 'default' at /scratch/gs4602/hf/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/b189ec765aa7ed75c8acfea42df31fdae71f97be (last modified on Mon Dec 21 23:08:51 2026).
+21:32:51 [RANK 0] TASK 1/1: biology
+21:32:53 [RANK 0] [biology] training: 537 samples, batch_size=4, 20 iters, 1,235,814,400 trainable params
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+21:32:56 [RANK 0] [biology] iter 10/20 | loss=1.7297
+21:32:58 [RANK 0] [biology] iter 20/20 | loss=2.3672
+21:33:14 [RANK 0] [biology] model saved to /scratch/gs4602/proj3/smoke/1797975034/fft/models/biology
+biology              acc 10.00 (2/20) deleted None -> None train 29.4s eval 17.4s
+RUN DONE fft mean 10.00 over 1 categories
+SMOKE3 OK

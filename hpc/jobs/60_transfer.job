@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+$PY src/transfer.py --masks_dir $B/runs/wanda_s0/masks --out $B/transfer/wanda_s0

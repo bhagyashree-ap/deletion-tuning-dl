@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+run randomp_s1 --method dt --init random --train_seed 1

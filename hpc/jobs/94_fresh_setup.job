@@ -1,0 +1,10 @@
+set -euo pipefail
+# Test the public setup from zero: new folder, new environment, new clone of the authors' code. Model and data come from the HF cache.
+source /scratch/gs4602/proj3/env.sh
+D=$B/fresh_$(date +%s)
+mkdir -p $D && tar -xzf $B/fresh_code.tgz -C $D && cd $D
+unset PYTHONPATH HF_HUB_OFFLINE
+bash scripts/setup.sh 2>&1 | tail -5
+bash scripts/run_all.sh smoke 2>&1 | grep -E "acc |CHECK|Traceback|Error" | tail -12
+ls rerun/smoke/*/results.csv
+echo FRESH SETUP OK

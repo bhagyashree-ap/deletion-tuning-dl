@@ -1,0 +1,14 @@
+wanda_s0 {'start': 0.0018, 'end': 0.0096, 'undone': 0.274, 'new': 0.0083}
+randomp_s0 {'start': 0.0018, 'end': 0.0096, 'undone': 0.275, 'new': 0.0083}
+wanda_sp8_s0 {'start': 0.126, 'end': 0.1319, 'undone': 0.0117, 'new': 0.0073}
+random_sp8_s0 {'start': 0.126, 'end': 0.1318, 'undone': 0.0117, 'new': 0.0073}
+wanda_s0|randomp_s0 {'all': 0.798, 'new': 0.869}
+wanda_s0|wanda_s1 {'all': 0.05, 'new': None}
+randomp_s0|randomp_s1 {'all': 0.024, 'new': None}
+wanda_s1|randomp_s1 {'all': 0.788, 'new': None}
+wanda_s2|randomp_s2 {'all': 0.803, 'new': None}
+wanda_s0|wanda_sp8_s0 {'all': 0.068, 'new': 0.741}
+wanda_s0|random_sp8_s0 {'all': 0.036, 'new': 0.253}
+wanda_sp8_s0|random_sp8_s0 {'all': 0.085, 'new': 0.233}
+wanda_s0|wanda_st100_s0 {'all': 0.311, 'new': None}
+wanda_s0|wanda_st200_s0 {'all': 0.514, 'new': None}

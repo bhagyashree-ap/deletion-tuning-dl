@@ -1,0 +1,15 @@
+{
+  "run": "random_sp8_s2",
+  "out": "/scratch/gs4602/proj3/runs",
+  "method": "dt",
+  "init": "random",
+  "init_sparsity": 0.125,
+  "steps": 400,
+  "split_seed": 0,
+  "train_seed": 2,
+  "model_name": "llama1b",
+  "masks_dir": null,
+  "shuffle_masks": false,
+  "max_categories": null,
+  "max_questions": null
+}

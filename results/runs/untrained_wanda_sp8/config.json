@@ -1,0 +1,15 @@
+{
+  "run": "untrained_wanda_sp8",
+  "out": "/scratch/gs4602/proj3/runs",
+  "method": "dt",
+  "init": "wanda",
+  "init_sparsity": 0.125,
+  "steps": 0,
+  "split_seed": 0,
+  "train_seed": 0,
+  "model_name": "llama1b",
+  "masks_dir": null,
+  "shuffle_masks": false,
+  "max_categories": null,
+  "max_questions": null
+}

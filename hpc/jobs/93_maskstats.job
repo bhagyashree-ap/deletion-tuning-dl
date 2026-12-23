@@ -1,0 +1,6 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+# needs the masks of the two shorter seed-0 runs, which another session may still be training
+for _ in $(seq 180); do [ -e runs/wanda_st100_s0/results.csv ] && [ -e runs/wanda_st200_s0/results.csv ] && break; sleep 10; done
+PYTHONPATH="$PYTHONPATH:src" $PY src/mask_stats.py runs

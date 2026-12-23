@@ -1,0 +1,15 @@
+{
+  "run": "shuffled_randomp_s0",
+  "out": "/scratch/gs4602/proj3/runs",
+  "method": "released",
+  "init": "wanda",
+  "init_sparsity": 0.00048828125,
+  "steps": 400,
+  "split_seed": 0,
+  "train_seed": 0,
+  "model_name": "llama1b",
+  "masks_dir": "/scratch/gs4602/proj3/runs/randomp_s0/masks",
+  "shuffle_masks": true,
+  "max_categories": null,
+  "max_questions": null
+}

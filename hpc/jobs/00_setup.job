@@ -1,0 +1,20 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+mkdir -p bin runs smoke
+[ -x bin/uv ] || curl -LsSf https://astral.sh/uv/install.sh | env UV_INSTALL_DIR=$B/bin UV_NO_MODIFY_PATH=1 sh
+[ -d deleting-weights ] || git clone -q https://github.com/agentic-learning-ai-lab/deleting-weights.git
+git -C deleting-weights checkout -q 94f0340
+[ -x $PY ] || uv venv -q --python 3.10 env
+uv pip install -q --python $PY torch==2.7.1 --index-url https://download.pytorch.org/whl/cu126
+uv pip install -q --python $PY -r deleting-weights/requirements_sft.txt
+$PY - <<'P'
+import torch, transformers, datasets
+from huggingface_hub import snapshot_download
+print("torch", torch.__version__, "cuda", torch.cuda.is_available(), "transformers", transformers.__version__)
+assert torch.cuda.is_available()
+print("MMLU-Pro test rows", len(datasets.load_dataset("TIGER-Lab/MMLU-Pro")["test"]))
+print("masks", snapshot_download("Jacklu0831/deletion-tuning-masks", allow_patterns="sft/llama-3.2-1b-instruct-mmlu-pro/*",
+                                 local_dir="released_masks"))
+P
+scontrol show assoc_mgr users=$USER accounts=cs_gy_6923-2026fa flags=assoc 2>/dev/null | grep -o 'GrpTRESMins=[^ ]*' || true
+echo SETUP OK

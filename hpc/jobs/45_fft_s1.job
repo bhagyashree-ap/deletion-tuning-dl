@@ -1,0 +1,4 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+run fft_s1 --method fft --train_seed 1

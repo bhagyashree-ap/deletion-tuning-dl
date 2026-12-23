@@ -1,0 +1,6 @@
+numpy
+matplotlib
+datasets==4.8.2
+nbformat
+nbclient
+ipykernel

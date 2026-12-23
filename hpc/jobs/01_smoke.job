@@ -1,0 +1,33 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+chmod 600 $HF_HOME/token 2>/dev/null || true
+trap '[ $? = 0 ] || touch $B/queue/STOP' EXIT  # a failed smoke test stops the queue
+[ -e LLAMA_OK ] || { echo "NO LLAMA: run get_llama.sh first"; exit 1; }
+export HF_HUB_OFFLINE=1  # local copies only, same as the full runs
+$PY checks/test_run_dt.py $PYTHONPATH | tail -1
+export OUT=$B/smoke/$(date +%s)
+T="--steps 20 --max_categories 2 --max_questions 20"
+run base --method base $T
+run released --method released --masks_dir $B/released_masks/sft/llama-3.2-1b-instruct-mmlu-pro $T
+run wanda --method dt $T
+run random --method dt --init random $T
+run fft --method fft --steps 20 --max_categories 1 --max_questions 20
+$PY - <<'P'
+import csv, os
+from math import isfinite
+import json, glob
+out = os.environ["OUT"]
+row = {r: next(csv.DictReader(open(f"{out}/{r}/results.csv"))) for r in ("wanda", "random")}
+a, b = (float(row[r]["start_deleted"]) for r in ("wanda", "random"))
+assert abs(a - b) < 1e-4, (a, b)
+import torch, apply_mask
+m = [torch.cat([x.bool().flatten() for x in apply_mask.load_mask(mask_dir=f"{out}/{r}/masks/biology").values()]) for r in ("wanda", "random")]
+j = float((~m[0] & ~m[1]).sum() / (~m[0] | ~m[1]).sum())
+print(f"start deleted wanda {a:.6f} random {b:.6f} | mask Jaccard {j:.4f}")
+assert j < 0.9
+for f in glob.glob(f"{out}/*/*.json"):
+    d = json.load(open(f))
+    assert all(isfinite(l) for _, l in d.get("losses", [])), f
+P
+touch $B/smoke/OK
+echo SMOKE OK

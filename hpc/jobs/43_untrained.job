@@ -1,0 +1,8 @@
+set -euo pipefail
+source /scratch/gs4602/proj3/env.sh
+need_smoke2
+run untrained_wanda --method dt --steps 0
+run untrained_random --method dt --init random --steps 0
+run untrained_wanda_sp8 --method dt --steps 0 --init_sparsity 0.125
+run untrained_random_sp8 --method dt --init random --steps 0 --init_sparsity 0.125
+run shuffled_wanda_s0 --method released --shuffle_masks --masks_dir $B/runs/wanda_s0/masks
