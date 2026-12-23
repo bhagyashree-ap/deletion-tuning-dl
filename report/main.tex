@@ -1,0 +1,425 @@
+\documentclass{article}
+
+% -------------------------------------------------
+% Packages and formatting
+% -------------------------------------------------
+\usepackage[a4paper,margin=1.45cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage{booktabs,graphicx,xcolor,amsmath,amssymb}
+\usepackage{caption,enumitem,array,titlesec,float}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf,skip=2pt}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{5pt}
+\setlength{\intextsep}{4pt}
+\setlength{\floatsep}{5pt}
+\setlength{\bibsep}{0.5pt}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\titlespacing*{\subsection}{0pt}{4pt}{2pt}
+\newcommand{\todo}[1]{\textcolor{red}{TODO: #1}}
+\newcommand{\method}{\textsc{Deletion Tuning}}
+\newcommand{\wanda}{\textsc{Wanda}}
+\newcommand{\fft}{\textsc{FFT}}
+
+% -------------------------------------------------
+% Title
+% -------------------------------------------------
+\title{\vspace{-1.2em}
+\textbf{What Shapes a Deletion Mask?}\\[-1pt]
+\large A Small-Scale Study of Deletion Tuning on Llama-3.2-1B with MMLU-Pro}
+\author{George Gideon (gs4602) $\cdot$ Tarun Kamal (tk3701) $\cdot$ Bhagyashree Patil (bap9622)\\
+NYU Tandon School of Engineering\\
+Deep Learning, Fall 2026, Project 3\\
+Code: \url{https://github.com/bhagyashree-ap/deletion-tuning-dl}}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.2em}
+% -------------------------------------------------
+% Abstract
+% -------------------------------------------------
+\begin{abstract}
+\noindent
+Deletion Tuning adapts a pretrained language model by learning which weights to remove while keeping the original weight values frozen \cite{lu2026deleting}. We investigate this approach on Llama-3.2-1B-Instruct using all fourteen MMLU-Pro categories. Our experiments examine initialization strategy, initial deletion fraction, and training duration, with full fine-tuning (\fft) as a reference. With 400 steps, the \wanda-initialized mask achieves 19.0\% accuracy, compared with 10.3\% for the base model and 18.7\% for \fft{} (paper: 18.6, 10.4 and 17.0). At the paper's initial deletion fraction we find no difference between \wanda{} and random initialization. When 1/8 of the masked weights start deleted, random initialization loses 1.89 points and \wanda{} shows no loss. Training duration has the largest effect: \fft{} is about one point ahead after 200 steps, and after 400 steps we find no difference. We also found that 96 of the 3{,}014 test questions have a copy in the training split. They account for about a quarter of the measured gain, so we report most comparisons without them.
+\end{abstract}
+
+% -------------------------------------------------
+% 1. Introduction
+% -------------------------------------------------
+\section{Introduction}
+Can a pretrained language model improve on a task by learning only which weights to delete? Conventional full fine-tuning modifies model parameters, requiring a large updated checkpoint. In contrast, \method{} freezes the pretrained weights and learns a mask that determines which weights remain active. This provides a compact representation of the adaptation.
+
+The original work by Lu et al.\ reports that deletion-based adaptation can achieve competitive performance with full fine-tuning while substantially reducing the amount of information that must be stored \cite{lu2026deleting}. An important question is whether the resulting performance comes primarily from the importance scores used to initialize the mask or from the subsequent optimization of the mask itself.
+
+We investigate this question using Llama-3.2-1B-Instruct and MMLU-Pro. Specifically, we examine three factors: the initialization strategy, the initial deletion fraction, and the number of optimization steps. We compare the result with full fine-tuning at the same number of steps. Since the method uses \wanda{} scores, one would expect them to beat a random start. Our experiments lead to five observations:
+
+\begin{itemize}
+    \item \textbf{Mask optimization improves over the base model.} We reproduce the paper's score for \method{}, but not its lead over \fft{} (Section~\ref{sec:overall}).
+    \item \textbf{Training duration has the largest observed ablation effect.} \fft{} leads in short runs, most clearly after 200 steps, and \method{} catches up by 400 (Section~\ref{sec:duration}).
+    \item \textbf{Initial deletion fraction has a limited observed effect.} With \wanda{}, accuracy stays the same to within a few tenths of a point from 1/2048 to 1/8 (Section~\ref{sec:fraction}).
+    \item \textbf{The initialization strategy matters only for a large initial fraction.} Random initialization is worse at 1/8, and we see no difference at 1/2048 and 1/32 (Section~\ref{sec:init}).
+    \item \textbf{Similar accuracy can correspond to different masks.} Two seeds share only about 5\% of their deletions and score the same (Section~\ref{sec:structure}).
+\end{itemize}
+
+% -------------------------------------------------
+% 2. Related Work
+% -------------------------------------------------
+\section{Related Work}
+Wanda estimates weight importance using the product of weight magnitude and input activation norm, then removes weights with the lowest scores \cite{sun2024wanda}. Deletion Tuning uses importance estimates to initialize trainable mask logits rather than directly applying a fixed pruning mask.
+
+MaskLLM similarly investigates learnable masks for structured sparsity in large language models \cite{maskllm}. Earlier approaches such as Piggyback learn binary masks over frozen networks \cite{mallya2018piggyback}, and Zhao et al.\ do the same for BERT-size language models \cite{zhao2020masking}. Masks alone can also make an untrained network perform far above chance \cite{zhou2019supermask,ramanujan2020hidden}. $L_0$ regularization provides a differentiable approach to learning sparse network structures \cite{l0}. LoRA provides another parameter-efficient adaptation strategy by learning low-rank updates instead of modifying all model parameters \cite{hu2022lora}. The lottery ticket work shows that the starting point can decide the result of sparse training \cite{frankle2019lottery}, which is one reason to test the initialization.
+
+The original Deletion Tuning paper investigates whether the learned mask provides benefits beyond its initialization prior and reports that optimization is important to the resulting performance \cite{lu2026deleting}. Our study examines related questions with a small model, a wider range of initial fractions, and a comparison at several training lengths. Lee et al.\ show that overlap between training and test data makes scores look better than they are \cite{lee2022dedup}. We ran into a small version of that problem (Section~\ref{sec:category}).
+% -------------------------------------------------
+% 3. Dataset and Evaluation
+% -------------------------------------------------
+\section{Dataset and Evaluation}
+
+\subsection{Dataset and Splits}
+We use MMLU-Pro, a multiple-choice benchmark designed to evaluate knowledge and reasoning across academic and professional subjects \cite{wang2024mmlupro}. It extends MMLU \cite{hendrycks2021mmlu} to 12{,}032 questions with up to ten options. The experiments cover all fourteen categories.
+
+The authors' data-loading pipeline shuffles each category with a random seed and assigns 75\% of the questions to training and 25\% to testing. This gives about 9{,}000 training and 3{,}014 test questions (Table~\ref{tab:cat} lists them by category). In their code the training seed also sets the split, so a new seed would change the test questions. We keep the split at seed 0 and change only the training seed. All runs are therefore scored on the same questions.
+
+\subsection{Evaluation Protocol}
+For each question, the model scores every answer option using its mean answer-token loss. The option with the lowest mean loss is selected as the prediction. The prompt contains the question but not the list of options. We calculate overall accuracy as the unweighted mean of the fourteen category-level accuracies. Guessing gives 11.3\%.
+
+Comparisons use the same questions for both methods, so we report the paired difference per question, averaged over seeds. Its standard error (SE) combines the spread over questions and the spread between seeds. We call a gap a difference only if it is larger than 2 SE. For a smaller gap we can only say that we did not detect a difference.
+
+We use the test split only for final evaluation and do not select checkpoints based on test accuracy. There is no separate validation split, because we select nothing: the settings we do not vary are the paper's, the tested levels were fixed in advance, and we report all of them.
+
+% -------------------------------------------------
+% 4. Methodology
+% -------------------------------------------------
+\section{Methodology}
+
+\subsection{Experimental Pipeline}
+Figure~\ref{fig:design} summarizes the experimental design. The pretrained model is kept frozen during Deletion Tuning. Instead of updating the original weights, the optimization process updates mask logits that determine which weights remain active.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.66\linewidth]{fig_design}
+\caption{Experimental design and analysis workflow. The study evaluates Wanda and random initialization, initial deletion fractions, training durations, and a dense full fine-tuning reference.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Deletion Mask Parameterization}
+We apply deletion masks to the gate projection in each of the sixteen transformer blocks of Llama-3.2-1B-Instruct \cite{grattafiori2024llama}. This results in 268{,}435{,}456 trainable mask logits, approximately 21.7\% of the model's 1{,}235{,}814{,}400 parameters. \textbf{All deletion fractions in this report are fractions of these gate weights}, so 1/8 means about 2.7\% of the model. Let $W$ denote a frozen pretrained weight matrix and $G$ its corresponding trainable mask logits. During optimization the effective weights are $\widetilde{W}$, and for final evaluation we convert the continuous mask into a binary mask $\widehat{W}$:
+\[
+\widetilde{W}=W\odot\sigma(\alpha(t)G), \qquad \widehat{W}=W\odot\mathbf{1}[G>0],
+\]
+where $\sigma$ is the sigmoid function and $\alpha(t)$ increases from 100 to 1000 during training. Thus, the original weight values are either retained or set to zero. The Llama MLP computes $\operatorname{down}(\operatorname{SiLU}(\operatorname{gate}(x))\odot\operatorname{up}(x))$, so modifying the gate projection changes which intermediate signals contribute to subsequent computations.
+
+\subsection{Initialization Strategies}
+\begin{itemize}
+    \item \textbf{Wanda initialization:} We rank weights using Wanda importance scores. The lowest-scoring fraction $\eta$ receives logits sampled from $\mathcal{N}(-0.03,0.01^2)$, while the remaining weights receive logits from $\mathcal{N}(0.03,0.01^2)$.
+    \item \textbf{Random initialization:} We replace the Wanda scores with uniform random numbers. The number of selected weights and the logit distributions stay the same, so only the choice of weights differs.
+\end{itemize}
+
+The random variant lets us test whether Wanda's importance ranking contributes to the final result. The noise in the logits alone pushes about 0.13\% of the weights below zero. With the paper's $\eta=1/2048$, 0.2\% of the gate weights therefore start deleted, and Wanda chose only about a quarter of them.
+
+We also use two controls. The first scores the initial masks without training. The second moves the deletions of a trained mask to random positions, with the same number in every layer. If deleting a small fraction of weights were enough by itself, both would keep the gain.
+
+\subsection{Optimization}
+We optimize the mask with an answer-token cross-entropy objective and a sparse-weight regularization term. The regularization coefficient decays from $10^{-5}$ to zero during training. We use AdamW with a batch size of 4, a learning rate of $5\times10^{-4}$, gradient clipping at 1.0, BF16 precision, and gradient checkpointing. Full fine-tuning uses a learning rate of $3\times10^{-6}$. These are the paper's values. Each experimental condition starts from the same pretrained model state, and runs with the same seed see the same batches in the same order. The schedules follow the number of steps, so a shorter run also has a faster schedule.
+
+% -------------------------------------------------
+% 5. Experimental Setup
+% -------------------------------------------------
+\section{Experimental Setup}
+We ran all experiments on NVIDIA A100 40GB GPUs on NYU HPC. One run trains and scores all fourteen categories, one mask or fine-tuned model per category. With 400 steps this takes about 21 minutes for \method{} and 32 minutes for \fft{}. The evaluated conditions are summarized in Table~\ref{tab:runs}.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Experimental conditions and evaluated seeds.}
+\label{tab:runs}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Experiment & Conditions & $\eta$ & Steps & Seeds\\
+\midrule
+Initialization & Wanda, random & 1/2048, 1/8 (1/32) & 400 & 0,1,2 (0,1)\\
+Deletion fraction & Wanda & 1/2048, 1/8 (1/512, 1/128, 1/32) & 400 & 0,1,2 (0,1)\\
+Training duration & Wanda, full fine-tuning & 1/2048 & 100, 200, 400 & 0,1,2\\
+Controls & Initial masks, shuffled masks & 1/2048 & 0, 400 & 0\\
+Reference & Base model, authors' released masks & -- & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The comparison with \fft{} uses the same model, questions, batches and number of steps. The methods differ in what they train (268 million logits against 1.24 billion weights) and in time per step, which is about 50\% higher for \fft{}. We tuned neither learning rate.
+% -------------------------------------------------
+% 6. Results
+% -------------------------------------------------
+\section{Results and Analysis}
+
+\subsection{Overall Performance: Base Model, Deletion Tuning, and FFT}
+\label{sec:overall}
+Table~\ref{tab:overall} presents the main results across the three training seeds, and Figure~\ref{fig:method} shows them next to the paper's numbers and our controls. The Wanda-initialized mask improves over the base model with every seed.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{MMLU-Pro accuracy (\%) after 400 steps, on all test questions and without the 96 duplicated ones (Section~\ref{sec:category}).}
+\label{tab:overall}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & Trainable & S0 & S1 & S2 & Mean & SD & No duplicates\\
+\midrule
+Base model & 0 & 10.32 & -- & -- & 10.32 & -- & 10.24\\
+Deletion Tuning, Wanda & 268.4M & 18.99 & 18.94 & 19.07 & 19.00 & 0.07 & 16.86\\
+Deletion Tuning, random & 268.4M & 18.85 & 19.01 & 19.54 & 19.13 & 0.36 & 16.98\\
+FFT & 1,235.8M & 18.96 & 18.53 & 18.55 & 18.68 & 0.24 & 16.27\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig_main}
+\caption{MMLU-Pro accuracy by evaluated method. Each row is one condition. Blue circles use all test questions, green squares leave out the 96 duplicated ones, and orange diamonds are the paper's numbers. The dotted line is guessing, the dashed line a rule that always picks the longest option. The first three rows sit at the guessing line. Every condition that trained a mask or the weights is far to the right of it.}
+\label{fig:method}
+\end{figure}
+
+The mean accuracy increases from 10.32\% to 19.00\%, although the mask deletes only about 1\% of the gate weights, or 0.2\% of the model. This shows that optimizing the deletion mask can improve the model's task performance without updating the original weight values. \fft{} achieves 18.68\%. The gap between the two is 0.31 points, and 0.59 without duplicates (SE 0.47), which is too small for us to call a difference.
+
+The storage comparison is substantial. In our first notebook (five categories), the saved mask run occupies approximately 10 MB, compared with 14.3 GB for the \fft{} run. This comparison covers only saved run-folder sizes, not memory use or speed.
+
+\subsection{Paired Performance Differences}
+\label{sec:paired}
+Table~\ref{tab:paired} lists the paired gaps between conditions. The paired comparison is useful because it measures changes on the same questions rather than comparing unrelated aggregate accuracies. The next sections refer to this table.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Paired accuracy gaps in percentage points, without duplicates. Bold gaps are larger than 2 SE. The one at 100 steps only just is.}
+\label{tab:paired}
+\begin{tabular}{@{}llccl@{}}
+\toprule
+Factor & Comparison & Seeds & Gap (SE) & Gap per seed\\
+\midrule
+Initialization & Random $-$ Wanda, $\eta=1/2048$ & 3 & $+$0.13 (0.23) & $-$0.14, $+$0.04, $+$0.48\\
+& Random $-$ Wanda, $\eta=1/32$ & 2 & +0.03 (0.34) & +0.10, $-$0.03\\
+& Random $-$ Wanda, $\eta=1/8$ & 3 & \textbf{$-$1.89 (0.43)} & $-$1.61, $-$1.81, $-$2.26\\
+\midrule
+Initial fraction & $\eta=1/512$ $-$ $1/2048$ & 2 & $-$0.25 (0.15) & $-$0.32, $-$0.19\\
+(Wanda) & $\eta=1/128$ $-$ $1/2048$ & 2 & +0.01 (0.23) & +0.19, $-$0.17\\
+& $\eta=1/32$ $-$ $1/2048$ & 2 & +0.00 (0.24) & +0.20, $-$0.19\\
+& $\eta=1/8$ $-$ $1/2048$ & 3 & +0.03 (0.17) & +0.19, $-$0.03, $-$0.08\\
+\midrule
+Training duration & Deletion Tuning $-$ FFT, 100 steps & 3 & \textbf{$-$0.93 (0.46)} & $-$1.29, $-$1.12, $-$0.39\\
+& Deletion Tuning $-$ FFT, 200 steps & 3 & \textbf{$-$1.16 (0.52)} & $-$0.58, $-$1.36, $-$1.56\\
+& Deletion Tuning $-$ FFT, 400 steps & 3 & +0.59 (0.47) & +0.27, +0.71, +0.78\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Category-Level Performance and Duplicated Questions}
+\label{sec:category}
+Aggregate accuracy can hide differences between subject areas. Figure~\ref{fig:category} (right) shows the category-level results. \method{} improves every category, but two of them looked too good: 36.7\% on health and 22.5\% on law, while no other category passes 23\%.
+
+We compared the test questions with the training questions of the same category. \textbf{96 of the 3{,}014 test questions have a twin in the training split}, with the same text and the same right answer apart from case and punctuation: 46 in health, 46 in law, 3 in physics and 1 in business. They are repeated entries in MMLU-Pro itself, and the random split puts one copy on each side. On these questions the base model gets 11.5\%, \method{} 88.2\% and \fft{} 98.3\% (Figure~\ref{fig:loss}, right). Without them health falls to 19.1\% and law to 11.2\%, and the gain of \method{} over the base model falls from 8.68 to 6.61 points.
+
+The authors' released masks also get 88.5\% on the duplicates, so the published score very likely includes the same effect. A looser search finds another 138 test questions that share most of their words with a training question. Without those too, the gain is 5.9 points. \textbf{The comparisons below leave out the 96 duplicates.}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{0.52\linewidth}\centering\includegraphics[width=\linewidth]{fig_transfer}\end{minipage}\hfill
+\begin{minipage}{0.46\linewidth}\centering\includegraphics[width=\linewidth]{fig_categories}\end{minipage}
+\caption{\textbf{Left:} what each mask does on other categories (one seed). Row: the category the mask was trained on. Column: the category it is tested on. Numbers are points above the base model, without duplicates. The diagonal is a mask on its own category. Columns that are blue from top to bottom (health, math) are categories that almost any mask improves. The error of one cell is 2 to 5 points, so read rows and columns rather than cells. \textbf{Right:} accuracy per category before (open circles) and after \method. Where the blue circle and the green square separate (health, law), the difference comes from the duplicated questions.}
+\label{fig:category}
+\end{figure}
+
+\subsection{Effect of Initialization Strategy}
+\label{sec:init}
+A central question is whether Wanda's importance ranking provides a meaningful advantage over random initialization. At the paper's $\eta=1/2048$ the two strategies do not show a clear and consistent separation (Table~\ref{tab:paired}). This is a weak test, though, because the ranking then chooses only a quarter of the weights that start deleted.
+
+We therefore repeated the comparison with larger fractions. At $1/32$ we still find no difference. At $1/8$, random initialization loses 1.89 points against Wanda, more than four standard errors, and it is behind with every seed (Figure~\ref{fig:sparsity}, left). So the importance ranking does matter, but only once a large share of the weights starts deleted.
+
+We can only guess why. Random deletion may take out weights that the model needs, and training hardly puts any back: it restores 1.2\% of the initial deletions at $1/8$. The same small share comes back after a Wanda start, where the deleted weights do not seem to be missed. The training loss of the random start also stays higher, from the first 100 steps (2.50 against 2.36) to the last (0.69 against 0.65).
+
+\subsection{Effect of Initial Deletion Fraction}
+\label{sec:fraction}
+We vary the initial deletion fraction while keeping the Wanda strategy and the 400-step training budget fixed. The accuracy values range from 16.57\% to 16.89\%, a spread of about 0.3 percentage points across a 256-fold change in $\eta$. This suggests that, within the tested range, the initial deletion fraction is not a strong determinant of final accuracy if Wanda chooses the weights.
+
+The Jaccard overlap provides a complementary observation. Although the accuracy values remain close, the final mask from $1/8$ shares only 7\% of its deletions with the one from $1/2048$, mostly because it still contains the larger initial set. Similar task performance does not require the model to retain the same set of weights.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[t]{0.53\linewidth}\centering\includegraphics[width=\linewidth]{fig_sparsity}\end{minipage}\hfill
+\begin{minipage}[t]{0.45\linewidth}\centering\includegraphics[width=\linewidth]{fig_length}\end{minipage}
+\caption{\textbf{Left:} effect of the initial deletion fraction, with the measured share of deleted gate weights in brackets. Blue: Wanda. Orange: random, with the same number of weights. The blue points stay flat from left to right. The orange point falls below them only at 1/8. \textbf{Right:} effect of training duration for \method{} (blue) and \fft{} (green), 3 seeds each. The green line flattens after 200 steps while the blue line keeps rising. Bars are 1 SE over questions.}
+\label{fig:sparsity}
+\end{figure}
+
+\subsection{Effect of Training Duration}
+\label{sec:duration}
+We next investigate whether additional optimization steps improve the learned mask. Both \method{} and \fft{} are evaluated at 100, 200 and 400 steps per category. For \method, increasing the budget raises accuracy from 13.97\% to 15.30\% and 16.86\%. This is the largest change among our ablations.
+
+\textbf{FFT learns faster, and \method{} catches up.} With 200 steps \fft{} is ahead by about one point (Table~\ref{tab:paired}). With 100 steps it is probably ahead too, but that gap falls to 0.75 (SE 0.46) if we also drop the 138 near-copies. With 400 steps the lead is gone. From 100 to 400 steps the gap moves by 1.52 points in favor of \method{} (SE 0.58), in the same direction for every seed. Between 200 and 400 steps we measure no further gain for \fft{} on unseen questions ($-$0.20, SE 0.57), while its score on the duplicates still rises from 80\% to 98\%. \method{} gains 1.56 points in the same steps (SE 0.43). It had not leveled off when we stopped.
+
+\textbf{At about equal training time we find no difference}, because an \fft{} step takes longer. \method{} with 200 steps and \fft{} with 100 (both 10 minutes) differ by 0.40 points (SE 0.48). With 400 and 200 steps (17 and 15 minutes) they differ by 0.39 (SE 0.48).
+
+\subsection{Learned Mask Structure}
+\label{sec:structure}
+The mask analysis provides evidence that optimization changes the deletion pattern rather than simply preserving the initial Wanda ranking. The gate layers contain 0.45\% deleted weights after 100 steps, 0.64\% after 200 and 0.97\% after 400, above the initial 0.18\%. The 200-step mask overlaps with the 400-step mask by 51\% and the 100-step mask by 31\% (seed 0).
+
+\textbf{The gain needs training and the right weights.} The initial masks without training score 10.26\% (Wanda) and 10.33\% (random), the same as the base model. A trained mask whose deletions are moved to random positions falls back to 10.20\%.
+
+\textbf{Different masks score the same.} Two Wanda runs with different seeds share about 5\% of their deletions (Jaccard), and their scores differ by less than 0.2 points. With the same seed, a Wanda and a random start end up with masks that overlap by about 80\%. The seed sets both the initial noise and the order of the training questions, and we cannot separate those two.
+
+\textbf{About a third of the gain is not tied to the category.} We applied each category's mask to the other thirteen (Figure~\ref{fig:category}, left). On its own category a mask reaches 16.8\% on average, on the others 12.6\%. It keeps 36\% of its gain over the base model (95\% interval 25 to 47\%). However, neither this nor the mask overlap reveals which specific neurons or features are responsible for the improvement.
+
+\subsection{Training Loss and Failure Analysis}
+\label{sec:fail}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.74\linewidth]{fig_memorization}
+\caption{\textbf{Left:} training loss by pass over the training questions. The three methods fall together. 400 steps are 1.6 to 5.7 passes, depending on the category, so the later points come from the small categories only. \textbf{Right:} accuracy on the 96 duplicated questions (blue) and on the rest (green). Every trained model answers most of the duplicates correctly, and the base model does not.}
+\label{fig:loss}
+\end{figure}
+
+\textbf{Loss.} The training loss drops by about half or more on each of the first four passes over the same questions (Figure~\ref{fig:loss}, left). This fits the result on the duplicates: a mask that only deletes weights can memorize question-answer pairs, though somewhat less well than \fft{} can.
+
+\textbf{The trained models are still weak.} A rule that ignores the question and always picks the longest option (the first one in a tie) gets 20.45\%, which is 3.59 points more than \method{} (SE 1.04). The models do not follow this rule: they pick the longest option in only 13\% of the questions.
+
+\textbf{Question-level errors.} Across our six \method{} runs, 76.9\% of the questions are wrong every time and 11.8\% are right every time. In the seed-0 run the mask corrects 316 questions that the base model had wrong and introduces 121 new errors. The right answer is ranked first for 16.8\% of the questions and is among the top three for 39.1\%. For example, all six runs learn to answer ``Find 4 over 7 + 2 over 7'', but none gets ``Compute 22 / 2 + 9'' (they pick 23 or 19, not 20). Table~\ref{tab:examples} in the appendix shows more questions, chosen by a fixed rule.
+
+\subsection{Comparison with the Original Deletion Tuning Paper}
+\label{sec:paper}
+Table~\ref{tab:paper-comparison} compares our results with the reported 1B-model SFT results from the original paper. Our score for \method{} is close to theirs, so the main finding reproduces: a mask on frozen weights gets a gain about as large as full fine-tuning. The paper also reports a lead of 1.65 points over \fft, and we do not see that lead. Our \fft{} score is higher than theirs, so a difference in how the baseline was trained is one possible reason. We could not check this.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Comparison with the original Deletion Tuning paper (accuracy on all test questions, \%). Both use 14 categories and 400 steps.}
+\label{tab:paper-comparison}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& Base model & Deletion Tuning & FFT & Released masks, scored by us\\
+\midrule
+This study & 10.32 & 19.00 & 18.68 & 19.46\\
+Original paper & 10.37 & 18.62 & 16.97 & 18.62\\
+\bottomrule
+\end{tabular}
+\end{table}
+% -------------------------------------------------
+% 7. Discussion
+% -------------------------------------------------
+\section{Discussion}
+Our experiments suggest that the performance of a learned deletion mask is mostly determined by optimization. An untrained mask scores like the base model, whichever way it was initialized.
+
+\textbf{Optimization duration appears more influential than initial deletion fraction.} Going from 100 to 400 steps adds 2.89 percentage points, whereas changing the initial deletion fraction with Wanda produces differences below 0.3 points. A mask can only remove weights, and ours removed them gradually, so a short run may simply not have deleted enough. We cannot separate this from the faster schedule of the short runs.
+
+\textbf{The importance prior does not determine the final mask by itself.} At the paper's setting, optimization reaches the same accuracy from a Wanda and from a random start. The prior becomes useful when many weights start deleted. If we had tested only $1/2048$, we would have concluded that it never matters.
+
+\textbf{Deletion Tuning is competitive with the dense reference, given enough steps.} \fft{} is better in short runs with the same number of steps. After 400 steps, and at about equal training time, we find no difference. In practice storage could then decide, because a mask is much smaller than a second copy of the model.
+
+\textbf{None of our changes improved the method.} No initialization and no initial fraction scored measurably better than the paper's setting, and the shorter runs were worse.
+
+\subsection{Limitations}
+\begin{itemize}
+    \item \textbf{Scope:} We use one model, one benchmark and one split. Accuracy is low in absolute terms, so the results may not carry over to larger models.
+    \item \textbf{Limited repeated experiments:} The fractions between 1/512 and 1/32 have two seeds, and the shuffled masks and the transfer test have one. We added the third seed at 1/8 after seeing the first two, and decided before the run to report it in any case.
+    \item \textbf{Training budget:} No run is longer than 400 steps, so we do not know where \method{} levels off.
+    \item \textbf{Restricted masking scope and baselines:} We mask only gate projections and have no LoRA baseline.
+    \item \textbf{Forgetting evaluation:} We did not test whether the masks affect other capabilities, which is one of the paper's main arguments for the method.
+\end{itemize}
+
+\subsection{Lessons Learned}
+\label{sec:lessons}
+In our first notebook, random and Wanda initialization gave exactly the same accuracy. A decorator in the authors' code had kept our random scores from reaching the training function, and it raised no error. We noticed because the masks were identical, and we now compare masks before we compare scores. Later we found that computing the Wanda scores uses up one random number, so Wanda and random runs with the same seed saw different batches. We fixed this, added a test, and repeated the runs. We found the duplicated questions only because health looked too good, which the average over fourteen categories does not show.
+
+% -------------------------------------------------
+% 8. Conclusion
+% -------------------------------------------------
+\section{Conclusion}
+We investigated what influences a learned deletion mask when adapting Llama-3.2-1B-Instruct to MMLU-Pro. The Wanda-initialized mask improves over the base model by 6.6 points on questions it has not seen, without updating the pretrained weight values. Among the controlled ablations, training duration produces the largest accuracy change. Changing the initial deletion fraction has little effect with Wanda, and the choice between Wanda and random initialization matters only when many weights start deleted. Compared with the original paper, we reproduce the score of \method{} but not its advantage over full fine-tuning.
+
+Future work should test directly why a random start at 1/8 hurts, train both methods for more than 400 steps, repeat the study on a split without duplicated questions, and include LoRA and a forgetting test.
+
+% -------------------------------------------------
+% 9. Reproducibility and Contributions
+% -------------------------------------------------
+\section{Reproducibility and Contributions}
+The project builds on the authors' Deletion Tuning implementation \cite{repo} and includes modifications for the initialization experiments, run logs, mask analysis, and result visualization. The repository contains the code, the settings, our first notebook and the saved answers of every run. We used Python 3.10, PyTorch 2.7.1, CUDA 12.6, Transformers 4.51.3, Accelerate 1.13.0, and Datasets 4.8.2.
+
+\textbf{Project contributions.}
+\begin{itemize}
+    \item \textbf{Bhagyashree Patil} proposed the candidate topics and the experiment plan, built the first notebook, ran the first experiments on NYU HPC (initialization, deletion fraction, training length, fine-tuning baseline), wrote the statistics and mask overlap analysis and the first report draft, and reviewed the final code.
+    \item \textbf{George Gideon} extended the experiments to all 14 categories and 400 steps on NYU HPC, fixed the random initialization, added the control, transfer and training length experiments, found the duplicated questions, and wrote the repository scripts and the updated report.
+    \item \textbf{Tarun Kamal} chose Deletion Tuning from the candidate papers, connected it to our previous project, and agreed on the experiment plan and the division of work with the team.
+\end{itemize}
+
+\textbf{Acknowledgment.} This project builds on the public code and released masks of Lu et al.\ \cite{lu2026deleting,repo}. AI coding and writing assistants supported the project: to learn more about a few parts of the methods and their implementation, to write and debug the experiment and analysis scripts, and to draft and edit this report.
+{\footnotesize\bibliographystyle{unsrtnat}\bibliography{refs}}
+\appendix
+\setlength{\intextsep}{2pt}
+\section{Accuracy per Category}
+\begin{table}[H]
+\centering\scriptsize
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+& & & \multicolumn{2}{c}{Base} & \multicolumn{2}{c}{Fine-tuning} & \multicolumn{2}{c}{DT, Wanda} & \multicolumn{2}{c}{DT, random} \\
+Category & Test & Dupl. & all & clean & all & clean & all & clean & all & clean \\
+\midrule
+biology & 180 & 0 & 15.6 & 15.6 & 24.4 & 24.4 & 22.2 & 22.2 & 22.4 & 22.4 \\
+business & 198 & 1 & 9.6 & 9.6 & 15.3 & 14.9 & 16.0 & 15.6 & 17.0 & 16.6 \\
+chemistry & 283 & 0 & 10.6 & 10.6 & 13.0 & 13.0 & 15.1 & 15.1 & 15.1 & 15.1 \\
+computer science & 103 & 0 & 8.7 & 8.7 & 16.5 & 16.5 & 18.4 & 18.4 & 19.4 & 19.4 \\
+economics & 211 & 0 & 14.7 & 14.7 & 18.8 & 18.8 & 18.2 & 18.2 & 18.0 & 18.0 \\
+engineering & 243 & 0 & 9.9 & 9.9 & 15.4 & 15.4 & 14.1 & 14.1 & 13.7 & 13.7 \\
+health & 205 & 46 & 12.2 & 11.3 & 36.6 & 18.4 & 36.7 & 19.1 & 36.7 & 19.1 \\
+history & 96 & 0 & 10.4 & 10.4 & 14.6 & 14.6 & 17.4 & 17.4 & 17.4 & 17.4 \\
+law & 276 & 46 & 6.5 & 6.5 & 25.4 & 10.6 & 22.5 & 11.2 & 22.5 & 11.0 \\
+math & 338 & 0 & 9.5 & 9.5 & 21.4 & 21.4 & 22.6 & 22.6 & 22.9 & 22.9 \\
+other & 231 & 0 & 10.0 & 10.0 & 12.3 & 12.3 & 14.6 & 14.6 & 14.9 & 14.9 \\
+philosophy & 125 & 0 & 7.2 & 7.2 & 15.7 & 15.7 & 13.6 & 13.6 & 13.3 & 13.3 \\
+physics & 325 & 3 & 8.6 & 8.4 & 16.7 & 16.3 & 17.7 & 17.2 & 17.2 & 16.7 \\
+psychology & 200 & 0 & 11.0 & 11.0 & 15.5 & 15.5 & 16.8 & 16.8 & 17.3 & 17.3 \\
+\midrule mean & 3{,}014 & 96 & 10.3 & 10.2 & 18.7 & 16.3 & 19.0 & 16.9 & 19.1 & 17.0 \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy per category (\%) on all test questions and without duplicates (``clean''), averaged over seeds. Dupl.: test questions with a twin in the training split. The error of one category is 2 to 4 points.}
+\label{tab:cat}
+\end{table}
+
+\section{Example Questions}
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llllll}
+\toprule
+& Category & Question & Right answer & Base model & Deletion Tuning (6 runs) \\
+\midrule
+Gained & math & Find 4 over 7 + 2 over 7. & 6 over 7 & 2 over 7 & 6 over 7 (all) \\
+& math & Find the LCM of 24 and 36. & 72 & 84 & 72 (all) \\
+\midrule
+Lost & health & Macrostomia results from failure of & maxillary and & maxillary and & mandibular and \\
+& & fusion of & mandibular processes & mandibular processes & frontonasal processes (4), \\
+& & & & & mand. and hyoid arches (2) \\
+& other & As of 2015, the global fertility rate & 2.5 children & 2.5 children & 6.5 children \\
+& & was about & per woman & per woman & per woman (all) \\
+\midrule
+Never & math & Divide. 7,285 $\div$ 4 & 1,821 R1 & 1,821 & 1,821 (4), 1,811 (2) \\
+right & math & Compute 22 / 2 + 9. & 20 & 22 & 23 (4), 19 (2) \\
+\bottomrule
+\end{tabular}
+\caption{Example questions without duplicates, with the options that the models picked. \emph{Gained}: the base model is wrong and all six Deletion Tuning runs are right (196 questions). \emph{Lost}: the reverse (93). \emph{Never right}: all seven are wrong (2{,}152). The two shortest questions of each type are shown, which favors simple math.}
+\label{tab:examples}
+\end{table}
+
+\section{Extra Details}
+\textbf{Finding duplicates.} A test question counts as a duplicate if a training question of the same category has the same text and the same right answer after lowercasing and removing punctuation. The 138 near-copies share at least 80\% of their words with a training question. \method{} gets 25.4\% of them right and the base model 7.2\%. Another 36 test questions have the text of a training question but a different answer.
+
+\textbf{Shortcut check.} We compared the picked options with the others by length, position, final period, digits and capital letters, and found no feature that a trained model follows. The longest option gets 16.6\% of the picks of the base model and 12.7\% after training (chance: 11.1\%).
+
+\textbf{Early runs.} Our first three random-start runs saw other batches than the Wanda runs (16.75\% without duplicates). We do not compare them.
+\end{document}
