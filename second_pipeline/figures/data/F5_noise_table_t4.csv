@@ -1,0 +1,8 @@
+cell,runs,n_pairs,mean_intersection,mean_jaccard,min_jaccard,max_jaccard,mean_vs_chance,ratio_of_means,mean_size,masks_without_wanda,label
+same_task_same_noise,,,,,,,,,,,
+same_task_diff_noise,,,,,,,,,,,
+diff_task_same_noise,dt-n0d0-t4 vs dt-n0d0-t4,91.0000,502808.1648,0.1142,0.1071,0.1323,22.5195,22.2864,2457357.9286,0.0000,
+diff_task_diff_noise,,,,,,,,,,,
+same_task_same_noise_diff_data,,,,,,,,,,,
+same_task_released,released masks vs dt-n0d0-t4,14.0000,98048.4286,0.0215,0.0150,0.0267,4.8827,4.9508,2304387.0000,0.0000,"released vs ours (different noise draw; also GPU, code and possibly parquet revision)"
+diff_task_released,released masks vs dt-n0d0-t4,182.0000,22025.0385,0.0048,0.0040,0.0057,1.1173,1.1160,2304387.0000,0.0000,"released vs ours (different noise draw; also GPU, code and possibly parquet revision)"

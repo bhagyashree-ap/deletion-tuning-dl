@@ -1,0 +1,8 @@
+code=1c652fcc1386afc90e5254df32ee3ccb0b0c58f6
+mode=train
+args=--method fft --lr 3e-6 --data_seed 1
+command=python -u -m dmask.train --out /scratch/$USER/dl3/runs/fft-lr3e-6-d1 --method fft --lr 3e-6 --data_seed 1
+job=86387
+node=b-19-5
+start=2026-12-21T21:00:52Z
+seconds=1665

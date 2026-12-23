@@ -1,0 +1,17 @@
+label,entity,source,scoring,paper,macro,ci_low,ci_high,n_questions
+chance,rule,chance_authors,,,11.3422,11.1722,11.5266,3014
+longest option,rule,longest,,,20.0099,18.6429,21.3638,3014
+base,base,e-base:base,plain,10.3700,10.3165,9.1756,11.4626,3014
+base + BOS,base,e-base:base,bos,,11.3441,10.1637,12.5637,3014
+"base, summed PMI",base,e-base:base,pmi,,15.0933,13.7550,16.4782,3014
+released masks,authors,e-authors:authors,plain,18.6200,19.4596,17.9827,20.9663,3014
+released masks + BOS,authors,e-authors:authors,bos,,18.3482,16.9174,19.8042,3014
+"DT (noise 0, data 0)",dt,dt-n0d0,plain,18.6200,19.1465,17.6518,20.6559,3014
+DT repeat,dt,dt-n0d0-rep,plain,,19.0979,17.6079,20.6030,3014
+"DT (noise 1, data 0)",dt,dt-n1d0,plain,,19.1577,17.6982,20.6570,3014
+"DT (noise 0, data 1)",dt,dt-n0d1,plain,,19.1141,17.6494,20.6276,3014
+"DT (noise 2, data 2)",dt,dt-n2d2,plain,,19.0856,17.6184,20.5996,3014
+FFT lr 3e-6 (data 0),fft,fft-lr3e-6-d0,plain,16.9700,19.2138,17.7802,20.7232,3014
+FFT lr 3e-6 (data 1),fft,fft-lr3e-6-d1,plain,,18.9895,17.5177,20.5159,3014
+FFT lr 3e-6 (data 2),fft,fft-lr3e-6-d2,plain,,18.9136,17.4415,20.4269,3014
+FFT lr 1e-5 (data 0),fft,fft-lr1e-5-d0,plain,,17.0445,15.6635,18.4741,3014

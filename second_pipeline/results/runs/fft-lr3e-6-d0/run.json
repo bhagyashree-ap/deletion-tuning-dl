@@ -1,0 +1,301 @@
+{
+  "args": {
+    "out": "/scratch/$USER/dl3/runs/fft-lr3e-6-d0",
+    "method": "fft",
+    "split_seed": 0,
+    "data_seed": 0,
+    "noise_seed": 0,
+    "init": "paper",
+    "noise_std": 0.01,
+    "const_shift": 0.03,
+    "prior_strength": 3.0,
+    "init_sparsity": 0.00048828125,
+    "sharpness_start": 100.0,
+    "sharpness_end": 1000.0,
+    "weight_reg": 1e-05,
+    "lr": 3e-06,
+    "train_steps": 400,
+    "batch_size": 4,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "shuffle_questions": false,
+    "shuffle_seed": 0,
+    "save_mask_steps": [
+      100,
+      200,
+      300
+    ],
+    "eval_variants": [
+      "plain",
+      "null",
+      "bos",
+      "bos_null"
+    ],
+    "tasks": "all",
+    "limit_train": null,
+    "limit_eval_per_task": null,
+    "model_path": "/scratch/$USER/dl3/data/model",
+    "mmlu_parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "mixed_precision": "bf16"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.52.4",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "numpy": "2.5.5",
+    "code_commit": "1c652fcc1386afc90e5254df32ee3ccb0b0c58f6",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "12.6"
+  },
+  "mixed_precision": "bf16",
+  "tokenizer": {
+    "path": "/scratch/$USER/dl3/data/model",
+    "bos": [
+      "<|begin_of_text|>",
+      128000
+    ],
+    "eos": [
+      "<|eot_id|>",
+      128009
+    ],
+    "pad": [
+      "<|eot_id|>",
+      128009
+    ],
+    "file_pad_token": null,
+    "padding_side": "left"
+  },
+  "split": {
+    "parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "split_seed": 0,
+    "test_questions": {
+      "biology": 180,
+      "business": 198,
+      "chemistry": 283,
+      "computer science": 103,
+      "economics": 211,
+      "engineering": 243,
+      "health": 205,
+      "history": 96,
+      "law": 276,
+      "math": 338,
+      "other": 231,
+      "philosophy": 125,
+      "physics": 325,
+      "psychology": 200
+    },
+    "train_questions": {
+      "biology": 537,
+      "business": 591,
+      "chemistry": 849,
+      "computer science": 307,
+      "economics": 633,
+      "engineering": 726,
+      "health": 613,
+      "history": 285,
+      "law": 825,
+      "math": 1013,
+      "other": 693,
+      "philosophy": 374,
+      "physics": 974,
+      "psychology": 598
+    },
+    "test_samples": 28525,
+    "max_seq_len": 588
+  },
+  "tasks": {
+    "biology": {
+      "train_samples": 537,
+      "train_seconds": 97.2,
+      "peak_gpu_memory_gb_train": 25.83662223815918,
+      "accuracy": {
+        "plain": 23.88888888888889,
+        "null": 23.88888888888889,
+        "bos": 25.555555555555557,
+        "bos_null": 27.77777777777778
+      },
+      "eval_seconds": 38.0,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "business": {
+      "train_samples": 591,
+      "train_seconds": 92.6,
+      "peak_gpu_memory_gb_train": 25.836632251739502,
+      "accuracy": {
+        "plain": 13.636363636363637,
+        "null": 9.090909090909092,
+        "bos": 15.656565656565656,
+        "bos_null": 10.1010101010101
+      },
+      "eval_seconds": 43.7,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "chemistry": {
+      "train_samples": 849,
+      "train_seconds": 91.7,
+      "peak_gpu_memory_gb_train": 25.836636543273926,
+      "accuracy": {
+        "plain": 18.021201413427562,
+        "null": 7.773851590106007,
+        "bos": 16.25441696113074,
+        "bos_null": 11.66077738515901
+      },
+      "eval_seconds": 62.3,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "computer science": {
+      "train_samples": 307,
+      "train_seconds": 91.9,
+      "peak_gpu_memory_gb_train": 25.836626529693604,
+      "accuracy": {
+        "plain": 18.446601941747574,
+        "null": 9.70873786407767,
+        "bos": 16.50485436893204,
+        "bos_null": 10.679611650485437
+      },
+      "eval_seconds": 21.4,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "economics": {
+      "train_samples": 633,
+      "train_seconds": 91.1,
+      "peak_gpu_memory_gb_train": 25.83662223815918,
+      "accuracy": {
+        "plain": 18.009478672985782,
+        "null": 14.691943127962086,
+        "bos": 15.639810426540285,
+        "bos_null": 14.691943127962086
+      },
+      "eval_seconds": 42.9,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "engineering": {
+      "train_samples": 721,
+      "train_seconds": 92.4,
+      "peak_gpu_memory_gb_train": 25.83666467666626,
+      "accuracy": {
+        "plain": 14.814814814814815,
+        "null": 11.522633744855968,
+        "bos": 13.991769547325102,
+        "bos_null": 10.699588477366255
+      },
+      "eval_seconds": 52.7,
+      "peak_gpu_memory_gb_eval": 10.39915418624878
+    },
+    "health": {
+      "train_samples": 611,
+      "train_seconds": 92.3,
+      "peak_gpu_memory_gb_train": 25.83664035797119,
+      "accuracy": {
+        "plain": 39.51219512195122,
+        "null": 16.097560975609756,
+        "bos": 40.0,
+        "bos_null": 14.634146341463415
+      },
+      "eval_seconds": 42.4,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "history": {
+      "train_samples": 283,
+      "train_seconds": 96.0,
+      "peak_gpu_memory_gb_train": 25.836662769317627,
+      "accuracy": {
+        "plain": 12.5,
+        "null": 12.5,
+        "bos": 14.583333333333334,
+        "bos_null": 11.458333333333334
+      },
+      "eval_seconds": 22.6,
+      "peak_gpu_memory_gb_eval": 10.73743486404419
+    },
+    "law": {
+      "train_samples": 824,
+      "train_seconds": 92.1,
+      "peak_gpu_memory_gb_train": 25.836654663085938,
+      "accuracy": {
+        "plain": 26.08695652173913,
+        "null": 10.144927536231885,
+        "bos": 26.08695652173913,
+        "bos_null": 11.231884057971014
+      },
+      "eval_seconds": 60.1,
+      "peak_gpu_memory_gb_eval": 10.794769763946533
+    },
+    "math": {
+      "train_samples": 1013,
+      "train_seconds": 90.6,
+      "peak_gpu_memory_gb_train": 25.836624145507812,
+      "accuracy": {
+        "plain": 20.118343195266274,
+        "null": 12.1301775147929,
+        "bos": 22.485207100591715,
+        "bos_null": 8.875739644970414
+      },
+      "eval_seconds": 72.8,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "other": {
+      "train_samples": 693,
+      "train_seconds": 92.6,
+      "peak_gpu_memory_gb_train": 25.83661413192749,
+      "accuracy": {
+        "plain": 13.41991341991342,
+        "null": 8.658008658008658,
+        "bos": 11.688311688311689,
+        "bos_null": 9.523809523809524
+      },
+      "eval_seconds": 46.9,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "philosophy": {
+      "train_samples": 374,
+      "train_seconds": 92.1,
+      "peak_gpu_memory_gb_train": 25.836610317230225,
+      "accuracy": {
+        "plain": 16.0,
+        "null": 8.8,
+        "bos": 16.0,
+        "bos_null": 12.8
+      },
+      "eval_seconds": 24.8,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "physics": {
+      "train_samples": 974,
+      "train_seconds": 91.4,
+      "peak_gpu_memory_gb_train": 25.836628437042236,
+      "accuracy": {
+        "plain": 17.53846153846154,
+        "null": 9.23076923076923,
+        "bos": 19.692307692307693,
+        "bos_null": 11.692307692307692
+      },
+      "eval_seconds": 71.4,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    },
+    "psychology": {
+      "train_samples": 598,
+      "train_seconds": 91.5,
+      "peak_gpu_memory_gb_train": 25.83662223815918,
+      "accuracy": {
+        "plain": 17.0,
+        "null": 12.5,
+        "bos": 16.5,
+        "bos_null": 13.0
+      },
+      "eval_seconds": 41.9,
+      "peak_gpu_memory_gb_eval": 10.212662696838379
+    }
+  },
+  "complete": true,
+  "mean_accuracy": {
+    "plain": 19.213801368968557,
+    "null": 11.909886301586582,
+    "bos": 19.33136348945235,
+    "bos_null": 12.773352079544006
+  },
+  "seconds": 1988.4
+}

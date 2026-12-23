@@ -1,0 +1,410 @@
+{
+  "about": [
+    "Pinned inputs for `python -m dmask.fetch` (download + verify) and `python -m dmask.check_setup` (offline checks).",
+    "Each file: dest (path under $DL3_DATA), repo, repo_type, revision (commit sha), path in the repo, size,",
+    "sha256 of the content and, where the reference is a plain git file, git_sha1 = its git blob id",
+    "(sha1 of b'blob <size>\\0' + content). fallbacks: other pinned repos serving the same bytes, tried in order.",
+    "model/ files are byte-identical to the gated reference_model at its revision (evidence: docs/model_files.md)."
+  ],
+  "reference_model": {
+    "repo": "meta-llama/Llama-3.2-1B-Instruct",
+    "revision": "9213176726f574b556790deb65791e0c5aa438b6",
+    "gated": true
+  },
+  "files": [
+    {
+      "dest": "model/model.safetensors",
+      "repo": "unsloth/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "5a8abab4a5d6f164389b1079fb721cfab8d7126c",
+      "path": "model.safetensors",
+      "size": 2471645608,
+      "sha256": "1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f",
+      "fallbacks": [
+        {
+          "repo": "alpindale/Llama-3.2-1B-Instruct",
+          "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f"
+        },
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        }
+      ]
+    },
+    {
+      "dest": "model/config.json",
+      "repo": "alpindale/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f",
+      "path": "config.json",
+      "size": 877,
+      "sha256": "2febf68cea25bf4611be02b7536f2488a5ba523bb1134986e3610152abe74fdb",
+      "git_sha1": "3e3aaf51a035cb5092d9f6827a0dc074657ba88c",
+      "fallbacks": [
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        },
+        {
+          "repo": "positron-ai/Llama-3.2-1B-Instruct",
+          "revision": "75cadb6bff2acae862f574a7bce238a8fdd9af34"
+        }
+      ]
+    },
+    {
+      "dest": "model/generation_config.json",
+      "repo": "alpindale/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f",
+      "path": "generation_config.json",
+      "size": 189,
+      "sha256": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+      "git_sha1": "75ae08310d6d23df373ee2644b497192b3cce6d8",
+      "fallbacks": [
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        },
+        {
+          "repo": "positron-ai/Llama-3.2-1B-Instruct",
+          "revision": "75cadb6bff2acae862f574a7bce238a8fdd9af34"
+        }
+      ]
+    },
+    {
+      "dest": "model/special_tokens_map.json",
+      "repo": "alpindale/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f",
+      "path": "special_tokens_map.json",
+      "size": 296,
+      "sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "git_sha1": "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+      "fallbacks": [
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        },
+        {
+          "repo": "positron-ai/Llama-3.2-1B-Instruct",
+          "revision": "75cadb6bff2acae862f574a7bce238a8fdd9af34"
+        }
+      ]
+    },
+    {
+      "dest": "model/tokenizer.json",
+      "repo": "alpindale/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f",
+      "path": "tokenizer.json",
+      "size": 9085657,
+      "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "git_sha1": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+      "fallbacks": [
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        },
+        {
+          "repo": "positron-ai/Llama-3.2-1B-Instruct",
+          "revision": "75cadb6bff2acae862f574a7bce238a8fdd9af34"
+        }
+      ]
+    },
+    {
+      "dest": "model/tokenizer_config.json",
+      "repo": "alpindale/Llama-3.2-1B-Instruct",
+      "repo_type": "model",
+      "revision": "f92201d8185818a9d079b3b52efdab4b68bdd17f",
+      "path": "tokenizer_config.json",
+      "size": 54528,
+      "sha256": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e",
+      "git_sha1": "4ff488a165e900e5129cda7c20ab32d568d2a475",
+      "fallbacks": [
+        {
+          "repo": "ModelCloud/Llama3.2-1B-Instruct",
+          "revision": "bb3d2111f8e40d15ed5c1f821d36f40e2072f03c"
+        },
+        {
+          "repo": "positron-ai/Llama-3.2-1B-Instruct",
+          "revision": "75cadb6bff2acae862f574a7bce238a8fdd9af34"
+        }
+      ]
+    },
+    {
+      "dest": "mmlu_pro/test.parquet",
+      "repo": "TIGER-Lab/MMLU-Pro",
+      "repo_type": "dataset",
+      "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+      "path": "data/test-00000-of-00001.parquet",
+      "size": 4144185,
+      "sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8"
+    },
+    {
+      "dest": "authors_masks/biology/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/biology/config.json",
+      "size": 242,
+      "sha256": "780bc09d75920bd1f68b0a7dfe22a9619b8ef6dd53fc17a7936b2a075152b92e",
+      "git_sha1": "bc358b4286db9bfefb4c1d34f314223eff6ede4a"
+    },
+    {
+      "dest": "authors_masks/biology/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/biology/model.safetensors",
+      "size": 4316470,
+      "sha256": "d478fb0264d58d17bc616588baea55e4eceba0c39a11ec70126245e83fefc497"
+    },
+    {
+      "dest": "authors_masks/business/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/business/config.json",
+      "size": 243,
+      "sha256": "f166ee6e611edf4bd6e9a338b476ed0adf18707bda8084d5196a02c84c174742",
+      "git_sha1": "91bf6f9604a9db61d392d74d3a1345c2db2f052f"
+    },
+    {
+      "dest": "authors_masks/business/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/business/model.safetensors",
+      "size": 3915815,
+      "sha256": "727adb3d2710f5da24394f88beb6927ed4d4f74ba31e8b1c84e42c22b2e9f04f"
+    },
+    {
+      "dest": "authors_masks/chemistry/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/chemistry/config.json",
+      "size": 242,
+      "sha256": "dadaf0141054923ce43f7fa118a0eb701e7808e2889d114fd590b1c39159bf2c",
+      "git_sha1": "9ed015a701ef66aae096854dfc394fe8790a13e8"
+    },
+    {
+      "dest": "authors_masks/chemistry/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/chemistry/model.safetensors",
+      "size": 4022587,
+      "sha256": "5463cb1415de526e12af7214dd921186b7d9ee1db2c45ebecaafe92b2fd71c42"
+    },
+    {
+      "dest": "authors_masks/computer_science/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/computer_science/config.json",
+      "size": 242,
+      "sha256": "47e0993ba61e1b76601d403768b5db263c792af1887428e727c4da6bea4d4652",
+      "git_sha1": "ba572b6d642dd76f6443ea99dee9fb9a7af05e08"
+    },
+    {
+      "dest": "authors_masks/computer_science/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/computer_science/model.safetensors",
+      "size": 4137357,
+      "sha256": "5c120ac5ccfcbdf3a4f216ba1c3744709ec02f625fd5d42cb1e45fb05dceb6df"
+    },
+    {
+      "dest": "authors_masks/economics/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/economics/config.json",
+      "size": 242,
+      "sha256": "f46a93d6f09018da9ffb03d2b37630030e8730aaff6cdae5d704a47a175c6a05",
+      "git_sha1": "a45e3967f91342b3c9b63dac76f0339ff93c2c9b"
+    },
+    {
+      "dest": "authors_masks/economics/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/economics/model.safetensors",
+      "size": 4529582,
+      "sha256": "2f82f1a78a94a6d730406fc70d8ffff7ece6994220180f22344fc1a4dbab9014"
+    },
+    {
+      "dest": "authors_masks/engineering/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/engineering/config.json",
+      "size": 243,
+      "sha256": "11b6ec5d151f165bbbce358fb8875420543889a01c665b33b2d4105d63e0a68e",
+      "git_sha1": "6ba8c96af4b35dd08fd4280d12131e8c49338621"
+    },
+    {
+      "dest": "authors_masks/engineering/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/engineering/model.safetensors",
+      "size": 4018353,
+      "sha256": "e28ef70cacc2b3c43b1523a05d091bb4af257be4030c7da48ce89a722b97de55"
+    },
+    {
+      "dest": "authors_masks/health/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/health/config.json",
+      "size": 243,
+      "sha256": "bd7e604a000cc1f18bee93e98b15ab2ec81749a267b34d07994270f101399183",
+      "git_sha1": "4d4a1be2d09ca93edbea79c635e98981a30157c1"
+    },
+    {
+      "dest": "authors_masks/health/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/health/model.safetensors",
+      "size": 4728827,
+      "sha256": "30dac3c27f9ddc731a84d1ddee8427577e0cd053c7b1ac0ce2eeb9e5dee072e8"
+    },
+    {
+      "dest": "authors_masks/history/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/history/config.json",
+      "size": 241,
+      "sha256": "b728142ef51634055ac1a92f6ee859a619391d19384f4e9d3c1b378b0166aed7",
+      "git_sha1": "ec049bc793f7647ccacdf7ae0df45d1f060b6df4"
+    },
+    {
+      "dest": "authors_masks/history/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/history/model.safetensors",
+      "size": 3866214,
+      "sha256": "3989799d32ddf3b96adea11615db604753ef4627d61a1b1545e0486cb2285cb2"
+    },
+    {
+      "dest": "authors_masks/law/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/law/config.json",
+      "size": 243,
+      "sha256": "50a3d2e27d9db0028e5166cd2d7ac3cccc378d06d35600ce6bf5b9595b2d3dbb",
+      "git_sha1": "bf6a818a32ed069cf520400fed9463985de3bece"
+    },
+    {
+      "dest": "authors_masks/law/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/law/model.safetensors",
+      "size": 4376755,
+      "sha256": "99b6bb26abbfdb01aadd340e547bf56e749a487a74ef52b3081b83b6c98e05da"
+    },
+    {
+      "dest": "authors_masks/math/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/math/config.json",
+      "size": 241,
+      "sha256": "36ade217253e21ea0e22cddb69b68148657a5e664c68169337354310bde246e8",
+      "git_sha1": "645afac5ef2e8b29e2cf5fd21aca2cabddad1dcb"
+    },
+    {
+      "dest": "authors_masks/math/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/math/model.safetensors",
+      "size": 4296409,
+      "sha256": "41a302c28c128dcf1422502bf1a18829c5aa14dc1c4e64ad4f10616d682f0bc8"
+    },
+    {
+      "dest": "authors_masks/other/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/other/config.json",
+      "size": 243,
+      "sha256": "06ccdbbba144941b2776e002af590579e748a0cabe7797e7413c358a3c0e699c",
+      "git_sha1": "0f0b2c0b26950383d32476318bf2fe7932307c98"
+    },
+    {
+      "dest": "authors_masks/other/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/other/model.safetensors",
+      "size": 4145913,
+      "sha256": "3ccbc0071f08d23d1d9ee5699e5ec6e6106c465d54411159ce9529b772e264f3"
+    },
+    {
+      "dest": "authors_masks/philosophy/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/philosophy/config.json",
+      "size": 244,
+      "sha256": "d97f0434f2de3d7e6be722817562ecfbee976eacc16e50e7d98cfd82d1e076b5",
+      "git_sha1": "10edce8eb120c6d5ead663bed0bd513ba88f9a01"
+    },
+    {
+      "dest": "authors_masks/philosophy/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/philosophy/model.safetensors",
+      "size": 4301413,
+      "sha256": "872ff1b222d85f71c9892c248dccfacf413eb87605e1c76900a8ee0b170cacb2"
+    },
+    {
+      "dest": "authors_masks/physics/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/physics/config.json",
+      "size": 241,
+      "sha256": "5657df138b2570269748dbd992f3fae744ecbe3a97c45726a7f02fbe0fa1164e",
+      "git_sha1": "cbd1c2959bd36858779af1f70dee3ff23a4d1777"
+    },
+    {
+      "dest": "authors_masks/physics/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/physics/model.safetensors",
+      "size": 4170539,
+      "sha256": "26b04c4c1c55ea1fccfd2e0ad544b34fdff44450a7f808a676a435b6ead61293"
+    },
+    {
+      "dest": "authors_masks/psychology/config.json",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/psychology/config.json",
+      "size": 242,
+      "sha256": "84a02a7cc125eedd9c7eebed9d7ce64d1ce7af6df5bbbcc1a857c1b1d084fb04",
+      "git_sha1": "fc81be076f1125e8c7fb308c2e07a7612764d312"
+    },
+    {
+      "dest": "authors_masks/psychology/model.safetensors",
+      "repo": "Jacklu0831/deletion-tuning-masks",
+      "repo_type": "model",
+      "revision": "dfe80f9fa54f34324e4dd64bea46521e30d930f0",
+      "path": "sft/llama-3.2-1b-instruct-mmlu-pro/psychology/model.safetensors",
+      "size": 4593326,
+      "sha256": "3612a3db4b52736a2556e78cf4dd8f40f448897b03067350b0b4af840d27d0bb"
+    }
+  ]
+}

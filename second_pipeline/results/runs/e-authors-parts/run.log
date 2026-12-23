@@ -1,0 +1,4 @@
+authors/core_only              plain 10.60  (171 s)
+authors/tail_only              plain 19.50  (162 s)
+authors/half                   plain 14.04  (162 s)
+authors/random_count           plain 10.30  (326 s)

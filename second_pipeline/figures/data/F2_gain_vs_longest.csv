@@ -1,0 +1,15 @@
+task,longest_rate,gain_authors,gain_authors_without_repeats,gain_dt,gain_dt_without_repeats
+biology,43.7399,8.3333,,7.7778,
+business,14.8791,5.5556,,7.0707,
+chemistry,17.0472,3.8869,,3.8869,
+computer science,15.1807,12.6214,,7.7670,
+economics,21.9364,6.6351,,6.1611,
+engineering,22.1246,1.6461,,1.2346,
+health,11.9783,24.8780,7.5472,24.8780,7.5472
+history,13.6905,8.3333,,9.3750,
+law,18.4783,14.4928,3.0435,15.2174,3.9130
+math,10.7271,13.0178,,12.4260,
+other,15.5422,5.1948,,6.4935,
+philosophy,20.6356,9.6000,,5.6000,
+physics,16.6694,8.3077,,9.2308,
+psychology,37.5089,5.5000,,6.5000,

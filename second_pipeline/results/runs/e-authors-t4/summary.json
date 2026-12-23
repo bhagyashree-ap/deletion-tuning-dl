@@ -1,0 +1,138 @@
+{
+  "tasks": [
+    "biology",
+    "business",
+    "chemistry",
+    "computer science",
+    "economics",
+    "engineering",
+    "health",
+    "history",
+    "law",
+    "math",
+    "other",
+    "philosophy",
+    "physics",
+    "psychology"
+  ],
+  "pairs": "own",
+  "matrix_axes": "rows = mask task, columns = eval task",
+  "results": {
+    "authors": {
+      "plain": {
+        "per_task": {
+          "biology": 24.444444444444443,
+          "business": 15.656565656565656,
+          "chemistry": 14.134275618374557,
+          "computer science": 20.388349514563107,
+          "economics": 20.85308056872038,
+          "engineering": 11.934156378600823,
+          "health": 37.5609756097561,
+          "history": 18.75,
+          "law": 21.014492753623188,
+          "math": 22.189349112426036,
+          "other": 15.584415584415584,
+          "philosophy": 16.8,
+          "physics": 16.923076923076923,
+          "psychology": 17.5
+        },
+        "mean": 19.552370154611914
+      },
+      "null": {
+        "per_task": {
+          "biology": 23.333333333333332,
+          "business": 9.090909090909092,
+          "chemistry": 10.954063604240282,
+          "computer science": 9.70873786407767,
+          "economics": 15.639810426540285,
+          "engineering": 9.465020576131687,
+          "health": 14.634146341463415,
+          "history": 15.625,
+          "law": 8.695652173913043,
+          "math": 10.946745562130177,
+          "other": 7.359307359307359,
+          "philosophy": 12.0,
+          "physics": 8.0,
+          "psychology": 14.0
+        },
+        "mean": 12.10376616657474
+      },
+      "bos": {
+        "per_task": {
+          "biology": 22.22222222222222,
+          "business": 15.656565656565656,
+          "chemistry": 15.547703180212014,
+          "computer science": 15.533980582524272,
+          "economics": 17.061611374407583,
+          "engineering": 13.580246913580247,
+          "health": 39.51219512195122,
+          "history": 15.625,
+          "law": 18.840579710144926,
+          "math": 22.485207100591715,
+          "other": 12.987012987012987,
+          "philosophy": 12.8,
+          "physics": 17.846153846153847,
+          "psychology": 16.5
+        },
+        "mean": 18.299891335383336
+      },
+      "bos_null": {
+        "per_task": {
+          "biology": 28.88888888888889,
+          "business": 7.070707070707071,
+          "chemistry": 15.901060070671377,
+          "computer science": 8.737864077669903,
+          "economics": 15.639810426540285,
+          "engineering": 7.818930041152264,
+          "health": 14.146341463414634,
+          "history": 10.416666666666666,
+          "law": 8.695652173913043,
+          "math": 9.763313609467456,
+          "other": 9.090909090909092,
+          "philosophy": 12.0,
+          "physics": 10.153846153846153,
+          "psychology": 15.0
+        },
+        "mean": 12.38028498098906
+      },
+      "pmi": {
+        "per_task": {
+          "biology": 26.11111111111111,
+          "business": 22.22222222222222,
+          "chemistry": 13.42756183745583,
+          "computer science": 11.650485436893204,
+          "economics": 21.80094786729858,
+          "engineering": 19.34156378600823,
+          "health": 31.21951219512195,
+          "history": 16.666666666666668,
+          "law": 22.10144927536232,
+          "math": 20.118343195266274,
+          "other": 14.718614718614718,
+          "philosophy": 16.8,
+          "physics": 23.692307692307693,
+          "psychology": 29.5
+        },
+        "mean": 20.669341857452057
+      },
+      "bos_pmi": {
+        "per_task": {
+          "biology": 27.77777777777778,
+          "business": 25.252525252525253,
+          "chemistry": 14.840989399293287,
+          "computer science": 14.563106796116505,
+          "economics": 18.48341232227488,
+          "engineering": 23.045267489711936,
+          "health": 31.21951219512195,
+          "history": 15.625,
+          "law": 20.28985507246377,
+          "math": 20.71005917159763,
+          "other": 12.987012987012987,
+          "philosophy": 17.6,
+          "physics": 20.923076923076923,
+          "psychology": 27.0
+        },
+        "mean": 20.736971099069496
+      }
+    }
+  }
+}

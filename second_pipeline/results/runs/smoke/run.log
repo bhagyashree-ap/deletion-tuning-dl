@@ -1,0 +1,10 @@
+environment     PASS     1.0 s  
+loads           PASS    41.7 s  
+token_ids       PASS     0.0 s  
+Converted 16 linear layers to masked layers
+init            PASS    33.3 s  
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+train_dt        PASS     8.5 s  
+train_fft       PASS     7.2 s  
+masks_and_eval  PASS    23.9 s  
+SMOKE OK (116 s)

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# local data, downloads and raw run outputs stay out of git (setup and the HPC scripts produce them)
+dl3_data/
+outputs/
+*.tar.gz.part
+# LaTeX build files (build commands: README.md, "Reproducing", step g); the final report/main.pdf is committed
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.pdf
+!report/main.pdf

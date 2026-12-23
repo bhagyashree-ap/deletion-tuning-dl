@@ -1,0 +1,469 @@
+{
+  "args": {
+    "out": "/kaggle/working/runs/smoke",
+    "cpu_test": false,
+    "model_path": "/tmp/dl3/data/model",
+    "mmlu_parquet": "/tmp/dl3/data/mmlu_pro/test.parquet",
+    "authors_masks": "/tmp/dl3/data/authors_masks"
+  },
+  "size": {
+    "train_steps": 20,
+    "max_train_tokens": null,
+    "calibration_samples": 64,
+    "eval_questions": 2
+  },
+  "environment": {
+    "checks": {
+      "accelerator_bf16": true,
+      "autocast_bf16": true,
+      "gpu": true,
+      "gpu_bf16": true
+    },
+    "versions": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "transformers": "4.52.4",
+      "accelerate": "1.7.0",
+      "datasets": "3.6.0",
+      "numpy": "2.1.3",
+      "code_commit": "6f0cb04",
+      "gpu": "Tesla T4",
+      "cuda": "13.0"
+    },
+    "gpu_memory_gb": 14.56219482421875,
+    "bf16_supported": true,
+    "device": "cuda",
+    "mixed_precision": "bf16",
+    "autocast_matmul_dtype": "torch.bfloat16",
+    "offline": {
+      "HF_HUB_OFFLINE": null,
+      "HF_DATASETS_OFFLINE": null,
+      "TRANSFORMERS_OFFLINE": null
+    },
+    "ok": true,
+    "seconds": 0.5
+  },
+  "loads": {
+    "checks": {
+      "tokenizer_bos_prepended": true,
+      "tokenizer_pad_is_eos": true,
+      "tokenizer_eos_id": true,
+      "model_gate_layers": true,
+      "model_gate_shapes": true,
+      "model_bf16_frozen": true,
+      "parquet_rows": true,
+      "parquet_sha256": true,
+      "split_table9": true,
+      "authors_mask_biology": true,
+      "authors_mask_business": true,
+      "authors_mask_chemistry": true,
+      "authors_mask_computer_science": true,
+      "authors_mask_economics": true,
+      "authors_mask_engineering": true,
+      "authors_mask_health": true,
+      "authors_mask_history": true,
+      "authors_mask_law": true,
+      "authors_mask_math": true,
+      "authors_mask_other": true,
+      "authors_mask_philosophy": true,
+      "authors_mask_physics": true,
+      "authors_mask_psychology": true
+    },
+    "tokenizer": {
+      "path": "/tmp/dl3/data/model",
+      "bos": [
+        "<|begin_of_text|>",
+        128000
+      ],
+      "eos": [
+        "<|eot_id|>",
+        128009
+      ],
+      "pad": [
+        "<|eot_id|>",
+        128009
+      ],
+      "file_pad_token": null,
+      "padding_side": "left"
+    },
+    "model": {
+      "parameters": 1235814400,
+      "gate_layers": 16,
+      "gate_shape": [
+        8192,
+        2048
+      ],
+      "dtype": "torch.bfloat16"
+    },
+    "parquet_rows": 12032,
+    "split": {
+      "parquet": "/tmp/dl3/data/mmlu_pro/test.parquet",
+      "parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+      "split_seed": 0,
+      "test_questions": {
+        "biology": 180,
+        "business": 198,
+        "chemistry": 283,
+        "computer science": 103,
+        "economics": 211,
+        "engineering": 243,
+        "health": 205,
+        "history": 96,
+        "law": 276,
+        "math": 338,
+        "other": 231,
+        "philosophy": 125,
+        "physics": 325,
+        "psychology": 200
+      },
+      "train_questions": {
+        "biology": 537,
+        "business": 591,
+        "chemistry": 849,
+        "computer science": 307,
+        "economics": 633,
+        "engineering": 726,
+        "health": 613,
+        "history": 285,
+        "law": 825,
+        "math": 1013,
+        "other": 693,
+        "philosophy": 374,
+        "physics": 974,
+        "psychology": 598
+      },
+      "test_samples": 28525,
+      "max_seq_len": 588
+    },
+    "authors_masks_deleted": {
+      "biology": 0.008680429309606552,
+      "business": 0.007633645087480545,
+      "chemistry": 0.00791676715016365,
+      "computer science": 0.008214447647333145,
+      "economics": 0.009266618639230728,
+      "engineering": 0.007901053875684738,
+      "health": 0.009821906685829163,
+      "history": 0.00750800222158432,
+      "law": 0.008837904781103134,
+      "math": 0.00862571969628334,
+      "other": 0.008217383176088333,
+      "philosophy": 0.008648738265037537,
+      "physics": 0.00829600915312767,
+      "psychology": 0.009436644613742828
+    },
+    "ok": true,
+    "seconds": 44.2
+  },
+  "token_ids": {
+    "checks": {
+      "token_ids": true
+    },
+    "strings": 9,
+    "mismatches": [],
+    "ok": true,
+    "seconds": 0.0
+  },
+  "init": {
+    "checks": {
+      "init_paper": true,
+      "init_wanda_nonoise": true,
+      "init_random_pos": true,
+      "init_keep_all": true,
+      "init_paper_noise0.005": true,
+      "init_paper_noise0.02": true,
+      "paper_prior_refuses_zero_noise": true
+    },
+    "task": "engineering",
+    "calibration_samples": 64,
+    "variants": {
+      "paper": {
+        "variant": "paper",
+        "sparsity": 0.0018356889486312866,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0018309950828552246,
+          "model.layers.1.mlp.gate_proj": 0.0018233656883239746,
+          "model.layers.2.mlp.gate_proj": 0.001840353012084961,
+          "model.layers.3.mlp.gate_proj": 0.0018298029899597168,
+          "model.layers.4.mlp.gate_proj": 0.001849353313446045,
+          "model.layers.5.mlp.gate_proj": 0.0018458366394042969,
+          "model.layers.6.mlp.gate_proj": 0.0018332600593566895,
+          "model.layers.7.mlp.gate_proj": 0.001835167407989502,
+          "model.layers.8.mlp.gate_proj": 0.0018500685691833496,
+          "model.layers.9.mlp.gate_proj": 0.0018263459205627441,
+          "model.layers.10.mlp.gate_proj": 0.0018355846405029297,
+          "model.layers.11.mlp.gate_proj": 0.0018355250358581543,
+          "model.layers.12.mlp.gate_proj": 0.0018388032913208008,
+          "model.layers.13.mlp.gate_proj": 0.0018293261528015137,
+          "model.layers.14.mlp.gate_proj": 0.0018329620361328125,
+          "model.layers.15.mlp.gate_proj": 0.001834273338317871
+        },
+        "mean_soft_mask": 0.9302467781060652,
+        "deleted": 492764,
+        "wanda_deleted": 131011,
+        "expected_deleted": 493017.7906920855,
+        "allowed_deviation": 3610.3445918132015,
+        "ok": true
+      },
+      "wanda_nonoise": {
+        "variant": "wanda_nonoise",
+        "sparsity": 0.0004880540072917938,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0004876852035522461,
+          "model.layers.1.mlp.gate_proj": 0.0004878044128417969,
+          "model.layers.2.mlp.gate_proj": 0.00048738718032836914,
+          "model.layers.3.mlp.gate_proj": 0.00048732757568359375,
+          "model.layers.4.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.5.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.6.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.7.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.8.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.9.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.10.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.11.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.12.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.13.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.14.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.15.mlp.gate_proj": 0.0004882216453552246
+        },
+        "mean_soft_mask": 0.9521323726373555,
+        "deleted": 131011,
+        "wanda_deleted": 131011,
+        "expected_deleted": 131011.0,
+        "allowed_deviation": 0.0,
+        "ok": true
+      },
+      "random_pos": {
+        "variant": "random_pos",
+        "sparsity": 0.0004880540072917938,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0004876852035522461,
+          "model.layers.1.mlp.gate_proj": 0.0004878044128417969,
+          "model.layers.2.mlp.gate_proj": 0.00048738718032836914,
+          "model.layers.3.mlp.gate_proj": 0.00048732757568359375,
+          "model.layers.4.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.5.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.6.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.7.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.8.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.9.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.10.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.11.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.12.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.13.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.14.mlp.gate_proj": 0.0004882216453552246,
+          "model.layers.15.mlp.gate_proj": 0.0004882216453552246
+        },
+        "mean_soft_mask": 0.9521323726373555,
+        "deleted": 131011,
+        "wanda_deleted": 131011,
+        "expected_deleted": 131011.0,
+        "allowed_deviation": 0.0,
+        "ok": true
+      },
+      "keep_all": {
+        "variant": "keep_all",
+        "sparsity": 0.0,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0,
+          "model.layers.1.mlp.gate_proj": 0.0,
+          "model.layers.2.mlp.gate_proj": 0.0,
+          "model.layers.3.mlp.gate_proj": 0.0,
+          "model.layers.4.mlp.gate_proj": 0.0,
+          "model.layers.5.mlp.gate_proj": 0.0,
+          "model.layers.6.mlp.gate_proj": 0.0,
+          "model.layers.7.mlp.gate_proj": 0.0,
+          "model.layers.8.mlp.gate_proj": 0.0,
+          "model.layers.9.mlp.gate_proj": 0.0,
+          "model.layers.10.mlp.gate_proj": 0.0,
+          "model.layers.11.mlp.gate_proj": 0.0,
+          "model.layers.12.mlp.gate_proj": 0.0,
+          "model.layers.13.mlp.gate_proj": 0.0,
+          "model.layers.14.mlp.gate_proj": 0.0,
+          "model.layers.15.mlp.gate_proj": 0.0
+        },
+        "mean_soft_mask": 0.9525741338729858,
+        "deleted": 0,
+        "wanda_deleted": 131011,
+        "expected_deleted": 0.0,
+        "allowed_deviation": 0.0,
+        "ok": true
+      },
+      "paper_noise0.005": {
+        "variant": "paper",
+        "sparsity": 0.0018356889486312866,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0018309950828552246,
+          "model.layers.1.mlp.gate_proj": 0.0018233656883239746,
+          "model.layers.2.mlp.gate_proj": 0.001840353012084961,
+          "model.layers.3.mlp.gate_proj": 0.0018298029899597168,
+          "model.layers.4.mlp.gate_proj": 0.001849353313446045,
+          "model.layers.5.mlp.gate_proj": 0.0018458366394042969,
+          "model.layers.6.mlp.gate_proj": 0.0018332600593566895,
+          "model.layers.7.mlp.gate_proj": 0.001835167407989502,
+          "model.layers.8.mlp.gate_proj": 0.0018500685691833496,
+          "model.layers.9.mlp.gate_proj": 0.0018263459205627441,
+          "model.layers.10.mlp.gate_proj": 0.0018355846405029297,
+          "model.layers.11.mlp.gate_proj": 0.0018355250358581543,
+          "model.layers.12.mlp.gate_proj": 0.0018388032913208008,
+          "model.layers.13.mlp.gate_proj": 0.0018293261528015137,
+          "model.layers.14.mlp.gate_proj": 0.0018329620361328125,
+          "model.layers.15.mlp.gate_proj": 0.001834273338317871
+        },
+        "mean_soft_mask": 0.8059984200735072,
+        "deleted": 492764,
+        "wanda_deleted": 131011,
+        "expected_deleted": 493017.7906920855,
+        "allowed_deviation": 3610.3445918132015,
+        "ok": true
+      },
+      "paper_noise0.02": {
+        "variant": "paper",
+        "sparsity": 0.0018356889486312866,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0018309950828552246,
+          "model.layers.1.mlp.gate_proj": 0.0018233656883239746,
+          "model.layers.2.mlp.gate_proj": 0.001840353012084961,
+          "model.layers.3.mlp.gate_proj": 0.0018298029899597168,
+          "model.layers.4.mlp.gate_proj": 0.001849353313446045,
+          "model.layers.5.mlp.gate_proj": 0.0018458366394042969,
+          "model.layers.6.mlp.gate_proj": 0.0018332600593566895,
+          "model.layers.7.mlp.gate_proj": 0.001835167407989502,
+          "model.layers.8.mlp.gate_proj": 0.0018500685691833496,
+          "model.layers.9.mlp.gate_proj": 0.0018263459205627441,
+          "model.layers.10.mlp.gate_proj": 0.0018355846405029297,
+          "model.layers.11.mlp.gate_proj": 0.0018355250358581543,
+          "model.layers.12.mlp.gate_proj": 0.0018388032913208008,
+          "model.layers.13.mlp.gate_proj": 0.0018293261528015137,
+          "model.layers.14.mlp.gate_proj": 0.0018329620361328125,
+          "model.layers.15.mlp.gate_proj": 0.001834273338317871
+        },
+        "mean_soft_mask": 0.9853232605634415,
+        "deleted": 492764,
+        "wanda_deleted": 131011,
+        "expected_deleted": 493017.7906920855,
+        "allowed_deviation": 3610.3445918132015,
+        "ok": true
+      }
+    },
+    "ok": true,
+    "seconds": 43.0
+  },
+  "train_dt": {
+    "checks": {
+      "steps": true,
+      "losses_finite": true
+    },
+    "task": "engineering",
+    "batch_tokens": [
+      573,
+      533,
+      399,
+      375
+    ],
+    "steps": 20,
+    "first_step_seconds": 7.535649103000026,
+    "seconds_per_step": 8.72343801378947,
+    "peak_gpu_memory_gb": 9.567835330963135,
+    "ce_loss": [
+      3.663266897201538,
+      1.5808576345443726,
+      0.9596308469772339,
+      0.6839807033538818,
+      0.5039389133453369,
+      0.3582236170768738,
+      0.22217817604541779,
+      0.11452392488718033,
+      0.03387613594532013,
+      0.011076496914029121,
+      0.005883275996893644,
+      0.003931841813027859,
+      0.002848080825060606,
+      0.0018903285963460803,
+      0.0011211078381165862,
+      0.0007388496305793524,
+      0.0005406535346992314,
+      0.0004141093522775918,
+      0.0003559285250958055,
+      0.0002931596536654979
+    ],
+    "final_sparsity": 0.0033321231603622437,
+    "ok": true,
+    "seconds": 177.1
+  },
+  "train_fft": {
+    "checks": {},
+    "memory_before_load_gb": 0.265869140625,
+    "task": "engineering",
+    "batch_tokens": [
+      573,
+      533,
+      399,
+      375
+    ],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/dl3/code/src/dmask/smoke.py\", line 434, in run_steps\n    step(args, size, state, result)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/dl3/code/src/dmask/smoke.py\", line 341, in check_fft_training\n    result.update(timed_training(model, batch, targs, accelerator, tokenizer.pad_token_id, task))\n                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/dl3/code/src/dmask/smoke.py\", line 154, in timed_training\n    train.train_task(model, loader, targs, accelerator, on_step=on_step)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/dl3/code/src/dmask/train.py\", line 143, in train_task\n    optim.step()\n    ~~~~~~~~~~^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/optim/optimizer.py\", line 533, in wrapper\n    out = func(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/torch/optim/optimizer.py\", line 81, in _use_grad\n    ret = func(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/torch/optim/adam.py\", line 238, in step\n    has_complex = self._init_group(\n        group,\n    ...<5 lines>...\n        state_steps,\n    )\n  File \"/usr/local/lib/python3.13/dist-packages/torch/optim/adam.py\", line 182, in _init_group\n    state[\"exp_avg_sq\"] = torch.zeros_like(\n                          ~~~~~~~~~~~~~~~~^\n        p, memory_format=torch.preserve_format\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.29 GiB is allocated by PyTorch, and 128.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+    "ok": false,
+    "seconds": 12.7
+  },
+  "masks_and_eval": {
+    "checks": {
+      "plain_schema": true,
+      "plain_accuracy_recomputed": true,
+      "plain_save_load": true,
+      "null_schema": true,
+      "null_accuracy_recomputed": true,
+      "null_save_load": true,
+      "bos_schema": true,
+      "bos_accuracy_recomputed": true,
+      "bos_save_load": true,
+      "bos_null_schema": true,
+      "bos_null_accuracy_recomputed": true,
+      "bos_null_save_load": true,
+      "plain_accuracy_equals_authors": true,
+      "plain_losses_equal_authors": true,
+      "mask_round_trip": true,
+      "mask_zeroes_exactly_its_deletions": true,
+      "masked_schema": true,
+      "mask_removed": true,
+      "base_losses_back": true
+    },
+    "variants": {
+      "plain": {
+        "options": 265,
+        "seconds": 33.02,
+        "schema_problems": [],
+        "full_eval_minutes_estimate": 59.2,
+        "mean_accuracy": 14.285714285714286
+      },
+      "null": {
+        "options": 265,
+        "seconds": 7.9,
+        "schema_problems": [],
+        "full_eval_minutes_estimate": 14.2,
+        "mean_accuracy": 17.857142857142858
+      },
+      "bos": {
+        "options": 265,
+        "seconds": 33.96,
+        "schema_problems": [],
+        "full_eval_minutes_estimate": 60.9,
+        "mean_accuracy": 21.428571428571427
+      },
+      "bos_null": {
+        "options": 265,
+        "seconds": 7.52,
+        "schema_problems": [],
+        "full_eval_minutes_estimate": 13.5,
+        "mean_accuracy": 17.857142857142858
+      }
+    },
+    "mask_task": "engineering",
+    "mask_deleted": 894460,
+    "masked_mean_loss": 4.740889072418213,
+    "base_mean_loss": 5.042946815490723,
+    "peak_gpu_memory_gb": 6.194459438323975,
+    "ok": true,
+    "seconds": 134.8
+  },
+  "seconds": 412.3,
+  "ok": false
+}

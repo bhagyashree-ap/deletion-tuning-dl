@@ -1,0 +1,13 @@
+# Lint settings for this repository: `ruff check .` from the repository root.
+# pyflakes (F), pycodestyle errors and warnings (E, W) and bugbear (B), with 120-character lines. B905 (zip()
+# without strict=) is not enforced: the GPU code ran as committed, and its zips pair equal-length sequences.
+line-length = 120
+extend-exclude = ["third_party"]
+
+[lint]
+select = ["E", "F", "W", "B"]
+ignore = ["B905"]
+
+[lint.per-file-ignores]
+# The notebook's setup cell puts src/ and the vendored code on sys.path before importing them.
+"notebooks/*.ipynb" = ["E402"]

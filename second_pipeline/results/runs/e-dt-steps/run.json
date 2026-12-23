@@ -1,0 +1,161 @@
+{
+  "args": {
+    "out": "/scratch/$USER/dl3/runs/e-dt-steps",
+    "what": "masks",
+    "mask_root": [
+      "/scratch/$USER/dl3/runs/dt-n0d0/masks_step100=step100",
+      "/scratch/$USER/dl3/runs/dt-n0d0/masks_step200=step200",
+      "/scratch/$USER/dl3/runs/dt-n0d0/masks_step300=step300"
+    ],
+    "pairs": "own",
+    "transforms": [
+      "none"
+    ],
+    "core_root": null,
+    "transform_seed": 0,
+    "variants": [
+      "plain"
+    ],
+    "tasks": "all",
+    "limit_per_task": null,
+    "model_path": "/scratch/$USER/dl3/data/model",
+    "mmlu_parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "authors_masks": "/scratch/$USER/dl3/data/authors_masks",
+    "mixed_precision": "bf16"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.52.4",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "numpy": "2.5.5",
+    "code_commit": "1c652fcc1386afc90e5254df32ee3ccb0b0c58f6",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "12.6"
+  },
+  "mixed_precision": "bf16",
+  "tokenizer": {
+    "path": "/scratch/$USER/dl3/data/model",
+    "bos": [
+      "<|begin_of_text|>",
+      128000
+    ],
+    "eos": [
+      "<|eot_id|>",
+      128009
+    ],
+    "pad": [
+      "<|eot_id|>",
+      128009
+    ],
+    "file_pad_token": null,
+    "padding_side": "left"
+  },
+  "split": {
+    "parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "split_seed": 0,
+    "test_questions": {
+      "biology": 180,
+      "business": 198,
+      "chemistry": 283,
+      "computer science": 103,
+      "economics": 211,
+      "engineering": 243,
+      "health": 205,
+      "history": 96,
+      "law": 276,
+      "math": 338,
+      "other": 231,
+      "philosophy": 125,
+      "physics": 325,
+      "psychology": 200
+    },
+    "train_questions": {
+      "biology": 537,
+      "business": 591,
+      "chemistry": 849,
+      "computer science": 307,
+      "economics": 633,
+      "engineering": 726,
+      "health": 613,
+      "history": 285,
+      "law": 825,
+      "math": 1013,
+      "other": 693,
+      "philosophy": 374,
+      "physics": 974,
+      "psychology": 598
+    },
+    "test_samples": 28525,
+    "max_seq_len": 588
+  },
+  "settings": [
+    {
+      "name": "step100",
+      "seconds": 171.5,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 1474753,
+        "business": 1433456,
+        "chemistry": 1425734,
+        "computer science": 1568685,
+        "economics": 1446598,
+        "engineering": 1409843,
+        "health": 1464589,
+        "history": 1644092,
+        "law": 1432621,
+        "math": 1444844,
+        "other": 1425931,
+        "philosophy": 1487033,
+        "physics": 1427193,
+        "psychology": 1439542
+      }
+    },
+    {
+      "name": "step200",
+      "seconds": 168.7,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 2495223,
+        "business": 2203375,
+        "chemistry": 2093262,
+        "computer science": 2637758,
+        "economics": 2279249,
+        "engineering": 2118660,
+        "health": 2291280,
+        "history": 2724451,
+        "law": 2164280,
+        "math": 2129445,
+        "other": 2188117,
+        "philosophy": 2556455,
+        "physics": 2082507,
+        "psychology": 2317334
+      }
+    },
+    {
+      "name": "step300",
+      "seconds": 169.5,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 2778980,
+        "business": 2403808,
+        "chemistry": 2271252,
+        "computer science": 2815180,
+        "economics": 2567723,
+        "engineering": 2340677,
+        "health": 2541589,
+        "history": 2869035,
+        "law": 2424169,
+        "math": 2293678,
+        "other": 2493006,
+        "philosophy": 2786665,
+        "physics": 2254883,
+        "psychology": 2626351
+      }
+    }
+  ],
+  "complete": true,
+  "seconds": 533.6
+}

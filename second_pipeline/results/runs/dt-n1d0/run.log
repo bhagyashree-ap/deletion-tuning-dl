@@ -1,0 +1,17 @@
+Converted 16 linear layers to masked layers
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+biology            sparsity 1.0776%  plain 25.00  null 23.89  train 70 s  eval 20 s
+business           sparsity 0.9236%  plain 17.68  null 8.59  train 65 s  eval 22 s
+chemistry          sparsity 0.8614%  plain 13.43  null 8.13  train 67 s  eval 32 s
+computer science   sparsity 1.0728%  plain 20.39  null 10.68  train 65 s  eval 12 s
+economics          sparsity 1.0135%  plain 19.91  null 18.48  train 65 s  eval 22 s
+engineering        sparsity 0.8934%  plain 11.52  null 9.05  train 67 s  eval 27 s
+health             sparsity 0.9907%  plain 37.56  null 13.17  train 66 s  eval 22 s
+history            sparsity 1.0818%  plain 14.58  null 14.58  train 69 s  eval 12 s
+law                sparsity 0.9279%  plain 21.38  null 7.97  train 70 s  eval 32 s
+math               sparsity 0.8841%  plain 21.30  null 11.83  train 67 s  eval 37 s
+other              sparsity 0.9638%  plain 14.72  null 9.52  train 66 s  eval 24 s
+philosophy         sparsity 1.0609%  plain 14.40  null 12.00  train 64 s  eval 13 s
+physics            sparsity 0.8640%  plain 17.85  null 9.54  train 67 s  eval 36 s
+psychology         sparsity 1.0456%  plain 18.50  null 14.00  train 65 s  eval 22 s
+mean  plain 19.16  null 12.25

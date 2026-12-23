@@ -1,0 +1,27 @@
+{
+  "variant": "plain",
+  "tasks": [
+    "biology",
+    "business",
+    "chemistry",
+    "computer science",
+    "economics",
+    "engineering",
+    "health",
+    "history",
+    "law",
+    "math",
+    "other",
+    "philosophy",
+    "physics",
+    "psychology"
+  ],
+  "rows": 28525,
+  "model_path": "/scratch/$USER/dl3/data/model",
+  "what": "masks",
+  "label": "authors",
+  "mask_root": "/scratch/$USER/dl3/data/authors_masks",
+  "transform": "none",
+  "pairs": "own",
+  "limit_per_task": null
+}

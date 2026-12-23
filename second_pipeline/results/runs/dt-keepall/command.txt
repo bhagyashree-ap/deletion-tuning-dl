@@ -1,0 +1,8 @@
+code=1c652fcc1386afc90e5254df32ee3ccb0b0c58f6
+mode=train
+args=--method dt --init keep_all --save_mask_steps ''
+command=python -u -m dmask.train --out /scratch/$USER/dl3/runs/dt-keepall --method dt --init keep_all --save_mask_steps ''
+job=86389
+node=b-19-29
+start=2026-12-22T00:21:25Z
+seconds=1367

@@ -1,0 +1,530 @@
+{
+ "source": "fft-shufq",
+ "hardware": "A100",
+ "meta": {
+  "variant": "plain",
+  "tasks": [
+   "biology",
+   "business",
+   "chemistry",
+   "computer science",
+   "economics",
+   "engineering",
+   "health",
+   "history",
+   "law",
+   "math",
+   "other",
+   "philosophy",
+   "physics",
+   "psychology"
+  ],
+  "rows": 28525,
+  "model_path": "/scratch/$USER/dl3/data/model",
+  "method": "fft",
+  "limit_eval_per_task": null
+ },
+ "alignment": {
+  "rows": 28525,
+  "missing": 0,
+  "correct_mismatch": 0,
+  "n_tok_mismatch": 0
+ },
+ "n_tasks": 14,
+ "tasks": [
+  "biology",
+  "business",
+  "chemistry",
+  "computer science",
+  "economics",
+  "engineering",
+  "health",
+  "history",
+  "law",
+  "math",
+  "other",
+  "philosophy",
+  "physics",
+  "psychology"
+ ],
+ "partial": false,
+ "exclude": null,
+ "n_questions": 3014,
+ "transfer": null,
+ "scorings": {
+  "plain": {
+   "per_task": {
+    "biology": 23.333333333333332,
+    "business": 11.11111111111111,
+    "chemistry": 12.014134275618375,
+    "computer science": 11.650485436893204,
+    "economics": 13.744075829383887,
+    "engineering": 13.991769547325102,
+    "health": 30.24390243902439,
+    "history": 7.291666666666667,
+    "law": 20.652173913043477,
+    "math": 14.201183431952662,
+    "other": 9.090909090909092,
+    "philosophy": 11.2,
+    "physics": 14.461538461538462,
+    "psychology": 12.0
+   },
+   "macro": 14.641877395485697,
+   "exploratory": false,
+   "interval": {
+    "estimate": 14.641877395485697,
+    "se": 0.6599720651322303,
+    "ci_low": 13.361335303734215,
+    "ci_high": 15.941689351079834,
+    "mde": 1.8489679820419451,
+    "n_boot": 10000
+   },
+   "chose_longest_char": 34.60797537317237
+  },
+  "plain_sum": {
+   "per_task": {
+    "biology": 10.0,
+    "business": 14.646464646464647,
+    "chemistry": 9.187279151943462,
+    "computer science": 12.62135922330097,
+    "economics": 11.848341232227488,
+    "engineering": 9.465020576131687,
+    "health": 31.70731707317073,
+    "history": 11.458333333333334,
+    "law": 23.18840579710145,
+    "math": 15.088757396449704,
+    "other": 12.554112554112555,
+    "philosophy": 17.6,
+    "physics": 13.846153846153847,
+    "psychology": 9.5
+   },
+   "macro": 14.479396059313562,
+   "exploratory": true,
+   "interval": {
+    "estimate": 14.47939605931356,
+    "se": 0.6746842986272977,
+    "ci_low": 13.180031657400997,
+    "ci_high": 15.806076051777582,
+    "mde": 1.8901855579271527,
+    "n_boot": 10000
+   },
+   "chose_longest_char": 21.07717288930251
+  },
+  "option_only": {
+   "per_task": {
+    "biology": 25.555555555555557,
+    "business": 12.121212121212121,
+    "chemistry": 12.014134275618375,
+    "computer science": 10.679611650485437,
+    "economics": 14.691943127962086,
+    "engineering": 11.522633744855968,
+    "health": 26.341463414634145,
+    "history": 10.416666666666666,
+    "law": 17.391304347826086,
+    "math": 12.42603550295858,
+    "other": 8.225108225108226,
+    "philosophy": 10.4,
+    "physics": 12.0,
+    "psychology": 12.5
+   },
+   "macro": 14.020404902348803,
+   "exploratory": false,
+   "interval": {
+    "estimate": 14.020404902348803,
+    "se": 0.6639838004499122,
+    "ci_low": 12.72282076154096,
+    "ci_high": 15.346729815548851,
+    "mde": 1.8602072004069448,
+    "n_boot": 10000
+   },
+   "chose_longest_char": 36.82519452631618
+  },
+  "pmi": {
+   "per_task": {
+    "biology": 20.555555555555557,
+    "business": 8.080808080808081,
+    "chemistry": 8.8339222614841,
+    "computer science": 12.62135922330097,
+    "economics": 14.691943127962086,
+    "engineering": 18.106995884773664,
+    "health": 14.634146341463415,
+    "history": 11.458333333333334,
+    "law": 10.869565217391305,
+    "math": 10.355029585798816,
+    "other": 8.658008658008658,
+    "philosophy": 16.8,
+    "physics": 12.923076923076923,
+    "psychology": 22.0
+   },
+   "macro": 13.61348172806835,
+   "exploratory": false,
+   "interval": {
+    "estimate": 13.61348172806835,
+    "se": 0.6706552241106332,
+    "ci_low": 12.295866723282428,
+    "ci_high": 14.92523935900992,
+    "mde": 1.8788977623185896,
+    "n_boot": 10000
+   },
+   "chose_longest_char": 36.53111444658991
+  },
+  "pmi_token": {
+   "per_task": {
+    "biology": 8.333333333333334,
+    "business": 10.1010101010101,
+    "chemistry": 6.007067137809187,
+    "computer science": 9.70873786407767,
+    "economics": 9.47867298578199,
+    "engineering": 14.40329218106996,
+    "health": 13.170731707317072,
+    "history": 10.416666666666666,
+    "law": 10.507246376811594,
+    "math": 12.1301775147929,
+    "other": 8.658008658008658,
+    "philosophy": 20.0,
+    "physics": 13.538461538461538,
+    "psychology": 9.0
+   },
+   "macro": 11.103814718938619,
+   "exploratory": true,
+   "interval": {
+    "estimate": 11.103814718938619,
+    "se": 0.6212689570041365,
+    "ci_low": 9.915295551777891,
+    "ci_high": 12.347068307112025,
+    "mde": 1.7405379264152498,
+    "n_boot": 10000
+   },
+   "chose_longest_char": 25.780279411568436
+  }
+ },
+ "subsets": {
+  "char": {
+   "shorter": {
+    "per_task": {
+     "biology": 17.97752808988764,
+     "business": 13.432835820895523,
+     "chemistry": 10.2803738317757,
+     "computer science": 13.513513513513514,
+     "economics": 12.582781456953644,
+     "engineering": 9.89010989010989,
+     "health": 29.714285714285715,
+     "history": 7.4074074074074066,
+     "law": 21.524663677130047,
+     "math": 15.476190476190476,
+     "other": 6.626506024096386,
+     "philosophy": 9.782608695652174,
+     "physics": 11.688311688311687,
+     "psychology": 11.666666666666666
+    },
+    "n_questions": 1758,
+    "macro": 13.683127353776893,
+    "pooled": 14.675767918088736
+   },
+   "tied_longest": {
+    "per_task": {
+     "biology": 35.294117647058826,
+     "business": 10.256410256410255,
+     "chemistry": 8.552631578947368,
+     "computer science": 0.0,
+     "economics": 10.0,
+     "engineering": 13.559322033898304,
+     "health": 22.22222222222222,
+     "history": 0.0,
+     "law": 0.0,
+     "math": 13.125,
+     "other": 11.428571428571429,
+     "philosophy": 22.22222222222222,
+     "physics": 13.571428571428571,
+     "psychology": 0.0
+    },
+    "n_questions": 808,
+    "macro": 11.445137568625658,
+    "pooled": 12.004950495049505
+   },
+   "unique_longest": {
+    "per_task": {
+     "biology": 27.027027027027028,
+     "business": 7.142857142857142,
+     "chemistry": 41.66666666666667,
+     "computer science": 15.384615384615385,
+     "economics": 20.0,
+     "engineering": 26.47058823529412,
+     "health": 38.095238095238095,
+     "history": 8.333333333333332,
+     "law": 18.367346938775512,
+     "math": 10.0,
+     "other": 20.0,
+     "philosophy": 12.5,
+     "physics": 32.25806451612903,
+     "psychology": 13.88888888888889
+    },
+    "n_questions": 448,
+    "macro": 20.79533044491609,
+    "pooled": 21.875
+   }
+  },
+  "tok": {
+   "shorter": {
+    "per_task": {
+     "biology": 16.25,
+     "business": 11.11111111111111,
+     "chemistry": 5.172413793103448,
+     "computer science": 10.9375,
+     "economics": 10.852713178294573,
+     "engineering": 7.142857142857142,
+     "health": 31.28834355828221,
+     "history": 5.555555555555555,
+     "law": 20.093457943925234,
+     "math": 16.0,
+     "other": 4.964539007092199,
+     "philosophy": 13.636363636363635,
+     "physics": 9.243697478991598,
+     "psychology": 9.401709401709402
+    },
+    "n_questions": 1446,
+    "macro": 12.260732986234723,
+    "pooled": 13.900414937759336
+   },
+   "tied_longest": {
+    "per_task": {
+     "biology": 23.333333333333332,
+     "business": 10.95890410958904,
+     "chemistry": 8.374384236453201,
+     "computer science": 9.090909090909092,
+     "economics": 17.02127659574468,
+     "engineering": 13.043478260869565,
+     "health": 20.0,
+     "history": 9.090909090909092,
+     "law": 12.5,
+     "math": 13.41991341991342,
+     "other": 16.129032258064516,
+     "philosophy": 4.761904761904762,
+     "physics": 13.440860215053762,
+     "psychology": 23.52941176470588
+    },
+    "n_questions": 1189,
+    "macro": 13.90673693838931,
+    "pooled": 12.699747687132042
+   },
+   "unique_longest": {
+    "per_task": {
+     "biology": 31.428571428571427,
+     "business": 14.285714285714285,
+     "chemistry": 63.63636363636363,
+     "computer science": 33.33333333333333,
+     "economics": 20.0,
+     "engineering": 34.61538461538461,
+     "health": 35.294117647058826,
+     "history": 15.384615384615385,
+     "law": 26.08695652173913,
+     "math": 14.285714285714285,
+     "other": 14.285714285714285,
+     "philosophy": 6.25,
+     "physics": 55.00000000000001,
+     "psychology": 13.636363636363635
+    },
+    "n_questions": 379,
+    "macro": 26.965917790040915,
+    "pooled": 26.649076517150394
+   }
+  }
+ },
+ "longest_agreement": {
+  "char": {
+   "per_task": {
+    "biology": 28.333333333333332,
+    "business": 62.121212121212125,
+    "chemistry": 57.95053003533569,
+    "computer science": 36.89320388349515,
+    "economics": 24.644549763033176,
+    "engineering": 59.25925925925925,
+    "health": 19.024390243902438,
+    "history": 16.666666666666664,
+    "law": 14.492753623188406,
+    "math": 39.64497041420118,
+    "other": 32.03463203463203,
+    "philosophy": 21.6,
+    "physics": 53.84615384615385,
+    "psychology": 18.0
+   },
+   "macro": 34.60797537317237,
+   "expected_random_macro": 29.99358931892181,
+   "wrong_longest_macro": 28.60454670145149
+  },
+  "tok": {
+   "per_task": {
+    "biology": 40.0,
+    "business": 80.8080808080808,
+    "chemistry": 83.03886925795054,
+    "computer science": 57.28155339805825,
+    "economics": 36.492890995260666,
+    "engineering": 76.13168724279835,
+    "health": 28.780487804878046,
+    "history": 33.33333333333333,
+    "law": 19.92753623188406,
+    "math": 72.7810650887574,
+    "other": 56.709956709956714,
+    "philosophy": 35.199999999999996,
+    "physics": 74.15384615384616,
+    "psychology": 28.999999999999996
+   },
+   "macro": 51.68852193034318,
+   "expected_random_macro": 39.894067758322045,
+   "wrong_longest_macro": 43.99760531499611
+  }
+ },
+ "baseline": {
+  "source": "e-base:base",
+  "hardware": "A100",
+  "same_hardware": true,
+  "gain_per_task": {
+   "biology": 7.777777777777777,
+   "business": 1.5151515151515156,
+   "chemistry": 1.4134275618374552,
+   "computer science": 2.9126213592233015,
+   "economics": -0.9478672985781991,
+   "engineering": 4.11522633744856,
+   "health": 18.048780487804876,
+   "history": -3.124999999999999,
+   "law": 14.130434782608695,
+   "math": 4.733727810650887,
+   "other": -0.8658008658008658,
+   "philosophy": 3.999999999999999,
+   "physics": 5.846153846153847,
+   "psychology": 1.0
+  },
+  "gain_vs_longest_rate": {
+   "rho": -0.024175824175824177,
+   "p_perm": 0.9394706052939471,
+   "n": 14,
+   "n_perm": 100000,
+   "tasks": [
+    "biology",
+    "business",
+    "chemistry",
+    "computer science",
+    "economics",
+    "engineering",
+    "health",
+    "history",
+    "law",
+    "math",
+    "other",
+    "philosophy",
+    "physics",
+    "psychology"
+   ],
+   "gain": [
+    7.777777777777777,
+    1.5151515151515156,
+    1.4134275618374552,
+    2.9126213592233015,
+    -0.9478672985781991,
+    4.11522633744856,
+    18.048780487804876,
+    -3.124999999999999,
+    14.130434782608695,
+    4.733727810650887,
+    -0.8658008658008658,
+    3.999999999999999,
+    5.846153846153847,
+    1.0
+   ],
+   "longest_rate": [
+    43.73985890652558,
+    14.87914862914863,
+    17.047226428851868,
+    15.180690399137001,
+    21.936357481381176,
+    22.12456724802404,
+    11.978319783197831,
+    13.69047619047619,
+    18.478260869565215,
+    10.727082746313517,
+    15.542156256441972,
+    20.635555555555555,
+    16.66935286935287,
+    37.50892857142857
+   ]
+  },
+  "difference": {
+   "a": 14.641877395485697,
+   "b": 10.316546444465853,
+   "n_questions": 3014,
+   "estimate": 4.325330951019843,
+   "se": 0.650643859541995,
+   "ci_low": 3.044628685280116,
+   "ci_high": 5.631773241788894,
+   "mde": 1.8228342191488234,
+   "n_boot": 10000
+  },
+  "subset_gain": {
+   "char": {
+    "shorter": 4.720762433140578,
+    "tied_longest": 3.1895196377688766,
+    "unique_longest": 4.575150109799459
+   },
+   "tok": {
+    "shorter": 5.8555048506469385,
+    "tied_longest": 0.6694325702566317,
+    "unique_longest": 4.119220050440365
+   }
+  },
+  "difference_plain_sum": {
+   "a": 14.47939605931356,
+   "b": 11.19653682452618,
+   "n_questions": 3014,
+   "estimate": 3.282859234787379,
+   "se": 0.6871842512046908,
+   "ci_low": 1.910604016761092,
+   "ci_high": 4.624493430006205,
+   "mde": 1.9252052402950903,
+   "n_boot": 10000
+  },
+  "difference_option_only": {
+   "a": 14.020404902348801,
+   "b": 10.458707931537608,
+   "n_questions": 3014,
+   "estimate": 3.5616969708111927,
+   "se": 0.633809770516429,
+   "ci_low": 2.3551907729223776,
+   "ci_high": 4.813262390483337,
+   "mde": 1.7756720841743998,
+   "n_boot": 10000
+  },
+  "difference_pmi": {
+   "a": 13.61348172806835,
+   "b": 15.093319452472928,
+   "n_questions": 3014,
+   "estimate": -1.479837724404577,
+   "se": 0.7465138491475105,
+   "ci_low": -2.9459798519127354,
+   "ci_high": -0.03357568771432156,
+   "mde": 2.0914221648882796,
+   "n_boot": 10000
+  },
+  "difference_pmi_token": {
+   "a": 11.10381471893862,
+   "b": 11.74574164468829,
+   "n_questions": 3014,
+   "estimate": -0.6419269257496687,
+   "se": 0.7396529618944514,
+   "ci_low": -2.087827821928887,
+   "ci_high": 0.8200692170727941,
+   "mde": 2.0722008045769695,
+   "n_boot": 10000
+  }
+ },
+ "vs_longest_rule": {
+  "a": 14.641877395485697,
+  "b": 20.009855852528577,
+  "n_questions": 3014,
+  "estimate": -5.367978457042881,
+  "se": 0.9241439835710504,
+  "ci_low": -7.169777448253718,
+  "ci_high": -3.5788071690148597,
+  "mde": 2.5890681237806885,
+  "n_boot": 10000
+ }
+}

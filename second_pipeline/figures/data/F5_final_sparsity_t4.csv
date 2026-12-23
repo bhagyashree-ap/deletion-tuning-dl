@@ -1,0 +1,57 @@
+run,base,task,initial,final
+dt-n0d0-t4,dt-n0d0,biology,0.1836,1.0629
+dt-n0d0-t4,dt-n0d0,business,0.1836,0.9186
+dt-n0d0-t4,dt-n0d0,chemistry,0.1836,0.8615
+dt-n0d0-t4,dt-n0d0,computer science,0.1836,1.0609
+dt-n0d0-t4,dt-n0d0,economics,0.1836,0.9848
+dt-n0d0-t4,dt-n0d0,engineering,0.1836,0.8874
+dt-n0d0-t4,dt-n0d0,health,0.1836,0.9681
+dt-n0d0-t4,dt-n0d0,history,0.1836,1.0747
+dt-n0d0-t4,dt-n0d0,law,0.1836,0.9237
+dt-n0d0-t4,dt-n0d0,math,0.1836,0.8712
+dt-n0d0-t4,dt-n0d0,other,0.1836,0.9548
+dt-n0d0-t4,dt-n0d0,philosophy,0.1836,1.0539
+dt-n0d0-t4,dt-n0d0,physics,0.1836,0.8592
+dt-n0d0-t4,dt-n0d0,psychology,0.1836,1.0141
+dt-nonoise-t4,dt-nonoise,biology,0.0488,0.1300
+dt-nonoise-t4,dt-nonoise,business,0.0488,0.1357
+dt-nonoise-t4,dt-nonoise,chemistry,0.0488,0.1250
+dt-nonoise-t4,dt-nonoise,computer science,0.0488,0.2828
+dt-nonoise-t4,dt-nonoise,economics,0.0488,0.1241
+dt-nonoise-t4,dt-nonoise,engineering,0.0488,0.1249
+dt-nonoise-t4,dt-nonoise,health,0.0488,0.1398
+dt-nonoise-t4,dt-nonoise,history,0.0488,0.2701
+dt-nonoise-t4,dt-nonoise,law,0.0488,0.1034
+dt-nonoise-t4,dt-nonoise,math,0.0488,0.1167
+dt-nonoise-t4,dt-nonoise,other,0.0488,0.1031
+dt-nonoise-t4,dt-nonoise,philosophy,0.0488,0.2457
+dt-nonoise-t4,dt-nonoise,physics,0.0488,0.1100
+dt-nonoise-t4,dt-nonoise,psychology,0.0488,0.1108
+dt-sigma0.005-t4,dt-sigma0.005,biology,0.1836,4.1826
+dt-sigma0.005-t4,dt-sigma0.005,business,0.1836,4.2268
+dt-sigma0.005-t4,dt-sigma0.005,chemistry,0.1836,4.0538
+dt-sigma0.005-t4,dt-sigma0.005,computer science,0.1836,4.2473
+dt-sigma0.005-t4,dt-sigma0.005,economics,0.1836,4.2032
+dt-sigma0.005-t4,dt-sigma0.005,engineering,0.1836,4.0270
+dt-sigma0.005-t4,dt-sigma0.005,health,0.1836,4.2688
+dt-sigma0.005-t4,dt-sigma0.005,history,0.1836,4.0972
+dt-sigma0.005-t4,dt-sigma0.005,law,0.1836,4.1255
+dt-sigma0.005-t4,dt-sigma0.005,math,0.1836,4.2242
+dt-sigma0.005-t4,dt-sigma0.005,other,0.1836,4.3368
+dt-sigma0.005-t4,dt-sigma0.005,philosophy,0.1836,4.2299
+dt-sigma0.005-t4,dt-sigma0.005,physics,0.1836,4.0653
+dt-sigma0.005-t4,dt-sigma0.005,psychology,0.1836,4.3004
+dt-sigma0.02-t4,dt-sigma0.02,biology,0.1836,0.4087
+dt-sigma0.02-t4,dt-sigma0.02,business,0.1836,0.3914
+dt-sigma0.02-t4,dt-sigma0.02,chemistry,0.1836,0.3677
+dt-sigma0.02-t4,dt-sigma0.02,computer science,0.1836,0.4677
+dt-sigma0.02-t4,dt-sigma0.02,economics,0.1836,0.3830
+dt-sigma0.02-t4,dt-sigma0.02,engineering,0.1836,0.3828
+dt-sigma0.02-t4,dt-sigma0.02,health,0.1836,0.3905
+dt-sigma0.02-t4,dt-sigma0.02,history,0.1836,0.4767
+dt-sigma0.02-t4,dt-sigma0.02,law,0.1836,0.3614
+dt-sigma0.02-t4,dt-sigma0.02,math,0.1836,0.3673
+dt-sigma0.02-t4,dt-sigma0.02,other,0.1836,0.3630
+dt-sigma0.02-t4,dt-sigma0.02,philosophy,0.1836,0.4561
+dt-sigma0.02-t4,dt-sigma0.02,physics,0.1836,0.3623
+dt-sigma0.02-t4,dt-sigma0.02,psychology,0.1836,0.3749

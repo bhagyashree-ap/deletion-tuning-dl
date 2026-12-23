@@ -1,0 +1,27 @@
+{
+  "variant": "bos_null",
+  "tasks": [
+    "biology",
+    "business",
+    "chemistry",
+    "computer science",
+    "economics",
+    "engineering",
+    "health",
+    "history",
+    "law",
+    "math",
+    "other",
+    "philosophy",
+    "physics",
+    "psychology"
+  ],
+  "rows": 28525,
+  "model_path": "/tmp/dl3/data/model",
+  "what": "masks",
+  "label": "authors",
+  "mask_root": "/tmp/dl3/data/authors_masks",
+  "transform": "none",
+  "pairs": "own",
+  "limit_per_task": null
+}

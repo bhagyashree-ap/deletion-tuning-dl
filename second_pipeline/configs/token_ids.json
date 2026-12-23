@@ -1,0 +1,14 @@
+{
+  "tokenizer": "meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6 tokenizer files (tokenizer.json git blob 5cc5f00a5b203e90a27a3bd60d1ec393b07971e8, tokenizer_config.json 4ff488a1, special_tokens_map.json 02ee80b6; byte-identical copies from configs/pins.json), transformers 4.52.4 AutoTokenizer; ids = tokenizer(text)['input_ids'] (BOS included)",
+  "strings": [
+    {"text": "\n", "ids": [128000, 198]},
+    {"text": "Typical advertising regulatory bodies suggest, for example that adverts must not: encourage _________, cause unnecessary ________ or _____, and must not cause _______ offence.\nUnsafe practices, Distress, Fear, Serious", "ids": [128000, 13129, 950, 13172, 23331, 13162, 4284, 11, 369, 3187, 430, 88825, 2011, 539, 25, 15253, 33771, 6101, 11, 5353, 26225, 33771, 565, 477, 66992, 11, 323, 2011, 539, 5353, 33771, 62, 35355, 627, 79870, 12659, 11, 28704, 676, 11, 43067, 11, 74596]},
+    {"text": "What is $(\\frac{1 + cos(2x) + i*sin(2x)}{1 + cos(2x) - i*sin(2x)})^30$ with $x = \\pi / 60$?", "ids": [128000, 3923, 374, 5035, 59, 38118, 90, 16, 489, 8119, 7, 17, 87, 8, 489, 602, 56784, 7, 17, 87, 9317, 90, 16, 489, 8119, 7, 17, 87, 8, 482, 602, 56784, 7, 17, 87, 99429, 61, 966, 3, 449, 400, 87, 284, 1144, 2554, 611, 220, 1399, 3, 30]},
+    {"text": " Economic\u2014marketing should encourage long-term economic development as opposed to short-term economic development.", "ids": [128000, 23362, 2345, 92918, 1288, 15253, 1317, 9860, 7100, 4500, 439, 16475, 311, 2875, 9860, 7100, 4500, 13]},
+    {"text": "Schr\u00f6dinger\u2019s caf\u00e9: na\u00efve fa\u00e7ade \u2014 \u6771\u4eac \u00b15 \u00b0C \u2713", "ids": [128000, 50, 17207, 3029, 67, 5248, 753, 53050, 25, 95980, 588, 95972, 1037, 2001, 119109, 20903, 20, 37386, 34, 53475]},
+    {"text": "  two leading spaces and one trailing ", "ids": [128000, 220, 1403, 6522, 12908, 323, 832, 28848, 220]},
+    {"text": "The string <|begin_of_text|> appears inside the text.", "ids": [128000, 791, 925, 220, 128000, 8111, 4871, 279, 1495, 13]},
+    {"text": "tab\there\r\nCRLF, then two newlines\n\n", "ids": [128000, 6323, 197, 6881, 319, 34, 81758, 11, 1243, 1403, 502, 8128, 271]},
+    {"text": "", "ids": [128000]}
+  ]
+}

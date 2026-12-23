@@ -1,0 +1,43 @@
+{
+  "tasks": [
+    "biology",
+    "business",
+    "chemistry",
+    "computer science",
+    "economics",
+    "engineering",
+    "health",
+    "history",
+    "law",
+    "math",
+    "other",
+    "philosophy",
+    "physics",
+    "psychology"
+  ],
+  "pairs": "own",
+  "matrix_axes": "rows = mask task, columns = eval task",
+  "results": {
+    "authors": {
+      "plain": {
+        "per_task": {
+          "biology": 24.444444444444443,
+          "business": 15.656565656565656,
+          "chemistry": 9.540636042402827,
+          "computer science": 20.388349514563107,
+          "economics": 20.85308056872038,
+          "engineering": 11.934156378600823,
+          "health": 37.5609756097561,
+          "history": 18.75,
+          "law": 21.014492753623188,
+          "math": 20.118343195266274,
+          "other": 15.584415584415584,
+          "philosophy": 16.8,
+          "physics": 14.153846153846153,
+          "psychology": 17.5
+        },
+        "mean": 18.878521850157465
+      }
+    }
+  }
+}

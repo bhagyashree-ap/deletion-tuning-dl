@@ -1,0 +1,173 @@
+{
+  "args": {
+    "out": "/kaggle/working/runs/dt-math",
+    "method": "dt",
+    "split_seed": 0,
+    "data_seed": 0,
+    "noise_seed": 0,
+    "init": "paper",
+    "noise_std": 0.01,
+    "const_shift": 0.03,
+    "prior_strength": 3.0,
+    "init_sparsity": 0.00048828125,
+    "sharpness_start": 100.0,
+    "sharpness_end": 1000.0,
+    "weight_reg": 1e-05,
+    "lr": 0.0005,
+    "train_steps": 400,
+    "batch_size": 4,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "shuffle_questions": false,
+    "shuffle_seed": 0,
+    "save_mask_steps": [
+      100,
+      200,
+      300
+    ],
+    "eval_variants": [
+      "plain",
+      "null"
+    ],
+    "tasks": "math",
+    "limit_train": null,
+    "limit_eval_per_task": null,
+    "model_path": "/tmp/dl3/data/model",
+    "mmlu_parquet": "/tmp/dl3/data/mmlu_pro/test.parquet",
+    "mixed_precision": "bf16"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.52.4",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "numpy": "2.1.3",
+    "code_commit": "6f0cb04",
+    "gpu": "Tesla T4",
+    "cuda": "13.0"
+  },
+  "mixed_precision": "bf16",
+  "tokenizer": {
+    "path": "/tmp/dl3/data/model",
+    "bos": [
+      "<|begin_of_text|>",
+      128000
+    ],
+    "eos": [
+      "<|eot_id|>",
+      128009
+    ],
+    "pad": [
+      "<|eot_id|>",
+      128009
+    ],
+    "file_pad_token": null,
+    "padding_side": "left"
+  },
+  "split": {
+    "parquet": "/tmp/dl3/data/mmlu_pro/test.parquet",
+    "parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "split_seed": 0,
+    "test_questions": {
+      "biology": 180,
+      "business": 198,
+      "chemistry": 283,
+      "computer science": 103,
+      "economics": 211,
+      "engineering": 243,
+      "health": 205,
+      "history": 96,
+      "law": 276,
+      "math": 338,
+      "other": 231,
+      "philosophy": 125,
+      "physics": 325,
+      "psychology": 200
+    },
+    "train_questions": {
+      "biology": 537,
+      "business": 591,
+      "chemistry": 849,
+      "computer science": 307,
+      "economics": 633,
+      "engineering": 726,
+      "health": 613,
+      "history": 285,
+      "law": 825,
+      "math": 1013,
+      "other": 693,
+      "philosophy": 374,
+      "physics": 974,
+      "psychology": 598
+    },
+    "test_samples": 28525,
+    "max_seq_len": 588
+  },
+  "tasks": {
+    "math": {
+      "train_samples": 1013,
+      "initial": {
+        "variant": "paper",
+        "sparsity": 0.0018357522785663605,
+        "sparsity_per_layer": {
+          "model.layers.0.mlp.gate_proj": 0.0018315315246582031,
+          "model.layers.1.mlp.gate_proj": 0.0018235445022583008,
+          "model.layers.2.mlp.gate_proj": 0.001840353012084961,
+          "model.layers.3.mlp.gate_proj": 0.0018301606178283691,
+          "model.layers.4.mlp.gate_proj": 0.001849353313446045,
+          "model.layers.5.mlp.gate_proj": 0.0018457770347595215,
+          "model.layers.6.mlp.gate_proj": 0.001833200454711914,
+          "model.layers.7.mlp.gate_proj": 0.001835167407989502,
+          "model.layers.8.mlp.gate_proj": 0.0018500685691833496,
+          "model.layers.9.mlp.gate_proj": 0.0018263459205627441,
+          "model.layers.10.mlp.gate_proj": 0.001835644245147705,
+          "model.layers.11.mlp.gate_proj": 0.0018354058265686035,
+          "model.layers.12.mlp.gate_proj": 0.001838982105255127,
+          "model.layers.13.mlp.gate_proj": 0.0018293261528015137,
+          "model.layers.14.mlp.gate_proj": 0.0018329024314880371,
+          "model.layers.15.mlp.gate_proj": 0.001834273338317871
+        },
+        "mean_soft_mask": 0.9302467034844938,
+        "deleted": 492781,
+        "wanda_deleted": 131030,
+        "expected_deleted": 493036.73939596023,
+        "allowed_deviation": 3610.3445918132015,
+        "ok": true
+      },
+      "train_seconds": 725.2,
+      "peak_gpu_memory_gb_train": 12.119678974151611,
+      "final_sparsity": 0.008711662143468857,
+      "final_sparsity_per_layer": {
+        "model.layers.0.mlp.gate_proj.weight": 0.00863713026046753,
+        "model.layers.1.mlp.gate_proj.weight": 0.008762598037719727,
+        "model.layers.2.mlp.gate_proj.weight": 0.008901000022888184,
+        "model.layers.3.mlp.gate_proj.weight": 0.008747339248657227,
+        "model.layers.4.mlp.gate_proj.weight": 0.008868813514709473,
+        "model.layers.5.mlp.gate_proj.weight": 0.008869946002960205,
+        "model.layers.6.mlp.gate_proj.weight": 0.008834600448608398,
+        "model.layers.7.mlp.gate_proj.weight": 0.008877217769622803,
+        "model.layers.8.mlp.gate_proj.weight": 0.008642315864562988,
+        "model.layers.9.mlp.gate_proj.weight": 0.0087013840675354,
+        "model.layers.10.mlp.gate_proj.weight": 0.008608400821685791,
+        "model.layers.11.mlp.gate_proj.weight": 0.00847625732421875,
+        "model.layers.12.mlp.gate_proj.weight": 0.008579015731811523,
+        "model.layers.13.mlp.gate_proj.weight": 0.00868910551071167,
+        "model.layers.14.mlp.gate_proj.weight": 0.008643805980682373,
+        "model.layers.15.mlp.gate_proj.weight": 0.008547663688659668
+      },
+      "accuracy": {
+        "plain": 22.781065088757398,
+        "null": 10.355029585798816
+      },
+      "eval_seconds": 336.4,
+      "peak_gpu_memory_gb_eval": 9.669620037078857
+    }
+  },
+  "complete": true,
+  "mean_accuracy": {
+    "plain": 22.781065088757398,
+    "null": 10.355029585798816
+  },
+  "seconds": 1096.3
+}

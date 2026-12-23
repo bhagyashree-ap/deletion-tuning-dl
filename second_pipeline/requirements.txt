@@ -1,0 +1,21 @@
+# Package versions used for this study: the A100 runs (run.json "environment": Python 3.12, CUDA 12.6) and the CPU
+# analysis. Install the torch build that matches your CUDA first (e.g. torch==2.7.1 from the PyTorch index), then:
+#   pip install -r requirements.txt
+torch==2.7.1
+transformers==4.52.4
+accelerate==1.7.0
+datasets==3.6.0
+zstandard==0.25.0
+huggingface_hub==0.36.2
+safetensors==0.8.0
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+matplotlib==3.11.2
+pytest==9.2.0
+# to execute the notebook (notebooks/results.ipynb)
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+# lint (ruff check . with ruff.toml)
+ruff==0.17.8

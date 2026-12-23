@@ -1,0 +1,16 @@
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+biology            plain 23.89  null 23.89  bos 25.56  bos_null 27.78  train 97 s  eval 38 s
+business           plain 13.64  null 9.09  bos 15.66  bos_null 10.10  train 93 s  eval 44 s
+chemistry          plain 18.02  null 7.77  bos 16.25  bos_null 11.66  train 92 s  eval 62 s
+computer science   plain 18.45  null 9.71  bos 16.50  bos_null 10.68  train 92 s  eval 21 s
+economics          plain 18.01  null 14.69  bos 15.64  bos_null 14.69  train 91 s  eval 43 s
+engineering        plain 14.81  null 11.52  bos 13.99  bos_null 10.70  train 92 s  eval 53 s
+health             plain 39.51  null 16.10  bos 40.00  bos_null 14.63  train 92 s  eval 42 s
+history            plain 12.50  null 12.50  bos 14.58  bos_null 11.46  train 96 s  eval 23 s
+law                plain 26.09  null 10.14  bos 26.09  bos_null 11.23  train 92 s  eval 60 s
+math               plain 20.12  null 12.13  bos 22.49  bos_null 8.88  train 91 s  eval 73 s
+other              plain 13.42  null 8.66  bos 11.69  bos_null 9.52  train 93 s  eval 47 s
+philosophy         plain 16.00  null 8.80  bos 16.00  bos_null 12.80  train 92 s  eval 25 s
+physics            plain 17.54  null 9.23  bos 19.69  bos_null 11.69  train 91 s  eval 71 s
+psychology         plain 17.00  null 12.50  bos 16.50  bos_null 13.00  train 92 s  eval 42 s
+mean  plain 19.21  null 11.91  bos 19.33  bos_null 12.77

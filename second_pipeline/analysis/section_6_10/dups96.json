@@ -1,0 +1,702 @@
+{
+ "definition": "A test question counts as a duplicate if a training question of the same category has the same text and the same right answer after lowercasing and removing punctuation (team report).",
+ "normalisation_used": "ascii_punct_collapse_ws",
+ "normalisation_code": "' '.join(s.lower().translate(str.maketrans('', '', string.punctuation)).split())",
+ "right_answer": "options[answer_index] (the dataset's answer)",
+ "split": "authors' seed-0 split (analysis.questions.split, same as dmask.data.build_splits)",
+ "key_format": "[eval_task (task index in dmask.paths.TASKS), test_idx (position in the category's test list)]",
+ "n": 96,
+ "per_task": {
+  "business": 1,
+  "health": 46,
+  "law": 46,
+  "physics": 3
+ },
+ "keys": [
+  [
+   1,
+   47
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   20
+  ],
+  [
+   6,
+   21
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   6,
+   27
+  ],
+  [
+   6,
+   34
+  ],
+  [
+   6,
+   35
+  ],
+  [
+   6,
+   41
+  ],
+  [
+   6,
+   43
+  ],
+  [
+   6,
+   44
+  ],
+  [
+   6,
+   51
+  ],
+  [
+   6,
+   54
+  ],
+  [
+   6,
+   65
+  ],
+  [
+   6,
+   73
+  ],
+  [
+   6,
+   76
+  ],
+  [
+   6,
+   78
+  ],
+  [
+   6,
+   79
+  ],
+  [
+   6,
+   81
+  ],
+  [
+   6,
+   93
+  ],
+  [
+   6,
+   98
+  ],
+  [
+   6,
+   103
+  ],
+  [
+   6,
+   104
+  ],
+  [
+   6,
+   124
+  ],
+  [
+   6,
+   126
+  ],
+  [
+   6,
+   128
+  ],
+  [
+   6,
+   138
+  ],
+  [
+   6,
+   141
+  ],
+  [
+   6,
+   150
+  ],
+  [
+   6,
+   151
+  ],
+  [
+   6,
+   158
+  ],
+  [
+   6,
+   160
+  ],
+  [
+   6,
+   166
+  ],
+  [
+   6,
+   167
+  ],
+  [
+   6,
+   168
+  ],
+  [
+   6,
+   179
+  ],
+  [
+   6,
+   185
+  ],
+  [
+   6,
+   186
+  ],
+  [
+   6,
+   195
+  ],
+  [
+   6,
+   196
+  ],
+  [
+   6,
+   197
+  ],
+  [
+   6,
+   199
+  ],
+  [
+   6,
+   203
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   15
+  ],
+  [
+   8,
+   29
+  ],
+  [
+   8,
+   31
+  ],
+  [
+   8,
+   34
+  ],
+  [
+   8,
+   48
+  ],
+  [
+   8,
+   55
+  ],
+  [
+   8,
+   57
+  ],
+  [
+   8,
+   65
+  ],
+  [
+   8,
+   69
+  ],
+  [
+   8,
+   71
+  ],
+  [
+   8,
+   72
+  ],
+  [
+   8,
+   78
+  ],
+  [
+   8,
+   88
+  ],
+  [
+   8,
+   94
+  ],
+  [
+   8,
+   95
+  ],
+  [
+   8,
+   99
+  ],
+  [
+   8,
+   104
+  ],
+  [
+   8,
+   121
+  ],
+  [
+   8,
+   133
+  ],
+  [
+   8,
+   135
+  ],
+  [
+   8,
+   143
+  ],
+  [
+   8,
+   152
+  ],
+  [
+   8,
+   154
+  ],
+  [
+   8,
+   156
+  ],
+  [
+   8,
+   163
+  ],
+  [
+   8,
+   167
+  ],
+  [
+   8,
+   178
+  ],
+  [
+   8,
+   181
+  ],
+  [
+   8,
+   184
+  ],
+  [
+   8,
+   186
+  ],
+  [
+   8,
+   197
+  ],
+  [
+   8,
+   205
+  ],
+  [
+   8,
+   206
+  ],
+  [
+   8,
+   207
+  ],
+  [
+   8,
+   208
+  ],
+  [
+   8,
+   216
+  ],
+  [
+   8,
+   246
+  ],
+  [
+   8,
+   251
+  ],
+  [
+   8,
+   254
+  ],
+  [
+   8,
+   256
+  ],
+  [
+   8,
+   260
+  ],
+  [
+   8,
+   262
+  ],
+  [
+   8,
+   269
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   12,
+   50
+  ],
+  [
+   12,
+   324
+  ]
+ ],
+ "question_ids": [
+  820,
+  884,
+  901,
+  911,
+  990,
+  992,
+  999,
+  1002,
+  1066,
+  1076,
+  1128,
+  1141,
+  1224,
+  1286,
+  1299,
+  1388,
+  1399,
+  1406,
+  1413,
+  1487,
+  1499,
+  1512,
+  1517,
+  1523,
+  1578,
+  1587,
+  1592,
+  1600,
+  1604,
+  1668,
+  1676,
+  1677,
+  1679,
+  1687,
+  1697,
+  1767,
+  1780,
+  1782,
+  1787,
+  1863,
+  1870,
+  1872,
+  1875,
+  1930,
+  1933,
+  1944,
+  1951,
+  6054,
+  6119,
+  6126,
+  6181,
+  6234,
+  6247,
+  6274,
+  6309,
+  6312,
+  6321,
+  6361,
+  6362,
+  6369,
+  6374,
+  6381,
+  6388,
+  6445,
+  6447,
+  6448,
+  6451,
+  6501,
+  6545,
+  6553,
+  6556,
+  6557,
+  6566,
+  6569,
+  6575,
+  6577,
+  6629,
+  6669,
+  6672,
+  6677,
+  6688,
+  6697,
+  6699,
+  6702,
+  6757,
+  6790,
+  6794,
+  6803,
+  6806,
+  6808,
+  6814,
+  6816,
+  6823,
+  9120,
+  9263,
+  9635
+ ],
+ "variants_tried": {
+  "ascii_punct": {
+   "n": 41,
+   "per_task": {
+    "business": 1,
+    "health": 11,
+    "law": 27,
+    "physics": 2
+   },
+   "contains_92": false,
+   "n_question_only": 75
+  },
+  "ascii_punct_strip": {
+   "n": 95,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 2
+   },
+   "contains_92": true,
+   "n_question_only": 129
+  },
+  "ascii_punct_collapse_ws": {
+   "n": 96,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 3
+   },
+   "contains_92": true,
+   "n_question_only": 132
+  },
+  "regex_nonword": {
+   "n": 41,
+   "per_task": {
+    "business": 1,
+    "health": 11,
+    "law": 27,
+    "physics": 2
+   },
+   "contains_92": false,
+   "n_question_only": 76
+  },
+  "regex_nonword_strip": {
+   "n": 95,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 2
+   },
+   "contains_92": true,
+   "n_question_only": 130
+  },
+  "regex_nonword_collapse_ws": {
+   "n": 96,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 3
+   },
+   "contains_92": true,
+   "n_question_only": 133
+  },
+  "unicode_punct_collapse_ws": {
+   "n": 96,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 3
+   },
+   "contains_92": true,
+   "n_question_only": 130
+  },
+  "unicode_punct_symbols_collapse_ws": {
+   "n": 96,
+   "per_task": {
+    "business": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 3
+   },
+   "contains_92": true,
+   "n_question_only": 133
+  },
+  "alnum_only": {
+   "n": 100,
+   "per_task": {
+    "biology": 1,
+    "business": 1,
+    "chemistry": 2,
+    "engineering": 1,
+    "health": 46,
+    "law": 46,
+    "physics": 3
+   },
+   "contains_92": true,
+   "n_question_only": 139
+  }
+ },
+ "variants_matching_96": [
+  "ascii_punct_collapse_ws",
+  "regex_nonword_collapse_ws",
+  "unicode_punct_collapse_ws",
+  "unicode_punct_symbols_collapse_ws"
+ ],
+ "matching_variants_give_same_set": true,
+ "extra_beyond_92_repeats": [
+  {
+   "task": "business",
+   "eval_task": 1,
+   "test_idx": 47,
+   "question_id": 820,
+   "train_question_ids": [
+    819
+   ],
+   "test_question": "Round .1476 to (a) 2 decimal places (b) 3 decimal places (c) 1 decimal place.",
+   "train_question": "Round .1476 to (a) 2 decimal places (b) 3 decimal places (c) 1 decimal place.",
+   "test_answer": "(a) .15, (b) .148, (c) .1",
+   "train_answer": "(a) .15 (b) .148 (c) .1"
+  },
+  {
+   "task": "physics",
+   "eval_task": 12,
+   "test_idx": 13,
+   "question_id": 9120,
+   "train_question_ids": [
+    9828
+   ],
+   "test_question": "The red glow in the neon tube of an advertising sign is a result of",
+   "train_question": "The red glow in the neon tube of an advertising sign is a result of",
+   "test_answer": "de-excitation.",
+   "train_answer": "de-excitation"
+  },
+  {
+   "task": "physics",
+   "eval_task": 12,
+   "test_idx": 50,
+   "question_id": 9635,
+   "train_question_ids": [
+    10063
+   ],
+   "test_question": "Polarization is a property of",
+   "train_question": "Polarization is a property of",
+   "test_answer": "transverse waves",
+   "train_answer": "transverse waves."
+  },
+  {
+   "task": "physics",
+   "eval_task": 12,
+   "test_idx": 324,
+   "question_id": 9263,
+   "train_question_ids": [
+    9766
+   ],
+   "test_question": "Protons used in cancer therapy are typically accelerated to about 0.6c . How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+   "train_question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+   "test_answer": "0.25mc^2",
+   "train_answer": "0.25mc^2"
+  }
+ ],
+ "validation": {
+  "base_plain_macro_all": 10.316546444465851,
+  "base_plain_macro_nodup": 10.241121571100186,
+  "authors_plain_macro_all": 19.45959789097061,
+  "authors_plain_macro_nodup": 17.27754973894328,
+  "base_correct_on_96": [
+   11,
+   96
+  ],
+  "authors_correct_on_96": [
+   85,
+   96
+  ],
+  "n_questions_nodup": 2918
+ },
+ "validation_expected": {
+  "base_plain_macro_all": 10.32,
+  "base_plain_macro_nodup": 10.24,
+  "authors_plain_macro_nodup": 17.3,
+  "base_correct_on_96": [
+   11,
+   96
+  ],
+  "authors_correct_on_96": [
+   85,
+   96
+  ]
+ },
+ "checks": {
+  "base_all_10.32": true,
+  "base_nodup_10.24": true,
+  "authors_nodup_about_17.3": true,
+  "base_11_of_96": true,
+  "authors_85_of_96": true,
+  "contains_all_92_repeats": true,
+  "n_96": true,
+  "per_task_46_46_3_1": true
+ }
+}

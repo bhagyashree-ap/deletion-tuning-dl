@@ -1,0 +1,183 @@
+{
+  "args": {
+    "out": "/scratch/$USER/dl3/runs/e-authors-parts",
+    "what": "masks",
+    "mask_root": [
+      "/scratch/$USER/dl3/data/authors_masks=authors"
+    ],
+    "pairs": "own",
+    "transforms": [
+      "core_only",
+      "tail_only",
+      "half",
+      "random_count"
+    ],
+    "core_root": null,
+    "transform_seed": 0,
+    "variants": [
+      "plain"
+    ],
+    "tasks": "all",
+    "limit_per_task": null,
+    "model_path": "/scratch/$USER/dl3/data/model",
+    "mmlu_parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "authors_masks": "/scratch/$USER/dl3/data/authors_masks",
+    "mixed_precision": "bf16"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.52.4",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "numpy": "2.5.5",
+    "code_commit": "1c652fcc1386afc90e5254df32ee3ccb0b0c58f6",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "12.6"
+  },
+  "mixed_precision": "bf16",
+  "tokenizer": {
+    "path": "/scratch/$USER/dl3/data/model",
+    "bos": [
+      "<|begin_of_text|>",
+      128000
+    ],
+    "eos": [
+      "<|eot_id|>",
+      128009
+    ],
+    "pad": [
+      "<|eot_id|>",
+      128009
+    ],
+    "file_pad_token": null,
+    "padding_side": "left"
+  },
+  "split": {
+    "parquet": "/scratch/$USER/dl3/data/mmlu_pro/test.parquet",
+    "parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "split_seed": 0,
+    "test_questions": {
+      "biology": 180,
+      "business": 198,
+      "chemistry": 283,
+      "computer science": 103,
+      "economics": 211,
+      "engineering": 243,
+      "health": 205,
+      "history": 96,
+      "law": 276,
+      "math": 338,
+      "other": 231,
+      "philosophy": 125,
+      "physics": 325,
+      "psychology": 200
+    },
+    "train_questions": {
+      "biology": 537,
+      "business": 591,
+      "chemistry": 849,
+      "computer science": 307,
+      "economics": 633,
+      "engineering": 726,
+      "health": 613,
+      "history": 285,
+      "law": 825,
+      "math": 1013,
+      "other": 693,
+      "philosophy": 374,
+      "physics": 974,
+      "psychology": 598
+    },
+    "test_samples": 28525,
+    "max_seq_len": 588
+  },
+  "settings": [
+    {
+      "name": "authors/core_only",
+      "seconds": 170.7,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 127669,
+        "business": 127669,
+        "chemistry": 127669,
+        "computer science": 127669,
+        "economics": 127669,
+        "engineering": 127669,
+        "health": 127669,
+        "history": 127669,
+        "law": 127669,
+        "math": 127669,
+        "other": 127669,
+        "philosophy": 127669,
+        "physics": 127669,
+        "psychology": 127669
+      }
+    },
+    {
+      "name": "authors/tail_only",
+      "seconds": 161.8,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 2202466,
+        "business": 1921472,
+        "chemistry": 1997472,
+        "computer science": 2077380,
+        "economics": 2359820,
+        "engineering": 1993254,
+        "health": 2508879,
+        "history": 1887745,
+        "law": 2244738,
+        "math": 2187780,
+        "other": 2078168,
+        "philosophy": 2193959,
+        "physics": 2099274,
+        "psychology": 2405461
+      }
+    },
+    {
+      "name": "authors/half",
+      "seconds": 162.1,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 1165063,
+        "business": 1024568,
+        "chemistry": 1062567,
+        "computer science": 1102521,
+        "economics": 1243740,
+        "engineering": 1060456,
+        "health": 1318271,
+        "history": 1007702,
+        "law": 1186198,
+        "math": 1157721,
+        "other": 1102916,
+        "philosophy": 1160809,
+        "physics": 1113468,
+        "psychology": 1266560
+      }
+    },
+    {
+      "name": "authors/random_count",
+      "seconds": 325.7,
+      "peak_gpu_memory_gb": 6.177333831787109,
+      "deleted_weights": {
+        "biology": 2330135,
+        "business": 2049141,
+        "chemistry": 2125141,
+        "computer science": 2205049,
+        "economics": 2487489,
+        "engineering": 2120923,
+        "health": 2636548,
+        "history": 2015414,
+        "law": 2372407,
+        "math": 2315449,
+        "other": 2205837,
+        "philosophy": 2321628,
+        "physics": 2226943,
+        "psychology": 2533130
+      }
+    }
+  ],
+  "complete": true,
+  "seconds": 844.4
+}
