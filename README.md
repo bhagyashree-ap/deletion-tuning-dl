@@ -4,7 +4,7 @@ NYU Deep Learning, Fall 2026, Project 3. Team Overfitting101: George Gideon (gs4
 
 [Deletion Tuning](https://arxiv.org/abs/2611.10866) (Lu et al., NeurIPS 2026) fine-tunes an LLM by deleting a small share of its weights and changing nothing else. The mask covers one matrix per transformer block, the gate projection of the MLP. In Llama-3.2-1B these are 268 million of 1.24 billion weights. **All shares below are shares of these gate weights**: 1/8 of them is about 2.7% of the model, and the roughly 1% that a trained mask deletes is about 0.2% of the model. We reproduce its supervised result for Llama-3.2-1B-Instruct on MMLU-Pro, and then ask what shapes the learned mask: which weights are deleted before training starts, how many, and how long we train. We also compare it with full fine-tuning at the same number of steps.
 
-The report (`report/main.pdf`) is added when it is final. To look at the results without a GPU, open [notebooks/results.ipynb](notebooks/results.ipynb).
+The report is [report/main.pdf](report/main.pdf). To look at the results without a GPU, open [notebooks/results.ipynb](notebooks/results.ipynb).
 
 ## Results
 

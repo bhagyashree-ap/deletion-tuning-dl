@@ -22,9 +22,12 @@ data = json.loads(Path("results/analysis.json").read_text())
 M = json.loads(Path("results/mask_stats.json").read_text())
 pair = lambda *names: 100 * sum(M["pairs"][n]["all"] for n in names) / len(names)
 data["masks"] = dict(undone8=100 * M["runs"]["random_sp8_s0"]["undone"], seed=pair("wanda_s0|wanda_s1"),
-                     init=pair("wanda_s0|randomp_s0", "wanda_s1|randomp_s1", "wanda_s2|randomp_s2"),
+                     sp8=pair("wanda_s0|wanda_sp8_s0"), init=pair("wanda_s0|randomp_s0", "wanda_s1|randomp_s1", "wanda_s2|randomp_s2"),
                      kept=100 * data["transfer"]["kept"], kept_lo=100 * data["transfer"]["kept_ci"][0], kept_hi=100 * data["transfer"]["kept_ci"][1],
                      **{f"len{k}": pair(n) for k in (100, 200) for n in [f"wanda_s0|wanda_st{k}_s0"] if n in M["pairs"]})
+runs_dir = Path("results/runs")
+score = lambda run: sum(json.loads(f.read_text())["row"]["accuracy"] for f in (runs_dir / run).glob("*.json") if f.name != "config.json") / 14
+data["per_seed"] = {g: [score(f"{g}_s{i}") for i in range(3)] for g in ("wanda", "randomp", "fft")}
 lines = [r"\makeatletter"]
 for key, v in flat(data):
     if key.startswith(("transfer.matrix", "categories")):
